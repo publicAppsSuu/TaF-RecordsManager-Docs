@@ -8,3 +8,5 @@ title: 陸上競技部 記録管理
 
 - [取扱説明書](manual/)
 - [プライバシーポリシー](privacy-policy/)
+
+- [Track & Field Records Manager (en)](en/)
