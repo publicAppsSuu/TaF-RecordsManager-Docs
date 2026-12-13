@@ -420,29 +420,30 @@ Reúna as marcas dos membros em uma equipe, como o time de atletismo da escola, 
 ## 9. Como as marcas circulam na equipe
 {: id="9-como-as-marcas-circulam-na-equipe"}
 
-**As marcas da equipe no aparelho do administrador são a versão oficial.** Os membros enviam as próprias marcas ao administrador, que as confere e as adiciona à equipe,
-e entrega os dados da equipe aos membros. Os dados são entregues como arquivos (envie com o que você costuma usar: e-mail, mensagens, armazenamento em nuvem etc.).
+**As marcas da equipe no dispositivo do administrador são a referência.** Os membros primeiro enviam um **pedido de adesão** para que o administrador os registre como membros e, depois, enviam as próprias marcas ao administrador. O administrador as confere, adiciona à equipe e distribui os dados da equipe aos membros. Os dados são trocados como arquivos (envie com o que você costuma usar: e-mail, mensageiro, armazenamento em nuvem etc.).
 
 <pre class="mermaid">
 sequenceDiagram
     participant Admin as Administrador
     participant Member as Membro
-    Note over Admin: Criar uma equipe, cadastrar membros (capítulo 11)
-    Admin-&gt;&gt;Member: ① Distribuir dados da equipe (.tafteam, senha de distribuição)
-    Note over Member: ② Importar dados da equipe (capítulo 12)
-    Member-&gt;&gt;Admin: ③ Enviar minhas marcas (.tafrec)
-    Note over Admin: ④ Receber marcas dos membros (conferir uma a uma e adicionar à equipe)
-    Admin-&gt;&gt;Member: ⑤ Distribuir de novo os dados da equipe
-    Note over Member: ⑥ Importar (vinculado ao membro que é você)
+    Note over Admin: Criar uma equipe (capítulo 11)
+    Member-&gt;&gt;Admin: ① Pedido de adesão (.tafrec, marcas opcionais)
+    Note over Admin: ② Receber o pedido e registrar o membro
+    Admin-&gt;&gt;Member: ③ Distribuir dados da equipe (.tafteam, senha de distribuição)
+    Note over Member: ④ Importar dados da equipe (vinculado ao membro que é você)
+    Member-&gt;&gt;Admin: ⑤ Enviar minhas marcas (.tafrec)
+    Note over Admin: ⑥ Receber marcas dos membros (conferir uma a uma e adicionar)
+    Admin-&gt;&gt;Member: ⑦ Distribuir os dados da equipe de novo
 </pre>
 
 | | Quem | Faz o quê | Veja |
 |---|---|---|---|
-| ① | Administrador | Cria uma equipe, cadastra os membros e entrega os dados da equipe | [Capítulo 11](#11-para-administradores-criar-uma-equipe-e-reunir-marcas) |
-| ② | Membro | Importa os dados da equipe com a senha de distribuição e pode ver as marcas e o ranking da equipe | [Capítulo 12](#importar-dados-da-equipe) |
-| ③ | Membro | Depois de uma competição, envia as próprias marcas ao administrador (possível mesmo antes de receber os dados da equipe) | [Capítulo 12](#enviar-minhas-marcas) |
-| ④ | Administrador | Confere as marcas recebidas e as adiciona às marcas da equipe | [Capítulo 11](#receber-marcas-dos-membros) |
-| ⑤⑥ | Administrador → membro | Entrega de novo os dados atualizados e os membros os importam. Daí em diante, repete-se ③–⑥ | [Capítulo 11](#distribuir-dados-da-equipe) e [capítulo 12](#importar-dados-da-equipe) |
+| ① | Membro | Envia um [Pedido de adesão] para avisar o administrador de que quer entrar. **Dá para enviar mesmo sem marcas** (técnicos também) | [Capítulo 12](#pedido-de-adesão) |
+| ② | Administrador | Recebe o pedido e registra o membro (adicionando as marcas que vierem junto). A tela de membros mostra se cada um está registrado | [Capítulo 11](#receber-marcas-dos-membros) |
+| ③④ | Administrador → membro | Distribui os dados da equipe e os membros os importam com a senha de distribuição, vendo as marcas e rankings da equipe. **Ao importar dados da equipe em que você está registrado, [Pedido de adesão] passa a ser [Enviar minhas marcas]** | [Capítulo 11](#distribuir-dados-da-equipe) e [capítulo 12](#importar-dados-da-equipe) |
+| ⑤ | Membro | Depois de uma competição, envia as próprias marcas ao administrador | [Capítulo 12](#enviar-minhas-marcas) |
+| ⑥ | Administrador | Confere as marcas recebidas e as adiciona às marcas da equipe | [Capítulo 11](#receber-marcas-dos-membros) |
+| ⑦ | Administrador → membro | Distribui de novo os dados atualizados e os membros os importam. A partir daí, repete-se ⑤–⑦ | [Capítulo 11](#distribuir-dados-da-equipe) e [capítulo 12](#importar-dados-da-equipe) |
 
 - As marcas de revezamento e ekiden não são enviadas pelos membros; o administrador as registra como marcas da equipe ([capítulo 11](#adicionar-marcas-da-equipe))
 - Os dados do administrador são a versão oficial da equipe, então mesmo que um membro exclua ou restaure a equipe no aparelho dele, ela volta quando o administrador a entregar de novo
@@ -454,7 +455,7 @@ sequenceDiagram
 |---|---|---|
 | **Administrador** | Quem criou a equipe e os membros escolhidos pelo administrador (quantos quiser) | Tudo. Pode mudar a senha de administração da equipe mesmo que tenha sido esquecida e escolher administradores entre os membros |
 | **Ajudante** | Alguém a quem o administrador contou a senha de administração da equipe, como um responsável pelas marcas | Entrar no modo de edição, editar membros, competições e marcas e entregar os dados da equipe |
-| **Membro** | Quem recebeu os dados da equipe | Ver as marcas e o ranking da equipe e enviar as próprias marcas |
+| **Membro** | Quem foi registrado depois de enviar um pedido de adesão | Ver as marcas e rankings da equipe e enviar as próprias marcas |
 
 - Para mudar ou acrescentar administradores, o administrador os escolhe na tela [Membros] ([capítulo 11 “Escolher administradores”](#escolher-administradores))
 - **Só quem tem Standard, ou quem criou a equipe, pode agir como administrador**. Quem está no Free não pode agir como administrador mesmo que seja escolhido ([capítulo 8 “Plano”](#plano))
@@ -486,8 +487,8 @@ Abra com [Marcas da equipe] na barra de baixo. As equipes do aparelho aparecem *
 - O círculo à esquerda de uma linha é a **cor do tema** da equipe (veja “Cor do tema” abaixo)
 - **As equipes em que você é administrador mostram a marca “Administrador”** ([capítulo 11 “Escolher administradores”](#escolher-administradores)). Se você foi escolhido como administrador mas está no Free, aparece em cinza que é preciso Standard
 - “Nome registrado” abaixo da linha é **o seu nome nesta equipe** ([capítulo 12 “Nome registrado”](#nome-registrado)). Se você não definiu, é o nome do perfil
-- O menu (︙) à direita de uma linha só tem [Enviar minhas marcas] e [Importar dados da equipe], que os membros usam com frequência (também estão nas configurações da equipe). Importar daqui **só aceita os dados dessa equipe** (um arquivo de outra equipe mostra “Não é possível importar”)
-- “︙” no canto superior direito tem [Enviar minhas marcas] (você pode enviar mesmo antes de receber os dados da equipe) e [Reordenar]
+- O menu (︙) à direita de uma linha só tem [Enviar minhas marcas] e [Importar dados da equipe], que os membros usam com frequência (também estão nas configurações da equipe). Importar daqui **só aceita os dados dessa equipe** (um arquivo de outra equipe mostra “Não é possível importar”). **Se você ainda não está registrado nessa equipe, aparece [Pedido de adesão] em vez de [Enviar minhas marcas]** ([capítulo 12 "Pedido de adesão"](#pedido-de-adesão)).
+- "︙" no canto superior direito tem [Enviar minhas marcas] e [Reordenar]. **Se você ainda não está registrado em nenhuma equipe, aparece [Pedido de adesão]** (dá para enviar mesmo antes de receber os dados da equipe)
 
 <img src="images/69-teams-more.png" width="260" alt="O menu da lista de equipes"> <img src="images/61-team-add.png" width="260" alt="O menu de [＋]">
 
@@ -533,7 +534,7 @@ Abra com “︙” no canto superior direito da tela da equipe → [Configuraç�
 | Grupo | Itens | Aparece | Senha |
 |---|---|---|---|
 | Geral | [Membros](#membros), [Competições](#5-a-lista-de-competições), [Provas adicionadas](#provas-da-equipe), [Cor do tema](#cor-do-tema) | Sempre (adicionar, editar e excluir membros, competições e provas exige o modo de edição) | Não é preciso |
-| Compartilhar marcas | [Importar dados da equipe](#importar-dados-da-equipe), [Enviar minhas marcas](#enviar-minhas-marcas), [Nome registrado](#nome-registrado), [Este membro não sou eu](#o-membro-que-é-você) (quando há vínculo; não aparece para administradores) | Sempre | Não é preciso |
+| Compartilhar marcas | [Importar dados da equipe](#importar-dados-da-equipe), [Enviar minhas marcas](#enviar-minhas-marcas) (até você ser registrado, [Pedido de adesão](#pedido-de-adesão)), [Nome registrado](#nome-registrado), [Este membro não sou eu](#o-membro-que-é-você) (quando há vínculo; não aparece para administradores) | Sempre | Não é preciso |
 | Modo de edição | [Receber marcas dos membros](#receber-marcas-dos-membros), [Distribuir dados da equipe](#distribuir-dados-da-equipe), [Renomear equipe](#renomear-equipe), [Editar no PC (CSV)](#7-editar-no-pc-csv) | **No modo de edição** | Já conferida no modo de edição |
 | Administrador | [Mudar a senha de administração da equipe](#mudar-a-senha-de-administração-da-equipe) | **Administradores** (mesmo fora do modo de edição) | Não é preciso a senha atual |
 | Dados da equipe neste aparelho | [Restaurar do backup](#restaurar-do-backup), [Excluir equipe](#excluir-equipe) | Sempre | **Administradores digitam a senha de administração da equipe**. Os demais só confirmam |
@@ -617,6 +618,7 @@ Toque em “︙” no canto superior direito da tela da equipe → [Modo de edi�
 - **O membro que é você aparece com o nome registrado que você escolheu, marcado como “Você (registrado como …)”** (os outros veem o nome registrado pelo administrador; [capítulo 12 “O membro que é você”](#o-membro-que-é-você))
 - Membros administradores têm a marca “Administrador”
 - Na versão japonesa, os membros têm também uma leitura (hiragana) usada para ordená-los por nome
+- **Membros ainda não registrados aparecem com "Não registrado"** (você ainda não recebeu deles nem um pedido de adesão nem marcas). Um membro adicionado à mão também fica registrado quando você recebe um pedido de adesão ou marcas e os atribui a esse membro ([Receber marcas dos membros](#receber-marcas-dos-membros))
 
 ### Escolher administradores
 {: id="escolher-administradores"}
@@ -626,7 +628,7 @@ Toque em “︙” no canto superior direito da tela da equipe → [Modo de edi�
 **Administradores podem escolher administradores entre os membros** (quantos quiser; por exemplo, para passar a função aos mais novos antes de se formar). No modo de edição, toque em uma linha em [Membros], escolha [Administrador] ou [Membro] em **[Função]** na caixa de edição e toque em [Editar].
 
 - [Função] só aparece **para quem pode agir como administrador**
-- Só **membros que já enviaram marcas** podem virar administradores (para que fique claro de quem é o aparelho). Para os demais membros não é possível escolher [Administrador], e uma mensagem avisa que será possível quando o membro enviar marcas para você
+- Só **membros registrados** (que já enviaram marcas ou um pedido de adesão) podem ser administradores (para saber de qual dispositivo se trata). Para os demais não dá para escolher [Administrador], e uma mensagem diz que será possível quando o membro enviar marcas ou um pedido de adesão. **Técnicos e outras pessoas sem marcas podem virar administradores depois de enviar um pedido de adesão**
 - **O último administrador não pode ser removido** (não é possível escolher [Membro]). Para remover a si mesmo, primeiro torne outro membro administrador
 - Depois de escolher, **distribua os dados da equipe**. Quando eles os importarem, passam a ser administradores no aparelho deles (ou deixam de ser, se você os removeu)
 - **Se eles estiverem no Free, não podem agir como administrador até terem Standard** ([capítulo 8 “Plano”](#plano))
@@ -659,6 +661,10 @@ No modo de edição, toque em [＋] no canto inferior direito (ou no [＋] do ca
 <img src="images/40-merge-member.png" width="260" alt="Remetente e membro"> <img src="images/41-merge-records.png" width="260" alt="Conferir as marcas">
 
 No modo de edição, [Receber marcas dos membros] nas configurações da equipe. Escolha o arquivo enviado por um membro (`.tafrec`; [capítulo 12 “Enviar minhas marcas”](#enviar-minhas-marcas)) e abre-se uma tela para **conferir as marcas uma a uma** antes de adicioná-las às marcas da equipe.
+
+<img src="images/71-merge-join-request.png" width="260" alt="Pedido de adesão">
+
+Se o arquivo for um **pedido de adesão**, aparece "Pedido de adesão" no topo. Defina qual membro é ("Remetente" abaixo) e toque em **[Registrar como membro] sem marcar nenhuma marca** para registrá-lo como membro (se vieram marcas, você pode marcá-las e adicioná-las também). Depois de registrar, distribua os dados da equipe ([Distribuir dados da equipe](#distribuir-dados-da-equipe)).
 
 - **Remetente**: nome, sexo e data de nascimento. Decida **de quem são essas marcas**
   - Para um membro cujas marcas você já juntou antes (ou que recebeu os dados da equipe que você entregou), **é decidido automaticamente** (identificado pelo ID de membro; é a mesma pessoa mesmo que o nome tenha mudado)
@@ -710,7 +716,19 @@ No modo de edição, [Renomear equipe] nas configurações da equipe. Digite o n
 ## 12. Para membros (entrar em uma equipe e enviar marcas)
 {: id="12-para-membros-entrar-em-uma-equipe-e-enviar-marcas"}
 
-Na ordem em que um membro os usa, de receber os dados da equipe do administrador até enviar as suas marcas.
+Na ordem em que um membro os usa: do envio do pedido de adesão ao recebimento dos dados da equipe e ao envio das suas marcas.
+
+### Pedido de adesão
+{: id="pedido-de-adesão"}
+
+<img src="images/70-join-request.png" width="260" alt="Pedido de adesão">
+
+**Para entrar em uma equipe, primeiro envie um [Pedido de adesão].** Seu nome, sexo e data de nascimento chegam ao administrador, que registra você como membro ([capítulo 11 "Receber marcas dos membros"](#receber-marcas-dos-membros)). **Dá para enviar mesmo sem marcas**, então técnicos e outras pessoas sem marcas também podem virar membros por aqui.
+
+- Abra com [Pedido de adesão] em "︙" no canto superior direito da lista de equipes (se você já tem os dados da equipe, também pelo menu de uma linha ou pelas configurações da equipe). Escolha [Enviar para a equipe] (**se ainda não recebeu os dados da equipe**, "Uma equipe cujos dados você ainda não recebeu")
+- Se tiver marcas para enviar, você pode escolhê-las e enviá-las junto, como em [Enviar minhas marcas](#enviar-minhas-marcas). Senão, envie sem marcar nada
+- [Enviar pedido] abre a tela de compartilhamento do celular. Envie ao administrador
+- **Quando você importar os dados da equipe em que o administrador registrou você, fica vinculado a esse membro ([O membro que é você](#o-membro-que-é-você)) e [Pedido de adesão] passa a ser [Enviar minhas marcas].** Até lá continua [Pedido de adesão] (você pode enviar de novo)
 
 ### Importar dados da equipe
 {: id="importar-dados-da-equipe"}
@@ -745,7 +763,7 @@ Em [＋] no canto inferior direito da lista de equipes → [Importar dados da eq
 **Qual membro é você é decidido pelo administrador** (não há uma tela para você escolher). Quando o administrador junta as marcas que você enviou ([capítulo 11 “Receber marcas dos membros”](#receber-marcas-dos-membros)), você fica **vinculado automaticamente a esse membro** ao importar os dados que o administrador entregar de novo.
 
 - Depois de vinculado, as suas marcas na tela da equipe aparecem **com o seu nome registrado** (os outros veem o nome registrado pelo administrador). Daí em diante, você não precisa mais enviar o seu nome e o resto junto com as marcas
-- Se você ainda não enviou marcas, não está vinculado (mesmo assim pode importar)
+- Se ainda não enviou nem um pedido de adesão nem marcas, você não fica vinculado (mesmo assim pode importar)
 - **Se o administrador vinculou você a outra pessoa (um membro com o mesmo nome, por exemplo)**:
   - Se o administrador perceber, escolher de novo com [Escolher outro membro] e entregar de novo os dados da equipe, **você é vinculado de novo automaticamente ao membro certo ao importá-los** (você não precisa fazer nada)
   - Se você perceber, toque em [Este membro não sou eu]. Ele fica em “Compartilhar marcas” nas configurações da equipe (ao lado do nome, do sexo e da data de nascimento do membro vinculado) e em “Importar suas marcas?” acima. O vínculo é removido, e na próxima importação você não será vinculado a esse membro. **Avise o administrador da equipe** para que ele junte de novo as suas marcas
@@ -765,7 +783,7 @@ Deixe vazio e toque em [Definir] para voltar ao nome do perfil. **O nome digitad
 
 <img src="images/38-send-records.png" width="260" alt="Enviar minhas marcas"> <img src="images/39-record-attachment.png" width="260" alt="Comprovante">
 
-Envia as suas marcas ao administrador da equipe. O administrador as confere e as adiciona às marcas da equipe ([capítulo 11 “Receber marcas dos membros”](#receber-marcas-dos-membros)).
+Envia as suas marcas ao administrador da equipe. O administrador as confere e as adiciona às marcas da equipe ([capítulo 11 “Receber marcas dos membros”](#receber-marcas-dos-membros)). **Até você ser registrado como membro, aqui aparece [Pedido de adesão]** ([Pedido de adesão](#pedido-de-adesão)).
 
 - Abra com [Enviar minhas marcas] em “︙” no canto superior direito da lista de equipes, no menu de uma linha ou nas configurações da equipe. Escolha [Enviar para a equipe] (**se você ainda não recebeu os dados da equipe**, “Uma equipe cujos dados você ainda não recebeu”)
 - **O nome enviado** é o seu nome registrado nesta equipe (ou o nome do perfil, se você não definiu). O seu sexo e a sua data de nascimento vão junto

@@ -420,29 +420,30 @@ Collect members' records in a team such as a school club and see rankings within
 ## 9. How records move within a team
 {: id="9-how-records-move-within-a-team"}
 
-**The team records on the admin's device are the master copy.** Members send their own records to the admin, the admin checks them and adds them to the team,
-and hands the team data out to the members. Data is handed over as files (send them with whatever you usually use: email, messaging, cloud drives and so on).
+**The team records on the admin's device are the master copy.** Members first send a **request to join** so that the admin registers them as members, and after that send their own records to the admin. The admin checks them and adds them to the team, and hands the team data out to the members. Data is handed over as files (send them with whatever you usually use: email, messaging, cloud drives and so on).
 
 <pre class="mermaid">
 sequenceDiagram
     participant Admin as Admin
     participant Member as Member
-    Note over Admin: Create a team, register members (chapter 11)
-    Admin-&gt;&gt;Member: ① Distribute team data (.tafteam, distribution password)
-    Note over Member: ② Import team data (chapter 12)
-    Member-&gt;&gt;Admin: ③ Send my records (.tafrec)
-    Note over Admin: ④ Receive members' records (check each and add to the team)
-    Admin-&gt;&gt;Member: ⑤ Distribute team data again
-    Note over Member: ⑥ Import (linked to the member who is you)
+    Note over Admin: Create a team (chapter 11)
+    Member-&gt;&gt;Admin: ① Request to join (.tafrec, records optional)
+    Note over Admin: ② Receive the request and register the member
+    Admin-&gt;&gt;Member: ③ Distribute team data (.tafteam, distribution password)
+    Note over Member: ④ Import team data (linked to the member who is you)
+    Member-&gt;&gt;Admin: ⑤ Send my records (.tafrec)
+    Note over Admin: ⑥ Receive members' records (check each and add to the team)
+    Admin-&gt;&gt;Member: ⑦ Distribute team data again
 </pre>
 
 | | Who | Does what | See |
 |---|---|---|---|
-| ① | Admin | Creates a team, registers members and hands out team data | [Chapter 11](#11-for-admins-creating-a-team-and-collecting-records) |
-| ② | Member | Imports the team data with the distribution password and can see the team records and rankings | [Chapter 12](#import-team-data) |
-| ③ | Member | After a competition, sends their records to the admin (possible even before receiving team data) | [Chapter 12](#send-my-records) |
-| ④ | Admin | Checks the records received and adds them to the team records | [Chapter 11](#receive-members-records) |
-| ⑤⑥ | Admin → member | Hands out the updated team data again and members import it. From then on, repeat ③–⑥ | [Chapter 11](#distribute-team-data) and [chapter 12](#import-team-data) |
+| ① | Member | Sends a [Request to join] to tell the admin you want to join. **You can send it even with no records** (coaches too) | [Chapter 12](#request-to-join) |
+| ② | Admin | Receives the request and registers the member (adding any records sent with it). The members screen shows whether each member is registered | [Chapter 11](#receive-members-records) |
+| ③④ | Admin → member | Hands out team data and members import it with the distribution password, so they can see the team records and rankings. **Once you import team data in which you are registered, [Request to join] becomes [Send my records]** | [Chapter 11](#distribute-team-data) and [chapter 12](#import-team-data) |
+| ⑤ | Member | After a competition, sends their records to the admin | [Chapter 12](#send-my-records) |
+| ⑥ | Admin | Checks the records received and adds them to the team records | [Chapter 11](#receive-members-records) |
+| ⑦ | Admin → member | Hands out the updated team data again and members import it. From then on, repeat ⑤–⑦ | [Chapter 11](#distribute-team-data) and [chapter 12](#import-team-data) |
 
 - Relay and ekiden records are not sent by members; the admin enters them as team records ([chapter 11](#adding-team-records))
 - The admin's data is the team's master copy, so even if a member deletes or restores the team on their device, it comes back when the admin hands it out again
@@ -454,7 +455,7 @@ sequenceDiagram
 |---|---|---|
 | **Admin** | The person who created the team, and members the admin chose (any number) | Everything. Can change the team admin password even if it is forgotten, and choose admins among the members |
 | **Helper** | Someone the admin told the team admin password to, such as a record keeper | Enter edit mode, edit members, competitions and records, and hand out team data |
-| **Member** | Someone who received the team data | See the team records and rankings, and send their own records |
+| **Member** | Someone registered after sending a request to join | See the team records and rankings, and send their own records |
 
 - To change or add admins, the admin chooses them on the [Members] screen ([chapter 11 "Choosing admins"](#choosing-admins))
 - **Only people on Standard, or the person who created the team, can act as an admin**. People on Free cannot act as an admin even if they are chosen ([chapter 8 "Plan"](#plan))
@@ -486,8 +487,8 @@ Open it with [Team records] in the bar at the bottom. The teams on the device ar
 - The circle on the left of a row is the team's **theme color** (see "Theme color" below)
 - **Teams where you are an admin show an "Admin" mark** ([chapter 11 "Choosing admins"](#choosing-admins)). If you were chosen as an admin but are on Free, "Admin (Standard required)" is shown faintly
 - "Registered name" under the row is **your name in this team** ([chapter 12 "Registered name"](#registered-name)). If you have not set one, it is your profile name
-- The menu (︙) on the right of a row only has [Send my records] and [Import team data], which members use often (they are also in the team settings). Importing from here **accepts only that team's data** (a file for a different team shows "Cannot import")
-- "︙" at the top right has [Send my records] (you can send even before receiving team data) and [Reorder]
+- The menu (︙) on the right of a row only has [Send my records] and [Import team data], which members use often (they are also in the team settings). Importing from here **accepts only that team's data** (a file for a different team shows "Cannot import"). **If you are not registered in that team yet, it shows [Request to join] instead of [Send my records]** ([chapter 12 "Request to join"](#request-to-join)).
+- "︙" at the top right has [Send my records] and [Reorder]. **If you are not registered in any team yet, it shows [Request to join]** (you can send it even before receiving team data)
 
 <img src="images/69-teams-more.png" width="260" alt="The team list menu"> <img src="images/61-team-add.png" width="260" alt="The [＋] menu">
 
@@ -533,7 +534,7 @@ Open it with "︙" at the top right of the team screen → [Team settings]. The 
 | Group | Items | Shown | Password |
 |---|---|---|---|
 | General | [Members](#members), [Competitions](#5-the-competition-list), [Custom events](#team-events), [Theme color](#theme-color) | Always (adding, editing and deleting members, competitions and events needs edit mode) | Not needed |
-| Sharing records | [Import team data](#import-team-data), [Send my records](#send-my-records), [Registered name](#registered-name), [This member is not me](#the-member-who-is-you) (when linked; not shown to admins) | Always | Not needed |
+| Sharing records | [Import team data](#import-team-data), [Send my records](#send-my-records) (until you are registered, [Request to join](#request-to-join)), [Registered name](#registered-name), [This member is not me](#the-member-who-is-you) (when linked; not shown to admins) | Always | Not needed |
 | Edit mode | [Receive members' records](#receive-members-records), [Distribute team data](#distribute-team-data), [Rename team](#rename-team), [Edit on a PC (CSV)](#7-edit-on-a-pc-csv) | **In edit mode** | Already checked by edit mode |
 | Admin | [Change team admin password](#change-team-admin-password) | **Admins** (even outside edit mode) | The current password is not needed |
 | Team data on this device | [Restore from backup](#restore-from-backup), [Delete team](#delete-team) | Always | **Admins enter the team admin password**. Others only confirm |
@@ -617,6 +618,7 @@ Tap "︙" at the top right of the team screen → [Edit mode], enter the team ad
 - **The member who is you is shown with the registered name you chose, marked as "You (registered name: …)"** (others see the name the admin registered; [chapter 12 "The member who is you"](#the-member-who-is-you))
 - Admin members are marked "Admin"
 - In the Japanese version, members also have a reading (hiragana) used to sort them by name
+- **Members who are not registered yet are marked "Not registered"** (you have received neither a request to join nor records from them). A member you added by hand also becomes registered when you receive a request to join or records and merge them into that member ([Receive members' records](#receive-members-records))
 
 ### Choosing admins
 {: id="choosing-admins"}
@@ -626,7 +628,7 @@ Tap "︙" at the top right of the team screen → [Edit mode], enter the team ad
 **Admins can choose admins among the members** (any number; for example, to hand over to younger members before graduating). In edit mode, tap a row in [Members] and choose [Admin] or [Member] under **[Role]** in the edit dialog, then tap [Edit].
 
 - [Role] is only shown **to people who can act as an admin**
-- Only **members who have sent records before** can be made admins (so that it is clear whose device it is). For other members [Admin] cannot be chosen, and a message says they can be chosen once the member sends you records
+- Only **registered members** (who have sent you records or a request to join) can be made admins (so that it is clear whose device it is). For other members [Admin] cannot be chosen, and a message says they can be chosen once the member sends you records or a request to join. **Coaches and others with no records can be made admins once they send a request to join**
 - **The last admin cannot be removed** ([Member] cannot be chosen). To remove yourself, first make another member an admin
 - After choosing, **distribute the team data**. When they import it, they become an admin on their device (or stop being one if you removed them)
 - **If they are on Free, they cannot act as an admin until they get Standard** ([chapter 8 "Plan"](#plan))
@@ -659,6 +661,10 @@ In edit mode, tap [＋] at the bottom right (or [＋] on a competition heading).
 <img src="images/40-merge-member.png" width="260" alt="Sender and member"> <img src="images/41-merge-records.png" width="260" alt="Checking the records">
 
 In edit mode, [Receive members' records] in the team settings. Choose the file a member sent (`.tafrec`; [chapter 12 "Send my records"](#send-my-records)) and a screen opens for **checking the records one by one** before adding them to the team records.
+
+<img src="images/71-merge-join-request.png" width="260" alt="Request to join">
+
+If the file is a **request to join**, "Request to join" is shown at the top. Decide which member it is ("Sender" below) and tap **[Register as member] without marking any records** to register them as a member (if records came with it, you can mark them and add them too). After registering, hand out the team data ([Distribute team data](#distribute-team-data)).
 
 - **Sender**: name, gender and date of birth. Decide **whose records these are**
   - For a member whose records you merged before (or who received team data you handed out), **it is decided automatically** ("Matched by member ID"; the same person even if the name changed)
@@ -710,7 +716,19 @@ In edit mode, [Rename team] in the team settings. Enter the new team name and ta
 ## 12. For members (joining a team and sending records)
 {: id="12-for-members-joining-a-team-and-sending-records"}
 
-In the order a member uses them, from receiving team data from the admin to sending your records.
+In the order a member uses them, from sending a request to join to receiving team data and sending your records.
+
+### Request to join
+{: id="request-to-join"}
+
+<img src="images/70-join-request.png" width="260" alt="Request to join">
+
+**To join a team, first send a [Request to join].** Your name, gender and date of birth reach the admin, who registers you as a member ([chapter 11 "Receive members' records"](#receive-members-records)). **You can send it even with no records**, so coaches and others without records can become members this way.
+
+- Open it with [Request to join] in "︙" at the top right of the team list (if you already have the team data, also from a row's menu or the team settings). Choose [Send to team] (**if you have not received the team data yet**, "A team whose data you have not received yet")
+- If you have records to send, you can choose them and send them too, as in [Send my records](#send-my-records). Otherwise send it with nothing marked
+- [Send request] opens your phone's share screen. Send it to the admin
+- **When you import the team data the admin registered you in and handed out, you are linked to that member ([The member who is you](#the-member-who-is-you)) and [Request to join] becomes [Send my records].** Until then it stays [Request to join] (you may send it again)
 
 ### Import team data
 {: id="import-team-data"}
@@ -745,7 +763,7 @@ From [＋] at the bottom right of the team list → [Import team data] (also fro
 **Which member is you is decided by the admin** (there is no screen for you to choose). When the admin merges the records you sent ([chapter 11 "Receive members' records"](#receive-members-records)), you are **linked to that member automatically** when you import the team data the admin hands out again.
 
 - Once linked, your records on the team screen are shown **with your registered name** (others see the name the admin registered). From then on, you do not need to send your name and so on with your records
-- If you have not sent records yet, you are not linked (you can still import)
+- If you have sent neither a request to join nor records yet, you are not linked (you can still import)
 - **If the admin linked you to someone else (a member with the same name, for example)**:
   - If the admin notices, chooses again with [Choose another member] and hands out the team data again, **you are re-linked to the right member automatically when you import it** (you do not need to do anything)
   - If you notice, tap [This member is not me]. It is in "Sharing records" in the team settings (next to the linked member's name, gender and date of birth) and in "Import your records?" above. The link is removed, and you will not be linked to that member the next time you import. **Tell the team admin** so they can merge your records again
@@ -765,7 +783,7 @@ Leave it empty and tap [Set] to go back to your profile name. **The name you typ
 
 <img src="images/38-send-records.png" width="260" alt="Send my records"> <img src="images/39-record-attachment.png" width="260" alt="Evidence">
 
-Sends your records to the team admin. The admin checks them and adds them to the team records ([chapter 11 "Receive members' records"](#receive-members-records)).
+Sends your records to the team admin. The admin checks them and adds them to the team records ([chapter 11 "Receive members' records"](#receive-members-records)). **Until you are registered as a member, this is [Request to join]** ([Request to join](#request-to-join)).
 
 - Open it with [Send my records] in "︙" at the top right of the team list, in a row's menu, or in the team settings. Choose [Send to team] (**if you have not received the team data yet**, "A team whose data you have not received yet")
 - **The name sent** is your registered name in this team (or your profile name if you have not set one). Your gender and date of birth are sent with it

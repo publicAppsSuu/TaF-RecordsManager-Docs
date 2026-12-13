@@ -420,29 +420,30 @@ Sammle die Leistungen der Mitglieder in einem Team wie einer Schul-AG und sieh d
 ## 9. Wie Leistungen im Team fließen
 {: id="9-wie-leistungen-im-team-fließen"}
 
-**Die Team-Leistungen auf dem Gerät des Admins sind das Original.** Mitglieder senden ihre eigenen Leistungen an den Admin, der Admin prüft sie und fügt sie dem Team hinzu
-und gibt die Team-Daten an die Mitglieder weiter. Daten werden als Dateien weitergegeben (sende sie mit dem, was du sonst nutzt: E-Mail, Messenger, Cloud-Speicher usw.).
+**Die Teamleistungen auf dem Gerät des Admins sind maßgeblich.** Mitglieder senden zuerst eine **Beitrittsanfrage**, damit der Admin sie als Mitglied registriert, und senden danach ihre eigenen Leistungen an den Admin. Der Admin prüft sie, fügt sie dem Team hinzu und verteilt die Team-Daten an die Mitglieder. Daten werden als Dateien übergeben (verschicke sie mit dem, was du sonst nutzt: E-Mail, Messenger, Cloud-Speicher usw.).
 
 <pre class="mermaid">
 sequenceDiagram
     participant Admin as Admin
     participant Member as Mitglied
-    Note over Admin: Team erstellen, Mitglieder registrieren (Kapitel 11)
-    Admin-&gt;&gt;Member: ① Team-Daten verteilen (.tafteam, Verteilungspasswort)
-    Note over Member: ② Team-Daten importieren (Kapitel 12)
-    Member-&gt;&gt;Admin: ③ Meine Leistungen senden (.tafrec)
-    Note over Admin: ④ Leistungen von Mitgliedern empfangen (einzeln prüfen und dem Team hinzufügen)
-    Admin-&gt;&gt;Member: ⑤ Team-Daten erneut verteilen
-    Note over Member: ⑥ Importieren (mit dem Mitglied verknüpft, das du bist)
+    Note over Admin: Team erstellen (Kapitel 11)
+    Member-&gt;&gt;Admin: ① Beitrittsanfrage (.tafrec, Leistungen optional)
+    Note over Admin: ② Anfrage empfangen und Mitglied registrieren
+    Admin-&gt;&gt;Member: ③ Team-Daten verteilen (.tafteam, Verteilungspasswort)
+    Note over Member: ④ Team-Daten importieren (mit dem Mitglied verknüpft, das du bist)
+    Member-&gt;&gt;Admin: ⑤ Meine Leistungen senden (.tafrec)
+    Note over Admin: ⑥ Leistungen von Mitgliedern empfangen (einzeln prüfen und ins Team)
+    Admin-&gt;&gt;Member: ⑦ Team-Daten erneut verteilen
 </pre>
 
 | | Wer | Tut was | Siehe |
 |---|---|---|---|
-| ① | Admin | Erstellt ein Team, registriert Mitglieder und gibt die Team-Daten weiter | [Kapitel 11](#11-für-admins-team-erstellen-und-leistungen-sammeln) |
-| ② | Mitglied | Importiert die Team-Daten mit dem Verteilungspasswort und kann die Team-Leistungen und die Bestenliste ansehen | [Kapitel 12](#team-daten-importieren) |
-| ③ | Mitglied | Sendet nach einem Wettkampf seine Leistungen an den Admin (auch vor dem Erhalt der Team-Daten möglich) | [Kapitel 12](#meine-leistungen-senden) |
-| ④ | Admin | Prüft die erhaltenen Leistungen und fügt sie den Team-Leistungen hinzu | [Kapitel 11](#leistungen-von-mitgliedern-empfangen) |
-| ⑤⑥ | Admin → Mitglied | Gibt die aktualisierten Team-Daten erneut weiter, und die Mitglieder importieren sie. Danach werden ③–⑥ wiederholt | [Kapitel 11](#team-daten-verteilen) und [Kapitel 12](#team-daten-importieren) |
+| ① | Mitglied | Sendet eine [Beitrittsanfrage], um dem Admin mitzuteilen, dass es beitreten möchte. **Geht auch ganz ohne Leistungen** (auch für Trainer) | [Kapitel 12](#beitrittsanfrage) |
+| ② | Admin | Empfängt die Anfrage und registriert das Mitglied (mitgeschickte Leistungen können gleich hinzugefügt werden). Auf dem Mitglieder-Bildschirm sieht man, ob jemand registriert ist | [Kapitel 11](#leistungen-von-mitgliedern-empfangen) |
+| ③④ | Admin → Mitglied | Verteilt die Team-Daten; Mitglieder importieren sie mit dem Verteilungspasswort und sehen die Teamleistungen und Ranglisten. **Sobald du Team-Daten importierst, in denen du registriert bist, wird aus [Beitrittsanfrage] [Meine Leistungen senden]** | [Kapitel 11](#team-daten-verteilen) und [Kapitel 12](#team-daten-importieren) |
+| ⑤ | Mitglied | Sendet nach einem Wettkampf seine Leistungen an den Admin | [Kapitel 12](#meine-leistungen-senden) |
+| ⑥ | Admin | Prüft die empfangenen Leistungen und fügt sie den Teamleistungen hinzu | [Kapitel 11](#leistungen-von-mitgliedern-empfangen) |
+| ⑦ | Admin → Mitglied | Verteilt die aktualisierten Team-Daten erneut, Mitglieder importieren sie. Danach wiederholt sich ⑤–⑦ | [Kapitel 11](#team-daten-verteilen) und [Kapitel 12](#team-daten-importieren) |
 
 - Staffel- und Ekiden-Leistungen werden nicht von Mitgliedern gesendet; der Admin trägt sie als Team-Leistungen ein ([Kapitel 11](#team-leistungen-hinzufügen))
 - Die Daten des Admins sind das Original des Teams; löscht oder stellt ein Mitglied das Team auf seinem Gerät wieder her, kommt es also zurück, sobald der Admin es erneut weitergibt
@@ -454,7 +455,7 @@ sequenceDiagram
 |---|---|---|
 | **Admin** | Wer das Team erstellt hat, und vom Admin gewählte Mitglieder (beliebig viele) | Alles. Kann das Team-Admin-Passwort ändern, auch wenn es vergessen wurde, und Admins unter den Mitgliedern wählen |
 | **Helfer** | Jemand, dem der Admin das Team-Admin-Passwort genannt hat, etwa ein Statistiker | Den Bearbeitungsmodus starten, Mitglieder, Wettkämpfe und Leistungen bearbeiten und Team-Daten weitergeben |
-| **Mitglied** | Jemand, der die Team-Daten erhalten hat | Team-Leistungen und Bestenliste ansehen und eigene Leistungen senden |
+| **Mitglied** | Wer nach einer Beitrittsanfrage registriert wurde | Teamleistungen und Ranglisten ansehen, eigene Leistungen senden |
 
 - Um Admins zu ändern oder hinzuzufügen, wählt der Admin sie auf dem Bildschirm [Mitglieder] ([Kapitel 11 „Admins wählen“](#admins-wählen))
 - **Als Admin handeln können nur Personen mit Standard oder die Person, die das Team erstellt hat**. Personen mit Free können nicht als Admin handeln, auch wenn sie gewählt wurden ([Kapitel 8 „Tarif“](#tarif))
@@ -486,8 +487,8 @@ Bildschirme, die Admins und Mitglieder gleichermaßen nutzen.
 - Der Kreis links in einer Zeile ist die **Designfarbe** des Teams (siehe unten „Designfarbe“)
 - **Teams, in denen du Admin bist, tragen die Markierung „Admin“** ([Kapitel 11 „Admins wählen“](#admins-wählen)). Wurdest du zum Admin gewählt, hast aber Free, wird blass angezeigt, dass Standard nötig ist
 - „Registrierter Name“ unter der Zeile ist **dein Name in diesem Team** ([Kapitel 12 „Registrierter Name“](#registrierter-name)). Hast du keinen festgelegt, ist es dein Profilname
-- Das Menü (︙) rechts in einer Zeile hat nur [Meine Leistungen senden] und [Team-Daten importieren], die Mitglieder oft nutzen (sie sind auch in den Team-Einstellungen). Der Import von hier aus **nimmt nur die Daten dieses Teams an** (eine Datei für ein anderes Team zeigt „Import nicht möglich“)
-- „︙“ oben rechts enthält [Meine Leistungen senden] (du kannst auch vor dem Erhalt der Team-Daten senden) und [Neu anordnen]
+- Das Menü (︙) rechts in einer Zeile hat nur [Meine Leistungen senden] und [Team-Daten importieren], die Mitglieder oft nutzen (sie sind auch in den Team-Einstellungen). Der Import von hier aus **nimmt nur die Daten dieses Teams an** (eine Datei für ein anderes Team zeigt „Import nicht möglich“). **Bist du in diesem Team noch nicht registriert, steht dort [Beitrittsanfrage] statt [Meine Leistungen senden]** ([Kapitel 12 „Beitrittsanfrage“](#beitrittsanfrage)).
+- „︙“ oben rechts enthält [Meine Leistungen senden] und [Neu ordnen]. **Bist du noch in keinem Team registriert, steht dort [Beitrittsanfrage]** (auch ohne erhaltene Team-Daten möglich)
 
 <img src="images/69-teams-more.png" width="260" alt="Das Menü der Teamliste"> <img src="images/61-team-add.png" width="260" alt="Das Menü von [＋]">
 
@@ -533,7 +534,7 @@ Die Leiste unten bleibt auf dem Teambildschirm ([Team-Leistungen] ist hervorgeho
 | Gruppe | Einträge | Sichtbar | Passwort |
 |---|---|---|---|
 | Allgemein | [Mitglieder](#mitglieder), [Wettkämpfe](#5-die-wettkampfliste), [Eigene Disziplinen](#team-disziplinen), [Designfarbe](#designfarbe) | Immer (Hinzufügen, Bearbeiten und Löschen von Mitgliedern, Wettkämpfen und Disziplinen braucht den Bearbeitungsmodus) | Nicht nötig |
-| Leistungen teilen | [Team-Daten importieren](#team-daten-importieren), [Meine Leistungen senden](#meine-leistungen-senden), [Registrierter Name](#registrierter-name), [Dieses Mitglied bin nicht ich](#das-mitglied-das-du-bist) (wenn verknüpft; für Admins nicht sichtbar) | Immer | Nicht nötig |
+| Leistungen teilen | [Team-Daten importieren](#team-daten-importieren), [Meine Leistungen senden](#meine-leistungen-senden) (bis du registriert bist: [Beitrittsanfrage](#beitrittsanfrage)), [Registrierter Name](#registrierter-name), [Dieses Mitglied bin nicht ich](#das-mitglied-das-du-bist) (wenn verknüpft; für Admins nicht sichtbar) | Immer | Nicht nötig |
 | Bearbeitungsmodus | [Leistungen von Mitgliedern empfangen](#leistungen-von-mitgliedern-empfangen), [Team-Daten verteilen](#team-daten-verteilen), [Team umbenennen](#team-umbenennen), [Am PC bearbeiten (CSV)](#7-am-pc-bearbeiten-csv) | **Im Bearbeitungsmodus** | Bereits im Bearbeitungsmodus geprüft |
 | Admin | [Team-Admin-Passwort ändern](#team-admin-passwort-ändern) | **Admins** (auch außerhalb des Bearbeitungsmodus) | Das aktuelle Passwort ist nicht nötig |
 | Team-Daten auf diesem Gerät | [Aus Sicherung wiederherstellen](#aus-sicherung-wiederherstellen), [Team löschen](#team-löschen) | Immer | **Admins geben das Team-Admin-Passwort ein**. Andere bestätigen nur |
@@ -617,6 +618,7 @@ Tippe oben rechts auf dem Teambildschirm auf „︙“ → [Bearbeitungsmodus], 
 - **Das Mitglied, das du bist, wird mit dem von dir gewählten registrierten Namen gezeigt, markiert als „Du (registriert als …)“** (andere sehen den vom Admin registrierten Namen; [Kapitel 12 „Das Mitglied, das du bist“](#das-mitglied-das-du-bist))
 - Admin-Mitglieder tragen die Markierung „Admin“
 - In der japanischen Version haben Mitglieder zusätzlich eine Lesung (Hiragana), nach der sie nach Namen sortiert werden
+- **Noch nicht registrierte Mitglieder sind mit „Nicht registriert“ markiert** (von ihnen hast du weder eine Beitrittsanfrage noch Leistungen erhalten). Ein von Hand hinzugefügtes Mitglied wird ebenfalls registriert, wenn du eine Beitrittsanfrage oder Leistungen empfängst und diesem Mitglied zuordnest ([Leistungen von Mitgliedern empfangen](#leistungen-von-mitgliedern-empfangen))
 
 ### Admins wählen
 {: id="admins-wählen"}
@@ -626,7 +628,7 @@ Tippe oben rechts auf dem Teambildschirm auf „︙“ → [Bearbeitungsmodus], 
 **Admins können unter den Mitgliedern Admins wählen** (beliebig viele; zum Beispiel, um vor dem Abschluss an Jüngere zu übergeben). Tippe im Bearbeitungsmodus in [Mitglieder] auf eine Zeile, wähle im Bearbeitungsdialog unter **[Rolle]** [Admin] oder [Mitglied] und tippe dann auf [Bearbeiten].
 
 - [Rolle] ist nur **für Personen sichtbar, die als Admin handeln können**
-- Zu Admins machen lassen sich nur **Mitglieder, die schon Leistungen gesendet haben** (damit klar ist, wessen Gerät es ist). Bei anderen Mitgliedern lässt sich [Admin] nicht wählen, und eine Nachricht besagt, dass es möglich wird, sobald das Mitglied dir Leistungen sendet
+- Nur **registrierte Mitglieder** (die dir Leistungen oder eine Beitrittsanfrage geschickt haben) können Admins werden (damit klar ist, wessen Gerät es ist). Bei anderen lässt sich [Admin] nicht wählen, und ein Hinweis sagt, dass es geht, sobald das Mitglied dir Leistungen oder eine Beitrittsanfrage schickt. **Auch Trainer und andere ohne Leistungen können nach einer Beitrittsanfrage Admin werden**
 - **Der letzte Admin kann nicht entfernt werden** ([Mitglied] lässt sich nicht wählen). Um dich selbst zu entfernen, mache zuerst ein anderes Mitglied zum Admin
 - Nach der Wahl **verteile die Team-Daten**. Importieren sie sie, werden sie auf ihrem Gerät Admin (oder hören auf, es zu sein, wenn du sie entfernt hast)
 - **Haben sie Free, können sie erst als Admin handeln, wenn sie Standard haben** ([Kapitel 8 „Tarif“](#tarif))
@@ -659,6 +661,10 @@ Tippe im Bearbeitungsmodus unten rechts auf [＋] (oder auf [＋] in einer Wettk
 <img src="images/40-merge-member.png" width="260" alt="Absender und Mitglied"> <img src="images/41-merge-records.png" width="260" alt="Leistungen prüfen">
 
 Im Bearbeitungsmodus [Leistungen von Mitgliedern empfangen] in den Team-Einstellungen. Wähle die von einem Mitglied gesendete Datei (`.tafrec`; [Kapitel 12 „Meine Leistungen senden“](#meine-leistungen-senden)), und es öffnet sich ein Bildschirm, um **die Leistungen einzeln zu prüfen**, bevor sie den Team-Leistungen hinzugefügt werden.
+
+<img src="images/71-merge-join-request.png" width="260" alt="Beitrittsanfrage">
+
+Ist die Datei eine **Beitrittsanfrage**, steht oben „Beitrittsanfrage“. Lege fest, welches Mitglied es ist („Absender“ unten), und tippe **ohne Leistungen zu markieren auf [Als Mitglied registrieren]**, um es als Mitglied zu registrieren (mitgeschickte Leistungen kannst du markieren und gleich hinzufügen). Verteile danach die Team-Daten ([Team-Daten verteilen](#team-daten-verteilen)).
 
 - **Absender**: Name, Geschlecht und Geburtsdatum. Entscheide, **wessen Leistungen das sind**
   - Bei einem Mitglied, dessen Leistungen du schon einmal übernommen hast (oder das deine weitergegebenen Team-Daten erhalten hat), **wird es automatisch entschieden** (über die Mitglieds-ID zugeordnet; dieselbe Person, auch wenn sich der Name geändert hat)
@@ -710,7 +716,19 @@ Im Bearbeitungsmodus [Team umbenennen] in den Team-Einstellungen. Gib den neuen 
 ## 12. Für Mitglieder (einem Team beitreten und Leistungen senden)
 {: id="12-für-mitglieder-einem-team-beitreten-und-leistungen-senden"}
 
-In der Reihenfolge, in der ein Mitglied sie nutzt, vom Erhalt der Team-Daten vom Admin bis zum Senden deiner Leistungen.
+In der Reihenfolge, in der ein Mitglied sie nutzt: von der Beitrittsanfrage über den Empfang der Team-Daten bis zum Senden deiner Leistungen.
+
+### Beitrittsanfrage
+{: id="beitrittsanfrage"}
+
+<img src="images/70-join-request.png" width="260" alt="Beitrittsanfrage">
+
+**Um einem Team beizutreten, sende zuerst eine [Beitrittsanfrage].** Name, Geschlecht und Geburtsdatum gehen an den Admin, der dich als Mitglied registriert ([Kapitel 11 „Leistungen von Mitgliedern empfangen“](#leistungen-von-mitgliedern-empfangen)). **Das geht auch ganz ohne Leistungen**, sodass auch Trainer und andere ohne Leistungen so Mitglied werden können.
+
+- Öffne sie über [Beitrittsanfrage] in „︙“ oben rechts in der Teamliste (hast du die Team-Daten schon, auch über das Menü einer Zeile oder die Team-Einstellungen). Wähle [An Team senden] (**hast du die Team-Daten noch nicht erhalten**, „Ein Team, dessen Daten du noch nicht erhalten hast“)
+- Hast du Leistungen zu senden, kannst du sie wie bei [Meine Leistungen senden](#meine-leistungen-senden) auswählen und mitschicken. Sonst sende sie ohne Markierung
+- [Anfrage senden] öffnet den Teilen-Bildschirm des Handys. Sende sie an den Admin
+- **Wenn du die Team-Daten importierst, in denen dich der Admin registriert und die er verteilt hat, wirst du mit diesem Mitglied verknüpft ([Das Mitglied, das du bist](#das-mitglied-das-du-bist)) und aus [Beitrittsanfrage] wird [Meine Leistungen senden].** Bis dahin bleibt es [Beitrittsanfrage] (du darfst sie erneut senden)
 
 ### Team-Daten importieren
 {: id="team-daten-importieren"}
@@ -745,7 +763,7 @@ Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (a
 **Welches Mitglied du bist, entscheidet der Admin** (es gibt keinen Bildschirm, auf dem du es selbst wählst). Wenn der Admin die von dir gesendeten Leistungen übernimmt ([Kapitel 11 „Leistungen von Mitgliedern empfangen“](#leistungen-von-mitgliedern-empfangen)), wirst du **automatisch mit diesem Mitglied verknüpft**, sobald du die vom Admin erneut weitergegebenen Team-Daten importierst.
 
 - Nach dem Verknüpfen werden deine Leistungen auf dem Teambildschirm **mit deinem registrierten Namen** gezeigt (andere sehen den vom Admin registrierten Namen). Danach musst du Namen und Ähnliches nicht mehr mit deinen Leistungen senden
-- Hast du noch keine Leistungen gesendet, bist du nicht verknüpft (importieren kannst du trotzdem)
+- Hast du noch weder eine Beitrittsanfrage noch Leistungen gesendet, wirst du nicht verknüpft (importieren kannst du trotzdem)
 - **Hat der Admin dich mit jemand anderem verknüpft (etwa einem Mitglied gleichen Namens)**:
   - Bemerkt es der Admin, wählt er mit [Anderes Mitglied wählen] neu und gibt die Team-Daten erneut weiter; **beim Import wirst du automatisch mit dem richtigen Mitglied neu verknüpft** (du musst nichts tun)
   - Bemerkst du es, tippe auf [Dieses Mitglied bin nicht ich]. Es befindet sich unter „Leistungen teilen“ in den Team-Einstellungen (neben Name, Geschlecht und Geburtsdatum des verknüpften Mitglieds) und in „Deine Leistungen importieren?“ oben. Die Verknüpfung wird gelöst, und beim nächsten Import wirst du nicht mit diesem Mitglied verknüpft. **Sag dem Team-Admin Bescheid**, damit er deine Leistungen erneut übernimmt
@@ -765,7 +783,7 @@ Lass das Feld leer und tippe auf [Übernehmen], um zu deinem Profilnamen zurück
 
 <img src="images/38-send-records.png" width="260" alt="Meine Leistungen senden"> <img src="images/39-record-attachment.png" width="260" alt="Nachweis">
 
-Sendet deine Leistungen an den Team-Admin. Der Admin prüft sie und fügt sie den Team-Leistungen hinzu ([Kapitel 11 „Leistungen von Mitgliedern empfangen“](#leistungen-von-mitgliedern-empfangen)).
+Sendet deine Leistungen an den Team-Admin. Der Admin prüft sie und fügt sie den Team-Leistungen hinzu ([Kapitel 11 „Leistungen von Mitgliedern empfangen“](#leistungen-von-mitgliedern-empfangen)). **Bis du als Mitglied registriert bist, steht hier [Beitrittsanfrage]** ([Beitrittsanfrage](#beitrittsanfrage)).
 
 - Öffne es mit [Meine Leistungen senden] unter „︙“ oben rechts in der Teamliste, im Menü einer Zeile oder in den Team-Einstellungen. Wähle [An Team senden] (**hast du die Team-Daten noch nicht erhalten**, „Ein Team, dessen Daten du noch nicht erhalten hast“)
 - **Der gesendete Name** ist dein registrierter Name in diesem Team (oder dein Profilname, wenn du keinen festgelegt hast). Geschlecht und Geburtsdatum werden mitgesendet

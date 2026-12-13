@@ -420,29 +420,30 @@ Raccogli i risultati dei membri in una squadra, come un gruppo sportivo scolasti
 ## 9. Come circolano i risultati in una squadra
 {: id="9-come-circolano-i-risultati-in-una-squadra"}
 
-**I risultati della squadra sul dispositivo dell’amministratore sono la copia di riferimento.** I membri inviano i propri risultati all’amministratore, che li controlla e li aggiunge alla squadra,
-e consegna i dati della squadra ai membri. I dati si consegnano come file (inviali con ciò che usi di solito: e-mail, messaggistica, archiviazione cloud, ecc.).
+**I risultati della squadra sul dispositivo dell’amministratore sono quelli di riferimento.** I membri inviano prima una **richiesta di adesione** perché l’amministratore li registri come membri, e poi inviano i propri risultati all’amministratore. L’amministratore li controlla, li aggiunge alla squadra e distribuisce i dati della squadra ai membri. I dati si scambiano come file (inviali con ciò che usi di solito: e-mail, messaggi, cloud, ecc.).
 
 <pre class="mermaid">
 sequenceDiagram
     participant Admin as Amministratore
     participant Member as Membro
-    Note over Admin: Creare una squadra, registrare i membri (capitolo 11)
-    Admin-&gt;&gt;Member: ① Distribuire i dati della squadra (.tafteam, password di distribuzione)
-    Note over Member: ② Importare i dati della squadra (capitolo 12)
-    Member-&gt;&gt;Admin: ③ Inviare i miei risultati (.tafrec)
-    Note over Admin: ④ Ricevere i risultati dei membri (controllarli uno a uno e aggiungerli alla squadra)
-    Admin-&gt;&gt;Member: ⑤ Distribuire di nuovo i dati della squadra
-    Note over Member: ⑥ Importare (collegato al membro che sei tu)
+    Note over Admin: Creare una squadra (capitolo 11)
+    Member-&gt;&gt;Admin: ① Richiesta di adesione (.tafrec, risultati facoltativi)
+    Note over Admin: ② Ricevere la richiesta e registrare il membro
+    Admin-&gt;&gt;Member: ③ Distribuire i dati della squadra (.tafteam, password di distribuzione)
+    Note over Member: ④ Importare i dati della squadra (collegato al membro che sei tu)
+    Member-&gt;&gt;Admin: ⑤ Inviare i miei risultati (.tafrec)
+    Note over Admin: ⑥ Ricevere i risultati dei membri (controllarli uno a uno e aggiungerli)
+    Admin-&gt;&gt;Member: ⑦ Ridistribuire i dati della squadra
 </pre>
 
 | | Chi | Cosa fa | Vedi |
 |---|---|---|---|
-| ① | Amministratore | Crea una squadra, registra i membri e consegna i dati della squadra | [Capitolo 11](#11-per-gli-amministratori-creare-una-squadra-e-raccogliere-i-risultati) |
-| ② | Membro | Importa i dati della squadra con la password di distribuzione e può vedere i risultati e la classifica della squadra | [Capitolo 12](#importare-i-dati-della-squadra) |
-| ③ | Membro | Dopo una gara, invia i propri risultati all’amministratore (possibile anche prima di ricevere i dati della squadra) | [Capitolo 12](#inviare-i-miei-risultati) |
-| ④ | Amministratore | Controlla i risultati ricevuti e li aggiunge ai risultati della squadra | [Capitolo 11](#ricevere-i-risultati-dei-membri) |
-| ⑤⑥ | Amministratore → membro | Consegna di nuovo i dati aggiornati e i membri li importano. Da lì in poi si ripetono ③–⑥ | [Capitolo 11](#distribuire-i-dati-della-squadra) e [capitolo 12](#importare-i-dati-della-squadra) |
+| ① | Membro | Invia una [Richiesta di adesione] per dire all’amministratore che vuole entrare. **Si può inviare anche senza risultati** (anche gli allenatori) | [Capitolo 12](#richiesta-di-adesione) |
+| ② | Amministratore | Riceve la richiesta e registra il membro (aggiungendo gli eventuali risultati inviati). La schermata dei membri mostra se ciascuno è registrato | [Capitolo 11](#ricevere-i-risultati-dei-membri) |
+| ③④ | Amministratore → membro | Distribuisce i dati della squadra e i membri li importano con la password di distribuzione, così vedono risultati e classifiche della squadra. **Quando importi dati della squadra in cui sei registrato, [Richiesta di adesione] diventa [Invia i miei risultati]** | [Capitolo 11](#distribuire-i-dati-della-squadra) e [capitolo 12](#importare-i-dati-della-squadra) |
+| ⑤ | Membro | Dopo una gara, invia i propri risultati all’amministratore | [Capitolo 12](#inviare-i-miei-risultati) |
+| ⑥ | Amministratore | Controlla i risultati ricevuti e li aggiunge a quelli della squadra | [Capitolo 11](#ricevere-i-risultati-dei-membri) |
+| ⑦ | Amministratore → membro | Ridistribuisce i dati aggiornati e i membri li importano. Da lì si ripete ⑤–⑦ | [Capitolo 11](#distribuire-i-dati-della-squadra) e [capitolo 12](#importare-i-dati-della-squadra) |
 
 - I risultati di staffette ed ekiden non vengono inviati dai membri; li inserisce l’amministratore come risultati della squadra ([capitolo 11](#aggiungere-risultati-della-squadra))
 - I dati dell’amministratore sono la copia di riferimento della squadra, quindi anche se un membro elimina o ripristina la squadra sul suo dispositivo, torna quando l’amministratore la consegna di nuovo
@@ -454,7 +455,7 @@ sequenceDiagram
 |---|---|---|
 | **Amministratore** | Chi ha creato la squadra e i membri scelti dall’amministratore (quanti se ne vuole) | Tutto. Può cambiare la password di gestione della squadra anche se è stata dimenticata, e scegliere amministratori tra i membri |
 | **Aiutante** | Qualcuno a cui l’amministratore ha detto la password di gestione della squadra, come un addetto ai risultati | Entrare in modalità modifica, modificare membri, gare e risultati e consegnare i dati della squadra |
-| **Membro** | Chi ha ricevuto i dati della squadra | Vedere i risultati e la classifica della squadra e inviare i propri risultati |
+| **Membro** | Chi è stato registrato dopo aver inviato una richiesta di adesione | Vedere risultati e classifiche della squadra, inviare i propri risultati |
 
 - Per cambiare o aggiungere amministratori, l’amministratore li sceglie nella schermata [Membri] ([capitolo 11 «Scegliere gli amministratori»](#scegliere-gli-amministratori))
 - **Solo chi ha Standard, o chi ha creato la squadra, può agire da amministratore**. Chi ha Free non può agire da amministratore anche se viene scelto ([capitolo 8 «Piano»](#piano))
@@ -486,8 +487,8 @@ Aprilo con [Risultati squadra] nella barra in basso. Le squadre sul dispositivo 
 - Il cerchio a sinistra di una riga è il **colore del tema** della squadra (vedi «Colore del tema» più sotto)
 - **Le squadre in cui sei amministratore mostrano il segno «Amministratore»** ([capitolo 11 «Scegliere gli amministratori»](#scegliere-gli-amministratori)). Se sei stato scelto come amministratore ma hai Free, viene indicato in grigio che serve Standard
 - «Nome registrato» sotto la riga è **il tuo nome in questa squadra** ([capitolo 12 «Nome registrato»](#nome-registrato)). Se non l’hai impostato, è il nome del profilo
-- Il menu (︙) a destra di una riga contiene solo [Invia i miei risultati] e [Importa dati della squadra], che i membri usano spesso (sono anche nelle impostazioni della squadra). L’importazione da qui **accetta solo i dati di quella squadra** (un file di un’altra squadra mostra «Impossibile importare»)
-- «︙» in alto a destra contiene [Invia i miei risultati] (puoi inviare anche prima di ricevere i dati della squadra) e [Riordina]
+- Il menu (︙) a destra di una riga contiene solo [Invia i miei risultati] e [Importa dati della squadra], che i membri usano spesso (sono anche nelle impostazioni della squadra). L’importazione da qui **accetta solo i dati di quella squadra** (un file di un’altra squadra mostra «Impossibile importare»). **Se non sei ancora registrato in quella squadra, al posto di [Invia i miei risultati] compare [Richiesta di adesione]** ([capitolo 12 «Richiesta di adesione»](#richiesta-di-adesione)).
+- «︙» in alto a destra contiene [Invia i miei risultati] e [Riordina]. **Se non sei ancora registrato in nessuna squadra, compare [Richiesta di adesione]** (si può inviare anche prima di ricevere i dati della squadra)
 
 <img src="images/69-teams-more.png" width="260" alt="Il menu dell’elenco delle squadre"> <img src="images/61-team-add.png" width="260" alt="Il menu di [＋]">
 
@@ -533,7 +534,7 @@ Aprile con «︙» in alto a destra nella schermata della squadra → [Impostazi
 | Gruppo | Voci | Mostrato | Password |
 |---|---|---|---|
 | Generale | [Membri](#membri), [Gare](#5-lelenco-delle-gare), [Discipline aggiunte](#discipline-della-squadra), [Colore del tema](#colore-del-tema) | Sempre (aggiungere, modificare ed eliminare membri, gare e discipline richiede la modalità modifica) | Non serve |
-| Condivisione dei risultati | [Importa dati della squadra](#importare-i-dati-della-squadra), [Invia i miei risultati](#inviare-i-miei-risultati), [Nome registrato](#nome-registrato), [Questo membro non sono io](#il-membro-che-sei-tu) (quando c’è un collegamento; non mostrato agli amministratori) | Sempre | Non serve |
+| Condivisione dei risultati | [Importa dati della squadra](#importare-i-dati-della-squadra), [Invia i miei risultati](#inviare-i-miei-risultati) (finché non sei registrato, [Richiesta di adesione](#richiesta-di-adesione)), [Nome registrato](#nome-registrato), [Questo membro non sono io](#il-membro-che-sei-tu) (quando c’è un collegamento; non mostrato agli amministratori) | Sempre | Non serve |
 | Modalità modifica | [Ricevi risultati dei membri](#ricevere-i-risultati-dei-membri), [Distribuisci dati della squadra](#distribuire-i-dati-della-squadra), [Rinomina squadra](#rinominare-la-squadra), [Modifica su PC (CSV)](#7-modifica-su-pc-csv) | **In modalità modifica** | Già verificata dalla modalità modifica |
 | Amministratore | [Cambia password di gestione della squadra](#cambiare-la-password-di-gestione-della-squadra) | **Amministratori** (anche fuori dalla modalità modifica) | La password attuale non serve |
 | Dati della squadra su questo dispositivo | [Ripristina da backup](#ripristinare-da-backup), [Elimina squadra](#eliminare-la-squadra) | Sempre | **Gli amministratori inseriscono la password di gestione della squadra**. Gli altri confermano soltanto |
@@ -617,6 +618,7 @@ Tocca «︙» in alto a destra nella schermata della squadra → [Modalità modi
 - **Il membro che sei tu è mostrato con il nome registrato che hai scelto, indicato come «Tu (registrato come …)»** (gli altri vedono il nome registrato dall’amministratore; [capitolo 12 «Il membro che sei tu»](#il-membro-che-sei-tu))
 - I membri amministratori hanno il segno «Amministratore»
 - Nella versione giapponese i membri hanno anche una lettura (hiragana) usata per ordinarli per nome
+- **I membri non ancora registrati riportano «Non registrato»** (da loro non hai ancora ricevuto né una richiesta di adesione né risultati). Anche un membro aggiunto a mano diventa registrato quando ricevi una richiesta di adesione o dei risultati e li assegni a quel membro ([Ricevere i risultati dei membri](#ricevere-i-risultati-dei-membri))
 
 ### Scegliere gli amministratori
 {: id="scegliere-gli-amministratori"}
@@ -626,7 +628,7 @@ Tocca «︙» in alto a destra nella schermata della squadra → [Modalità modi
 **Gli amministratori possono scegliere amministratori tra i membri** (quanti se ne vuole; per esempio per passare il testimone ai più giovani prima del diploma). In modalità modifica, tocca una riga in [Membri], scegli [Amministratore] o [Membro] in **[Ruolo]** nella finestra di modifica e poi tocca [Modifica].
 
 - [Ruolo] è mostrato **solo a chi può agire da amministratore**
-- Possono diventare amministratori solo **i membri che hanno già inviato risultati** (perché sia chiaro di chi è il dispositivo). Per gli altri membri [Amministratore] non si può scegliere, e un messaggio indica che sarà possibile quando il membro ti avrà inviato dei risultati
+- Possono diventare amministratori solo i **membri registrati** (che ti hanno inviato risultati o una richiesta di adesione), così si sa di quale dispositivo si tratta. Per gli altri non si può scegliere [Amministratore] e un messaggio dice che sarà possibile quando ti avranno inviato risultati o una richiesta di adesione. **Allenatori e altre persone senza risultati possono diventare amministratori dopo aver inviato una richiesta di adesione**
 - **L’ultimo amministratore non può essere rimosso** ([Membro] non si può scegliere). Per rimuovere te stesso, rendi prima amministratore un altro membro
 - Dopo la scelta, **distribuisci i dati della squadra**. Quando li importano, diventano amministratori sul loro dispositivo (o smettono di esserlo se li hai rimossi)
 - **Se hanno Free, non possono agire da amministratore finché non hanno Standard** ([capitolo 8 «Piano»](#piano))
@@ -659,6 +661,10 @@ In modalità modifica, tocca [＋] in basso a destra (o il [＋] nell’intestaz
 <img src="images/40-merge-member.png" width="260" alt="Mittente e membro"> <img src="images/41-merge-records.png" width="260" alt="Controllare i risultati">
 
 In modalità modifica, [Ricevi risultati dei membri] nelle impostazioni della squadra. Scegli il file inviato da un membro (`.tafrec`; [capitolo 12 «Inviare i miei risultati»](#inviare-i-miei-risultati)) e si apre una schermata per **controllare i risultati uno a uno** prima di aggiungerli ai risultati della squadra.
+
+<img src="images/71-merge-join-request.png" width="260" alt="Richiesta di adesione">
+
+Se il file è una **richiesta di adesione**, in alto compare «Richiesta di adesione». Stabilisci di quale membro si tratta («Mittente» sotto) e tocca **[Registra come membro] senza selezionare risultati** per registrarlo come membro (se sono arrivati risultati, puoi selezionarli e aggiungerli insieme). Dopo la registrazione, distribuisci i dati della squadra ([Distribuire i dati della squadra](#distribuire-i-dati-della-squadra)).
 
 - **Mittente**: nome, sesso e data di nascita. Decidi **di chi sono questi risultati**
   - Per un membro di cui hai già unito i risultati (o che ha ricevuto i dati della squadra che hai consegnato), **viene deciso automaticamente** (identificato tramite ID membro; è la stessa persona anche se il nome è cambiato)
@@ -710,7 +716,19 @@ In modalità modifica, [Rinomina squadra] nelle impostazioni della squadra. Inse
 ## 12. Per i membri (entrare in una squadra e inviare i risultati)
 {: id="12-per-i-membri-entrare-in-una-squadra-e-inviare-i-risultati"}
 
-Nell’ordine in cui le usa un membro, dalla ricezione dei dati della squadra dall’amministratore all’invio dei tuoi risultati.
+Nell’ordine in cui li usa un membro: dall’invio della richiesta di adesione alla ricezione dei dati della squadra e all’invio dei tuoi risultati.
+
+### Richiesta di adesione
+{: id="richiesta-di-adesione"}
+
+<img src="images/70-join-request.png" width="260" alt="Richiesta di adesione">
+
+**Per entrare in una squadra, invia prima una [Richiesta di adesione].** Nome, sesso e data di nascita arrivano all’amministratore, che ti registra come membro ([capitolo 11 «Ricevere i risultati dei membri»](#ricevere-i-risultati-dei-membri)). **Si può inviare anche senza risultati**, quindi anche allenatori e altre persone senza risultati possono diventare membri da qui.
+
+- Aprila con [Richiesta di adesione] in «︙» in alto a destra nell’elenco delle squadre (se hai già i dati della squadra, anche dal menu di una riga o dalle impostazioni della squadra). Scegli [Invia alla squadra] (**se non hai ancora ricevuto i dati della squadra**, «Una squadra di cui non hai ancora ricevuto i dati»)
+- Se hai risultati da inviare, puoi sceglierli e inviarli insieme, come in [Inviare i miei risultati](#inviare-i-miei-risultati). Altrimenti inviala senza selezionare nulla
+- [Invia richiesta] apre la schermata di condivisione del telefono. Inviala all’amministratore
+- **Quando importi i dati della squadra in cui l’amministratore ti ha registrato, vieni collegato a quel membro ([Il membro che sei tu](#il-membro-che-sei-tu)) e [Richiesta di adesione] diventa [Invia i miei risultati].** Fino ad allora resta [Richiesta di adesione] (puoi inviarla di nuovo)
 
 ### Importare i dati della squadra
 {: id="importare-i-dati-della-squadra"}
@@ -745,7 +763,7 @@ Da [＋] in basso a destra nell’elenco delle squadre → [Importa dati della s
 **Quale membro sei tu lo decide l’amministratore** (non c’è una schermata per sceglierlo tu). Quando l’amministratore unisce i risultati che hai inviato ([capitolo 11 «Ricevere i risultati dei membri»](#ricevere-i-risultati-dei-membri)), vieni **collegato automaticamente a quel membro** quando importi i dati che l’amministratore consegna di nuovo.
 
 - Una volta collegato, i tuoi risultati nella schermata della squadra sono mostrati **con il tuo nome registrato** (gli altri vedono il nome registrato dall’amministratore). Da lì in poi non devi più inviare il tuo nome e il resto con i risultati
-- Se non hai ancora inviato risultati, non sei collegato (puoi comunque importare)
+- Se non hai ancora inviato né una richiesta di adesione né risultati, non vieni collegato (puoi comunque importare)
 - **Se l’amministratore ti ha collegato a qualcun altro (un membro con lo stesso nome, per esempio)**:
   - Se se ne accorge l’amministratore, sceglie di nuovo con [Scegli un altro membro] e consegna di nuovo i dati della squadra, **vieni ricollegato automaticamente al membro giusto quando li importi** (non devi fare nulla)
   - Se te ne accorgi tu, tocca [Questo membro non sono io]. Si trova in «Condivisione dei risultati» nelle impostazioni della squadra (accanto a nome, sesso e data di nascita del membro collegato) e in «Importare i tuoi risultati?» sopra. Il collegamento viene rimosso e alla prossima importazione non verrai collegato a quel membro. **Avvisa l’amministratore della squadra** perché unisca di nuovo i tuoi risultati
@@ -765,7 +783,7 @@ Lascialo vuoto e tocca [Imposta] per tornare al nome del profilo. **Il nome digi
 
 <img src="images/38-send-records.png" width="260" alt="Invia i miei risultati"> <img src="images/39-record-attachment.png" width="260" alt="Prova">
 
-Invia i tuoi risultati all’amministratore della squadra. L’amministratore li controlla e li aggiunge ai risultati della squadra ([capitolo 11 «Ricevere i risultati dei membri»](#ricevere-i-risultati-dei-membri)).
+Invia i tuoi risultati all’amministratore della squadra. L’amministratore li controlla e li aggiunge ai risultati della squadra ([capitolo 11 «Ricevere i risultati dei membri»](#ricevere-i-risultati-dei-membri)). **Finché non sei registrato come membro, qui compare [Richiesta di adesione]** ([Richiesta di adesione](#richiesta-di-adesione)).
 
 - Aprilo con [Invia i miei risultati] in «︙» in alto a destra nell’elenco delle squadre, nel menu di una riga o nelle impostazioni della squadra. Scegli [Invia alla squadra] (**se non hai ancora ricevuto i dati della squadra**, «Una squadra di cui non hai ancora ricevuto i dati»)
 - **Il nome inviato** è il tuo nome registrato in questa squadra (o il nome del profilo se non l’hai impostato). Sesso e data di nascita vengono inviati insieme
