@@ -420,29 +420,30 @@ Réunissez les performances des membres dans une équipe, comme un club scolaire
 ## 9. Comment circulent les performances dans une équipe
 {: id="9-comment-circulent-les-performances-dans-une-équipe"}
 
-**Les performances de l’équipe sur l’appareil de l’administrateur sont la version de référence.** Les membres envoient leurs propres performances à l’administrateur, qui les vérifie, les ajoute à l’équipe
-et transmet les données de l’équipe aux membres. Les données se transmettent sous forme de fichiers (envoyez-les avec ce que vous utilisez d’habitude : e-mail, messagerie, stockage en ligne, etc.).
+**Les performances de l’équipe sur l’appareil de l’administrateur font référence.** Les membres envoient d’abord une **demande d’adhésion** pour que l’administrateur les inscrive comme membres, puis envoient leurs propres performances à l’administrateur. L’administrateur les vérifie, les ajoute à l’équipe et distribue les données d’équipe aux membres. Les données s’échangent sous forme de fichiers (envoyez-les avec ce que vous utilisez d’habitude : e-mail, messagerie, stockage en ligne, etc.).
 
 <pre class="mermaid">
 sequenceDiagram
     participant Admin as Administrateur
     participant Member as Membre
-    Note over Admin: Créer une équipe, enregistrer les membres (chapitre 11)
-    Admin-&gt;&gt;Member: ① Distribuer les données d’équipe (.tafteam, mot de passe de distribution)
-    Note over Member: ② Importer les données d’équipe (chapitre 12)
-    Member-&gt;&gt;Admin: ③ Envoyer mes performances (.tafrec)
-    Note over Admin: ④ Recevoir les performances des membres (vérifier chacune et l’ajouter à l’équipe)
-    Admin-&gt;&gt;Member: ⑤ Distribuer à nouveau les données d’équipe
-    Note over Member: ⑥ Importer (lié au membre qui est vous)
+    Note over Admin: Créer une équipe (chapitre 11)
+    Member-&gt;&gt;Admin: ① Demande d’adhésion (.tafrec, performances facultatives)
+    Note over Admin: ② Recevoir la demande et inscrire le membre
+    Admin-&gt;&gt;Member: ③ Distribuer les données d’équipe (.tafteam, mot de passe de distribution)
+    Note over Member: ④ Importer les données d’équipe (lié au membre qui est vous)
+    Member-&gt;&gt;Admin: ⑤ Envoyer mes performances (.tafrec)
+    Note over Admin: ⑥ Recevoir les performances des membres (vérifier chacune et l’ajouter)
+    Admin-&gt;&gt;Member: ⑦ Redistribuer les données d’équipe
 </pre>
 
 | | Qui | Fait quoi | Voir |
 |---|---|---|---|
-| ① | Administrateur | Crée une équipe, enregistre les membres et transmet les données de l’équipe | [Chapitre 11](#11-pour-les-administrateurs-créer-une-équipe-et-réunir-les-performances) |
-| ② | Membre | Importe les données de l’équipe avec le mot de passe de distribution et peut consulter les performances et le classement de l’équipe | [Chapitre 12](#importer-les-données-déquipe) |
-| ③ | Membre | Après une compétition, envoie ses performances à l’administrateur (possible même avant d’avoir reçu les données de l’équipe) | [Chapitre 12](#envoyer-mes-performances) |
-| ④ | Administrateur | Vérifie les performances reçues et les ajoute aux performances de l’équipe | [Chapitre 11](#recevoir-les-performances-des-membres) |
-| ⑤⑥ | Administrateur → membre | Transmet à nouveau les données mises à jour, et les membres les importent. Ensuite, on répète ③–⑥ | [Chapitre 11](#distribuer-les-données-déquipe) et [chapitre 12](#importer-les-données-déquipe) |
+| ① | Membre | Envoie une [Demande d’adhésion] pour dire à l’administrateur qu’il veut rejoindre l’équipe. **Possible même sans aucune performance** (entraîneurs compris) | [Chapitre 12](#demande-dadhésion) |
+| ② | Administrateur | Reçoit la demande et inscrit le membre (en ajoutant les performances jointes, le cas échéant). L’écran des membres indique si chacun est inscrit | [Chapitre 11](#recevoir-les-performances-des-membres) |
+| ③④ | Administrateur → membre | Distribue les données d’équipe ; les membres les importent avec le mot de passe de distribution et voient les performances et classements de l’équipe. **Une fois importées des données d’équipe où vous êtes inscrit, [Demande d’adhésion] devient [Envoyer mes performances]** | [Chapitre 11](#distribuer-les-données-déquipe) et [chapitre 12](#importer-les-données-déquipe) |
+| ⑤ | Membre | Après une compétition, envoie ses performances à l’administrateur | [Chapitre 12](#envoyer-mes-performances) |
+| ⑥ | Administrateur | Vérifie les performances reçues et les ajoute à celles de l’équipe | [Chapitre 11](#recevoir-les-performances-des-membres) |
+| ⑦ | Administrateur → membre | Redistribue les données mises à jour et les membres les importent. Ensuite, on répète ⑤–⑦ | [Chapitre 11](#distribuer-les-données-déquipe) et [chapitre 12](#importer-les-données-déquipe) |
 
 - Les performances de relais et d’ekiden ne sont pas envoyées par les membres ; l’administrateur les saisit comme performances de l’équipe ([chapitre 11](#ajouter-des-performances-déquipe))
 - Les données de l’administrateur sont la référence de l’équipe : même si un membre supprime ou restaure l’équipe sur son appareil, elle revient quand l’administrateur la transmet à nouveau
@@ -454,7 +455,7 @@ sequenceDiagram
 |---|---|---|
 | **Administrateur** | La personne qui a créé l’équipe, et les membres choisis par l’administrateur (autant que voulu) | Tout. Peut changer le mot de passe d’administration même s’il a été oublié, et choisir des administrateurs parmi les membres |
 | **Assistant** | Une personne à qui l’administrateur a communiqué le mot de passe d’administration, comme un responsable des performances | Passer en mode édition, modifier les membres, les compétitions et les performances, et transmettre les données de l’équipe |
-| **Membre** | Une personne qui a reçu les données de l’équipe | Consulter les performances et le classement de l’équipe, et envoyer ses propres performances |
+| **Membre** | Personne inscrite après avoir envoyé une demande d’adhésion | Voir les performances et classements de l’équipe, envoyer ses propres performances |
 
 - Pour changer ou ajouter des administrateurs, l’administrateur les choisit sur l’écran [Membres] ([chapitre 11 « Choisir les administrateurs »](#choisir-les-administrateurs))
 - **Seules les personnes ayant Standard, ou la personne qui a créé l’équipe, peuvent agir en administrateur**. Les personnes en Free ne peuvent pas agir en administrateur même si elles ont été choisies ([chapitre 8 « Formule »](#formule))
@@ -486,8 +487,8 @@ Ouvrez-la avec [Équipes] dans la barre du bas. Les équipes de l’appareil son
 - Le cercle à gauche d’une ligne est la **couleur du thème** de l’équipe (voir « Couleur du thème » ci-dessous)
 - **Les équipes dont vous êtes administrateur portent la mention « Administrateur »** ([chapitre 11 « Choisir les administrateurs »](#choisir-les-administrateurs)). Si vous avez été choisi comme administrateur mais êtes en Free, il est indiqué en grisé que Standard est nécessaire
 - « Nom enregistré » sous la ligne est **votre nom dans cette équipe** ([chapitre 12 « Nom enregistré »](#nom-enregistré)). Si vous n’en avez pas défini, c’est le nom de votre profil
-- Le menu (︙) à droite d’une ligne ne contient que [Envoyer mes performances] et [Importer les données d’équipe], souvent utilisés par les membres (ils sont aussi dans les réglages de l’équipe). L’importation depuis ici **n’accepte que les données de cette équipe** (un fichier d’une autre équipe affiche « Import impossible »)
-- « ︙ » en haut à droite contient [Envoyer mes performances] (vous pouvez envoyer même avant d’avoir reçu les données de l’équipe) et [Réorganiser]
+- Le menu (︙) à droite d’une ligne ne contient que [Envoyer mes performances] et [Importer les données d’équipe], souvent utilisés par les membres (ils sont aussi dans les réglages de l’équipe). L’importation depuis ici **n’accepte que les données de cette équipe** (un fichier d’une autre équipe affiche « Import impossible »). **Si vous n’êtes pas encore inscrit dans cette équipe, [Demande d’adhésion] remplace [Envoyer mes performances]** ([chapitre 12 « Demande d’adhésion »](#demande-dadhésion)).
+- « ︙ » en haut à droite contient [Envoyer mes performances] et [Réorganiser]. **Si vous n’êtes encore inscrit dans aucune équipe, il affiche [Demande d’adhésion]** (possible même avant de recevoir les données d’équipe)
 
 <img src="images/69-teams-more.png" width="260" alt="Le menu de la liste des équipes"> <img src="images/61-team-add.png" width="260" alt="Le menu de [＋]">
 
@@ -533,7 +534,7 @@ Ouvrez-les avec « ︙ » en haut à droite de l’écran de l’équipe → [R�
 | Groupe | Éléments | Affiché | Mot de passe |
 |---|---|---|---|
 | Général | [Membres](#membres), [Compétitions](#5-la-liste-des-compétitions), [Épreuves ajoutées](#épreuves-de-léquipe), [Couleur du thème](#couleur-du-thème) | Toujours (ajouter, modifier et supprimer des membres, compétitions et épreuves nécessite le mode édition) | Non nécessaire |
-| Partage des performances | [Importer les données d’équipe](#importer-les-données-déquipe), [Envoyer mes performances](#envoyer-mes-performances), [Nom enregistré](#nom-enregistré), [Ce membre n’est pas moi](#le-membre-qui-est-vous) (quand un lien existe ; non affiché pour les administrateurs) | Toujours | Non nécessaire |
+| Partage des performances | [Importer les données d’équipe](#importer-les-données-déquipe), [Envoyer mes performances](#envoyer-mes-performances) (tant que vous n’êtes pas inscrit, [Demande d’adhésion](#demande-dadhésion)), [Nom enregistré](#nom-enregistré), [Ce membre n’est pas moi](#le-membre-qui-est-vous) (quand un lien existe ; non affiché pour les administrateurs) | Toujours | Non nécessaire |
 | Mode édition | [Recevoir les performances des membres](#recevoir-les-performances-des-membres), [Distribuer les données d’équipe](#distribuer-les-données-déquipe), [Renommer l’équipe](#renommer-léquipe), [Modifier sur un PC (CSV)](#7-modifier-sur-un-pc-csv) | **En mode édition** | Déjà vérifié par le mode édition |
 | Administrateur | [Changer le mot de passe d’administration](#changer-le-mot-de-passe-dadministration) | **Administrateurs** (même hors mode édition) | Le mot de passe actuel n’est pas nécessaire |
 | Données de l’équipe sur cet appareil | [Restaurer une sauvegarde](#restaurer-une-sauvegarde), [Supprimer l’équipe](#supprimer-léquipe) | Toujours | **Les administrateurs saisissent le mot de passe d’administration**. Les autres confirment seulement |
@@ -617,6 +618,7 @@ Touchez « ︙ » en haut à droite de l’écran de l’équipe → [Mode édit
 - **Le membre qui est vous s’affiche avec le nom enregistré que vous avez choisi, marqué « Vous (enregistré sous …) »** (les autres voient le nom enregistré par l’administrateur ; [chapitre 12 « Le membre qui est vous »](#le-membre-qui-est-vous))
 - Les membres administrateurs portent la mention « Administrateur »
 - Dans la version japonaise, les membres ont aussi une lecture (hiragana) utilisée pour les trier par nom
+- **Les membres pas encore inscrits portent la mention « Non inscrit »** (vous n’avez reçu d’eux ni demande d’adhésion ni performances). Un membre ajouté à la main devient aussi inscrit quand vous recevez une demande d’adhésion ou des performances et les attribuez à ce membre ([Recevoir les performances des membres](#recevoir-les-performances-des-membres))
 
 ### Choisir les administrateurs
 {: id="choisir-les-administrateurs"}
@@ -626,7 +628,7 @@ Touchez « ︙ » en haut à droite de l’écran de l’équipe → [Mode édit
 **Les administrateurs peuvent choisir des administrateurs parmi les membres** (autant que voulu ; par exemple pour passer le relais aux plus jeunes avant de quitter l’école). En mode édition, touchez une ligne dans [Membres], choisissez [Administrateur] ou [Membre] sous **[Rôle]** dans la boîte de modification, puis touchez [Modifier].
 
 - [Rôle] n’est affiché **qu’aux personnes qui peuvent agir en administrateur**
-- Seuls **les membres qui ont déjà envoyé des performances** peuvent devenir administrateurs (pour qu’on sache à qui appartient l’appareil). Pour les autres membres, [Administrateur] ne peut pas être choisi, et un message indique que ce sera possible quand le membre vous aura envoyé des performances
+- Seuls les **membres inscrits** (qui vous ont envoyé des performances ou une demande d’adhésion) peuvent devenir administrateurs (pour savoir à quel appareil ils correspondent). Pour les autres, [Administrateur] ne peut pas être choisi et un message indique que ce sera possible une fois qu’ils vous auront envoyé des performances ou une demande d’adhésion. **Les entraîneurs et autres personnes sans performances peuvent devenir administrateurs après avoir envoyé une demande d’adhésion**
 - **Le dernier administrateur ne peut pas être retiré** ([Membre] ne peut pas être choisi). Pour vous retirer vous-même, faites d’abord d’un autre membre un administrateur
 - Après le choix, **distribuez les données de l’équipe**. Quand ils les importent, ils deviennent administrateurs sur leur appareil (ou cessent de l’être si vous les avez retirés)
 - **S’ils sont en Free, ils ne peuvent pas agir en administrateur avant d’avoir Standard** ([chapitre 8 « Formule »](#formule))
@@ -659,6 +661,10 @@ En mode édition, touchez [＋] en bas à droite (ou le [＋] de l’en-tête d�
 <img src="images/40-merge-member.png" width="260" alt="Expéditeur et membre"> <img src="images/41-merge-records.png" width="260" alt="Vérifier les performances">
 
 En mode édition, [Recevoir les performances des membres] dans les réglages de l’équipe. Choisissez le fichier envoyé par un membre (`.tafrec` ; [chapitre 12 « Envoyer mes performances »](#envoyer-mes-performances)) et un écran s’ouvre pour **vérifier les performances une par une** avant de les ajouter aux performances de l’équipe.
+
+<img src="images/71-merge-join-request.png" width="260" alt="Demande d’adhésion">
+
+Si le fichier est une **demande d’adhésion**, « Demande d’adhésion » s’affiche en haut. Déterminez de quel membre il s’agit (« Expéditeur » ci-dessous) et touchez **[Inscrire comme membre] sans cocher de performance** pour l’inscrire comme membre (si des performances sont jointes, vous pouvez les cocher et les ajouter aussi). Après l’inscription, distribuez les données d’équipe ([Distribuer les données d’équipe](#distribuer-les-données-déquipe)).
 
 - **Expéditeur** : nom, sexe et date de naissance. Décidez **à qui sont ces performances**
   - Pour un membre dont vous avez déjà intégré les performances (ou qui a reçu les données d’équipe que vous avez transmises), **c’est décidé automatiquement** (identifié par l’identifiant de membre ; même personne même si le nom a changé)
@@ -710,7 +716,19 @@ En mode édition, [Renommer l’équipe] dans les réglages de l’équipe. Sais
 ## 12. Pour les membres (rejoindre une équipe et envoyer ses performances)
 {: id="12-pour-les-membres-rejoindre-une-équipe-et-envoyer-ses-performances"}
 
-Dans l’ordre où un membre les utilise, de la réception des données de l’équipe envoyées par l’administrateur à l’envoi de vos performances.
+Dans l’ordre où un membre les utilise : de l’envoi de la demande d’adhésion à la réception des données d’équipe et à l’envoi de vos performances.
+
+### Demande d’adhésion
+{: id="demande-dadhésion"}
+
+<img src="images/70-join-request.png" width="260" alt="Demande d’adhésion">
+
+**Pour rejoindre une équipe, envoyez d’abord une [Demande d’adhésion].** Votre nom, votre sexe et votre date de naissance parviennent à l’administrateur, qui vous inscrit comme membre ([chapitre 11 « Recevoir les performances des membres »](#recevoir-les-performances-des-membres)). **Vous pouvez l’envoyer même sans aucune performance** : les entraîneurs et autres personnes sans performances peuvent ainsi devenir membres.
+
+- Ouvrez-la avec [Demande d’adhésion] dans « ︙ » en haut à droite de la liste des équipes (si vous avez déjà les données d’équipe, aussi depuis le menu d’une ligne ou les réglages de l’équipe). Choisissez [Envoyer à l’équipe] (**si vous n’avez pas encore reçu les données d’équipe**, « Une équipe dont vous n’avez pas encore reçu les données »)
+- Si vous avez des performances à envoyer, vous pouvez les choisir et les joindre, comme dans [Envoyer mes performances](#envoyer-mes-performances). Sinon, envoyez-la sans rien cocher
+- [Envoyer la demande] ouvre l’écran de partage du téléphone. Envoyez-la à l’administrateur
+- **Quand vous importez les données d’équipe dans lesquelles l’administrateur vous a inscrit, vous êtes lié à ce membre ([Le membre qui est vous](#le-membre-qui-est-vous)) et [Demande d’adhésion] devient [Envoyer mes performances].** D’ici là, cela reste [Demande d’adhésion] (vous pouvez la renvoyer)
 
 ### Importer les données d’équipe
 {: id="importer-les-données-déquipe"}
@@ -745,7 +763,7 @@ Depuis [＋] en bas à droite de la liste des équipes → [Importer les donnée
 **Quel membre est vous, c’est l’administrateur qui le décide** (il n’y a pas d’écran pour le choisir vous-même). Quand l’administrateur intègre les performances que vous avez envoyées ([chapitre 11 « Recevoir les performances des membres »](#recevoir-les-performances-des-membres)), vous êtes **lié automatiquement à ce membre** quand vous importez les données que l’administrateur transmet à nouveau.
 
 - Une fois lié, vos performances sur l’écran de l’équipe s’affichent **avec votre nom enregistré** (les autres voient le nom enregistré par l’administrateur). Ensuite, vous n’avez plus besoin d’envoyer votre nom et le reste avec vos performances
-- Si vous n’avez pas encore envoyé de performances, vous n’êtes pas lié (vous pouvez quand même importer)
+- Si vous n’avez encore envoyé ni demande d’adhésion ni performances, vous n’êtes pas lié (vous pouvez quand même importer)
 - **Si l’administrateur vous a lié à quelqu’un d’autre (un membre du même nom, par exemple)** :
   - Si l’administrateur s’en aperçoit, choisit à nouveau avec [Choisir un autre membre] et transmet à nouveau les données, **vous êtes relié automatiquement au bon membre lors de l’importation** (vous n’avez rien à faire)
   - Si vous vous en apercevez, touchez [Ce membre n’est pas moi]. Il se trouve dans « Partage des performances » des réglages de l’équipe (à côté du nom, du sexe et de la date de naissance du membre lié) et dans « Importer vos performances ? » ci-dessus. Le lien est retiré, et vous ne serez pas lié à ce membre lors de la prochaine importation. **Prévenez l’administrateur de l’équipe** pour qu’il intègre à nouveau vos performances
@@ -765,7 +783,7 @@ Laissez-le vide et touchez [Valider] pour revenir au nom de votre profil. **Le n
 
 <img src="images/38-send-records.png" width="260" alt="Envoyer mes performances"> <img src="images/39-record-attachment.png" width="260" alt="Justificatif">
 
-Envoie vos performances à l’administrateur de l’équipe. L’administrateur les vérifie et les ajoute aux performances de l’équipe ([chapitre 11 « Recevoir les performances des membres »](#recevoir-les-performances-des-membres)).
+Envoie vos performances à l’administrateur de l’équipe. L’administrateur les vérifie et les ajoute aux performances de l’équipe ([chapitre 11 « Recevoir les performances des membres »](#recevoir-les-performances-des-membres)). **Tant que vous n’êtes pas inscrit comme membre, ceci est [Demande d’adhésion]** ([Demande d’adhésion](#demande-dadhésion)).
 
 - Ouvrez-le avec [Envoyer mes performances] dans « ︙ » en haut à droite de la liste des équipes, dans le menu d’une ligne ou dans les réglages de l’équipe. Choisissez [Envoyer à l’équipe] (**si vous n’avez pas encore reçu les données de l’équipe**, « Une équipe dont vous n’avez pas encore reçu les données »)
 - **Le nom envoyé** est votre nom enregistré dans cette équipe (ou le nom de votre profil si vous n’en avez pas défini). Votre sexe et votre date de naissance sont envoyés avec
