@@ -9,7 +9,7 @@ lang: de
 Hier wird erklärt, welche Informationen die App „Leichtathletik-Leistungen“ (die „App“) verarbeitet und wie.
 
 - Erstellt am: 19. November 2026
-- Zuletzt geändert am: 11. Dezember 2026
+- Zuletzt geändert am: 14. Dezember 2026
 
 ## 1. Zusammenfassung
 {: id="1-zusammenfassung"}
@@ -66,8 +66,8 @@ Die App ist für den Einsatz in Leichtathletik-Gruppen von Schulen gedacht, auch
 
 - Leistungen, Wettkämpfe, Mitglieder und Teams können in der App gelöscht werden.
 - Damit du einen Fehlgriff rückgängig machen kannst, werden die Daten vor den folgenden Vorgängen auf dem Gerät aufbewahrt.
-  - Vor dem Löschen eines Teams und vor dem Überschreiben eines Teams durch den Import von Team-Daten: so viele Kopien, wie unter [Aufbewahrte Team-Sicherungen] in den Einstellungen festgelegt. Wenn du keine aufbewahren möchtest, stelle 0 ein (bereits aufbewahrte Kopien werden ebenfalls gelöscht).
-  - Deine persönlichen Daten vor dem Wiederherstellen einer Gerätesicherung und die Daten vor dem Lesen einer CSV: je eine Kopie.
+  - Bevor sich deine Leistungen oder die Leistungen eines Teams ändern (Hinzufügen, Ändern oder Löschen von Leistungen, Wettkämpfen, Mitgliedern usw., Lesen einer CSV und Überschreiben eines Teams durch den Import von Team-Daten): damit [Rückgängig] in „︙“ zurückgehen kann, werden so viele Kopien wie unter [Rückgängig-Schritte] in den Einstellungen für deine Leistungen und für jedes Team aufbewahrt. Auch die Daten vor dem Löschen eines Teams werden aufbewahrt, eine je Team. Um weniger aufzubewahren, verringere die Zahl (bis 1; die ältesten Kopien werden gelöscht).
+  - Deine persönlichen Daten vor dem Wiederherstellen einer Gerätesicherung: eine Kopie.
 - Beim Deinstallieren der App werden alle Informationen auf dem Gerät gelöscht (einschließlich der oben aufbewahrten Kopien).
 - Gesendete Dateien müssen beim Empfänger gelöscht werden (der Entwickler kann sie nicht löschen).
 

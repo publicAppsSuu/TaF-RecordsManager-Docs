@@ -85,6 +85,7 @@ Tippe oben rechts auf „︙“, um von oben nach unten Folgendes anzuzeigen.
 
 | Menü | Öffnet |
 |---|---|
+| Rückgängig / Wiederholen | Die letzte Änderung zurücknehmen oder erneut ausführen („Rückgängig und Wiederholen“ unten) |
 | Persönliche Bestleistungen | [Kapitel 4](#4-persönliche-bestleistungen) |
 | Wettkämpfe | [Kapitel 5](#5-die-wettkampfliste) |
 | Eigene Disziplinen | [Kapitel 6](#6-eigene-disziplinen) |
@@ -93,6 +94,17 @@ Tippe oben rechts auf „︙“, um von oben nach unten Folgendes anzuzeigen.
 <img src="images/50-home-more.png" width="260" alt="Das Menü der Leistungsliste">
 
 Auf dem Teambildschirm sind Wettkämpfe, Eigene Disziplinen und Am PC bearbeiten (CSV) unter „︙“ → [Team-Einstellungen] ([Kapitel 10](#team-einstellungen)).
+
+### Rückgängig und Wiederholen
+{: id="rückgängig-und-wiederholen"}
+
+Jedes Mal, wenn du eine Leistung, einen Wettkampf, eine eigene Disziplin oder dein Profil hinzufügst, änderst oder löschst, **wird der vorherige Stand automatisch auf diesem Gerät aufbewahrt**.
+
+- „︙“ oben rechts → [Rückgängig] nimmt die letzte Änderung zurück. Was zurückgenommen wird, steht neben [Rückgängig], und danach erscheint eine Meldung
+- [Wiederholen] führt die zurückgenommene Änderung erneut aus. Sobald du nach dem Rückgängigmachen etwas Neues änderst, ist [Wiederholen] nicht mehr möglich
+- Du kannst so viele Schritte zurück, wie unter [Rückgängig-Schritte] in den [Einstellungen] eingestellt ist (**standardmäßig 10**; die ältesten werden entfernt. [Kapitel 8](#8-einstellungen)). Sie bleiben auch nach dem Schließen der App erhalten
+- Auch das Lesen einer CSV ([Kapitel 7](#7-am-pc-bearbeiten-csv)) ist eine Änderung, die sich rückgängig machen lässt. Während der Bearbeitung am PC (nach dem Exportieren einer CSV) geht es nicht
+- Auch der Teambildschirm hat sie ([Kapitel 13](#rückgängig-und-wiederholen-im-team))
 
 ## 3. Leistung hinzufügen und bearbeiten
 {: id="3-leistung-hinzufügen-und-bearbeiten"}
@@ -266,7 +278,7 @@ Damit machst du aus deinen Leistungen eine **CSV** (eine Datei, die Tabellenprog
 
 - Mit einem Häkchen bei [Alle] beim Exportieren werden alle Leistungen unabhängig vom Zeitraum exportiert
 - **Werden Leistungen gelöscht, wirst du vor dem Lesen gefragt, wie viele gelöscht werden** ([Abbrechen] ändert nichts)
-- **Hast du eine CSV versehentlich gelesen, kannst du das mit [Letztes Lesen rückgängig machen] auf diesem Bildschirm rückgängig machen** (bei jeder Leseart). Nur das letzte Lesen lässt sich rückgängig machen, **bis zum nächsten Exportieren oder Lesen**. **Hast du nach dem Lesen in der App Leistungen, Wettkämpfe, Disziplinen oder Mitglieder hinzugefügt oder geändert, geht es nicht mehr** („Das Lesen kann nicht rückgängig gemacht werden“ erscheint)
+- **Hast du eine CSV versehentlich gelesen, bringt dich „︙“ oben rechts in der Leistungsliste (im Team auf dem Teambildschirm) → [Rückgängig] zum Stand vor dem Lesen zurück** (bei jeder Leseart; ein Lesen ist eine Änderung. [Rückgängig und Wiederholen in Kapitel 2](#rückgängig-und-wiederholen))
 - In der Mitglieder-CSV gilt bei jeder Leseart: **Eine Zeile mit [Mitgliedsnummer] aktualisiert dieses Mitglied, eine leere fügt ein Mitglied hinzu. Mitglieder werden nie gelöscht** (sie bleiben, auch wenn du sie aus der Mitglieder-CSV löschst. Setze [Status] auf `Ausgeschieden` für Mitglieder, die abgegangen sind oder das Team verlassen haben)
 - Wählst du nur die Mitglieder-CSV, ändern sich die Leistungen nicht (es wird keine Leseart angezeigt)
 
@@ -366,7 +378,7 @@ Mitgliedsnummer,Name,Lesung,Geschlecht,Geburtsjahr,Geburtsmonat,Geburtstag,Statu
   Ziehe den Griff rechts nach oben oder unten; das wird sofort gespeichert. [Zurücksetzen] oben rechts stellt die Reihenfolge der Regeln wieder her.
   Hinzugefügte Disziplinen ([Kapitel 6](#6-eigene-disziplinen)) werden ebenfalls aufgeführt (standardmäßig nach den Standarddisziplinen)
 - [Sprache]: die Sprache der App. Zunächst folgt sie der Sprache des Geräts (Englisch, wenn die Sprache des Geräts nicht unterstützt wird). Wähle eine Sprache, um sie unabhängig vom Gerät zu nutzen, oder „Wie das Gerät“, um zurückzukehren
-- [Aufbewahrte Team-Sicherungen]: wie viele Kopien jedes Teams aufbewahrt werden, bevor es durch einen Import überschrieben oder gelöscht wird (pro Team; standardmäßig 1, 0 bis 20; bei 0 wird keine aufbewahrt). [?] neben dem Titel zeigt eine Erklärung. Wiederherstellen: [Kapitel 13](#13-team-wiederherstellen-und-löschen)
+- [Rückgängig-Schritte]: wie viele Schritte [Rückgängig] in „︙“ zurückgehen kann ([Rückgängig und Wiederholen in Kapitel 2](#rückgängig-und-wiederholen)). **Deine eigenen Leistungen und jedes Team können jeweils so viele Schritte zurück** (standardmäßig 10, 1 bis 50). Beim Verringern werden die ältesten entfernt. [?] neben dem Titel zeigt eine Erklärung
 - [Gerätesicherung / neues Handy]: für den Gerätewechsel (siehe unten „Gerätesicherung / neues Handy“)
 - [Tarif]: dein aktueller Tarif (siehe unten „Tarif“)
 - [Anleitung] [Datenschutzerklärung]: öffnen sich im Browser (diese Anleitung und eine Erklärung der Informationen, die die App verarbeitet; dafür ist eine Internetverbindung nötig)
@@ -399,13 +411,13 @@ Es gibt zwei Tarife: **Free** und **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Gerätesicherung / neues Handy"> <img src="images/45-personal-import-confirm.png" width="260" alt="Aus der Sicherung wiederherstellen?">
 
-**Beim Gerätewechsel überträgt dies alle Daten dieses Geräts auf das neue.** Enthalten sind deine Leistungen, Wettkämpfe, eigenen Disziplinen und dein Profil, **alle Teams auf dem Gerät** (sowohl selbst erstellte als auch erhaltene), deine registrierten Namen in Teams, das Mitglied, das du bist, die Reihenfolge der Disziplinen und die Anzahl aufbewahrter Team-Sicherungen. Auf dem neuen Gerät **bleibst du Admin** der Teams, in denen du Admin bist (selbst erstellte Teams kannst du auch bei Free bearbeiten).
+**Beim Gerätewechsel überträgt dies alle Daten dieses Geräts auf das neue.** Enthalten sind deine Leistungen, Wettkämpfe, eigenen Disziplinen und dein Profil, **alle Teams auf dem Gerät** (sowohl selbst erstellte als auch erhaltene), deine registrierten Namen in Teams, das Mitglied, das du bist, die Reihenfolge der Disziplinen und die Einstellung [Rückgängig-Schritte]. Auf dem neuen Gerät **bleibst du Admin** der Teams, in denen du Admin bist (selbst erstellte Teams kannst du auch bei Free bearbeiten).
 
 1. Gehe auf dem alten Gerät zu [Einstellungen] → [Gerätesicherung / neues Handy] → [Sicherung erstellen und senden]. Gib zweimal ein Passwort ein (mindestens 4 Zeichen) und tippe auf [Senden]; der Teilen-Bildschirm des Handys öffnet sich (die Datei heißt `Sicherung <Name>.tafbackup`). **Sende sie an dich selbst, zum Beispiel per E-Mail** (sie enthält auch Namen und Geburtsdaten der Mitglieder; sende sie also an niemand anderen)
 2. Gib auf dem neuen Gerät zuerst dein Profil ein, gehe dann zu [Einstellungen] → [Gerätesicherung / neues Handy] → [Aus Sicherung wiederherstellen], wähle die erhaltene Datei und gib das Passwort ein
 3. „Aus der Sicherung wiederherstellen?“ zeigt, wann sie erstellt wurde, deine persönlichen Daten (Name, Anzahl der Wettkämpfe und Leistungen) und die Teamnamen. Mit [Wiederherstellen] **werden deine aktuellen persönlichen Daten ersetzt und die Teams hinzugefügt**
 
-- Hat das neue Gerät dasselbe Team bereits, wird es überschrieben (das Team von vor dem Überschreiben lässt sich in [Kapitel 13](#aus-sicherung-wiederherstellen) wiederherstellen). Auf dem neuen Gerät zuerst erstellte Teams bleiben erhalten, und du bleibst ihr Admin
+- Hat das neue Gerät dasselbe Team bereits, wird es überschrieben (zum Team von vor dem Überschreiben kommst du mit „︙“ → [Rückgängig] auf dem Teambildschirm zurück. [Kapitel 13](#rückgängig-und-wiederholen-im-team)). Auf dem neuen Gerät zuerst erstellte Teams bleiben erhalten, und du bleibst ihr Admin
 - Eine Kopie deiner persönlichen Daten von vor dem Import wird aufbewahrt, und du kannst mit [Zu den vorherigen persönlichen Daten zurückkehren] dorthin zurück
 - Eine Datei mit Unlesbarem oder eine von einer neueren App-Version erstellte Datei zeigt „Import nicht möglich“ mit dem Grund, und nichts ändert sich
 - Auch bei Free möglich (du sendest sie an dich selbst; das zählt nicht als Weitergabe eines Teams)
@@ -496,7 +508,7 @@ Tippe unten rechts auf [＋] und wähle:
 
 - [Team erstellen]: Du wirst Admin ([Kapitel 11 „Team erstellen“](#team-erstellen))
 - [Team-Daten importieren]: Importiere vom Admin weitergegebene Team-Daten. **Beginne hier, wenn du einem Team zum ersten Mal beitrittst** ([Kapitel 12](#team-daten-importieren))
-- [Gelöschtes Team wiederherstellen]: Sicherungen gelöschter Teams werden aufgeführt, neueste zuerst ([Kapitel 13](#aus-sicherung-wiederherstellen))
+- [Gelöschtes Team wiederherstellen]: gelöschte Teams werden aufgeführt, neueste zuerst ([Kapitel 13](#gelöschtes-team-wiederherstellen))
 
 ### Neu anordnen
 {: id="neu-anordnen"}
@@ -537,11 +549,11 @@ Die Leiste unten bleibt auf dem Teambildschirm ([Team-Leistungen] ist hervorgeho
 | Leistungen teilen | [Team-Daten importieren](#team-daten-importieren), [Meine Leistungen senden](#meine-leistungen-senden) (bis du registriert bist: [Beitrittsanfrage](#beitrittsanfrage)), [Registrierter Name](#registrierter-name), [Dieses Mitglied bin nicht ich](#das-mitglied-das-du-bist) (wenn verknüpft; für Admins nicht sichtbar) | Immer | Nicht nötig |
 | Bearbeitungsmodus | [Leistungen von Mitgliedern empfangen](#leistungen-von-mitgliedern-empfangen), [Team-Daten verteilen](#team-daten-verteilen), [Team umbenennen](#team-umbenennen), [Am PC bearbeiten (CSV)](#7-am-pc-bearbeiten-csv) | **Im Bearbeitungsmodus** | Bereits im Bearbeitungsmodus geprüft |
 | Admin | [Team-Admin-Passwort ändern](#team-admin-passwort-ändern) | **Admins** (auch außerhalb des Bearbeitungsmodus) | Das aktuelle Passwort ist nicht nötig |
-| Team-Daten auf diesem Gerät | [Aus Sicherung wiederherstellen](#aus-sicherung-wiederherstellen), [Team löschen](#team-löschen) | Immer | **Admins geben das Team-Admin-Passwort ein**. Andere bestätigen nur |
+| Team-Daten auf diesem Gerät | [Team löschen](#team-löschen) | Immer | **Admins geben das Team-Admin-Passwort ein**. Andere bestätigen nur |
 
 - Ein in den Einstellungen geänderter Name oder eine geänderte Designfarbe erscheint sofort auf dem Teambildschirm
 - Wurdest du zum Admin gewählt, hast aber Free, steht im Abschnitt „Admin“, dass du zum Admin gemacht wurdest, bei Free aber nicht als Admin handeln kannst (außer bei selbst erstellten Teams), und dass du dafür Standard brauchst
-- [Team-Daten importieren], [Aus Sicherung wiederherstellen] und [Team löschen] schließen nach der Bestätigung den Teambildschirm und werden in der Teamliste ausgeführt. Währenddessen wird „Wird importiert…“, „Wird wiederhergestellt…“ oder „Wird gelöscht…“ angezeigt (bis zum Ende ist nichts anderes möglich)
+- [Team-Daten importieren] und [Team löschen] schließen nach der Bestätigung den Teambildschirm und werden in der Teamliste ausgeführt. Währenddessen wird „Wird importiert…“ oder „Wird gelöscht…“ angezeigt (bis zum Ende ist nichts anderes möglich)
 
 ### Designfarbe
 {: id="designfarbe"}
@@ -610,7 +622,7 @@ Tippe oben rechts auf dem Teambildschirm auf „︙“ → [Bearbeitungsmodus], 
 
 - Füge mit [＋] unten rechts ein Mitglied hinzu: **Name, Geschlecht, Geburtsjahr, -monat und -tag (Jahr, Monat und Tag sind jeweils optional)**. Monat und Tag gibst du ebenfalls mit den Zifferntasten oder der Walze ein (**den Monat erst nach dem Jahr und den Tag erst nach dem Monat**. Das Löschen des Jahres leert auch Monat und Tag, das Löschen des Monats den Tag. Ein Tag, den es in diesem Monat nicht gibt, zeigt eine Nachricht). Das Geburtsjahr gibst du mit den Zifferntasten (4 Ziffern) oder der Walze ein
 - **Ein Name darf nicht mit einem Symbol beginnen (`=` `+` `-` `@` usw.)** (eine Nachricht erscheint, und [Hinzufügen] lässt sich nicht antippen). Dasselbe gilt für deinen eigenen Namen und deinen registrierten Namen in einem Team
-- Tippe auf eine Zeile, um sie zu bearbeiten. Lösche mit dem Papierkorb-Knopf in der Zeile. **Ein Mitglied mit Leistungen kann nicht gelöscht werden** (die Anzahl wird angezeigt; lösche also zuerst die Leistungen)
+- Tippe auf eine Zeile, um sie zu bearbeiten. Lösche mit dem Papierkorb-Knopf in der Zeile. **Ein Mitglied mit Leistungen kann nicht gelöscht werden** (die Anzahl wird angezeigt; lösche also zuerst die Leistungen). **Auch der letzte Admin kann nicht gelöscht werden** (es erscheint „Dieses Mitglied ist der einzige Admin“; mache also zuerst ein anderes Mitglied zum Admin)
 - **Bei Mitgliedern, die abgegangen sind oder das Team verlassen haben, entferne im Bearbeitungsdialog das Häkchen bei [Aktiv].** Sie werden am Ende als „Ausgeschieden“ aufgeführt und **beim Hinzufügen von Leistungen nicht mehr als Athleten oder Läufer angeboten**. In den Leistungen und der Bestenliste (ewig) bleiben sie (beim Bearbeiten einer ihrer Leistungen werden sie als gewähltes Mitglied gezeigt). Du kannst sie wieder aktiv machen
 - Die Mitgliederliste lässt sich zusammen mit den Leistungen auch per CSV am PC bearbeiten ([Kapitel 7](#7-am-pc-bearbeiten-csv))
 - Ist dieselbe Person auch in einem anderen Team, füge sie in jedem Team als Mitglied hinzu
@@ -629,7 +641,8 @@ Tippe oben rechts auf dem Teambildschirm auf „︙“ → [Bearbeitungsmodus], 
 
 - [Rolle] ist nur **für Personen sichtbar, die als Admin handeln können**
 - Nur **registrierte Mitglieder** (die dir Leistungen oder eine Beitrittsanfrage geschickt haben) können Admins werden (damit klar ist, wessen Gerät es ist). Bei anderen lässt sich [Admin] nicht wählen, und ein Hinweis sagt, dass es geht, sobald das Mitglied dir Leistungen oder eine Beitrittsanfrage schickt. **Auch Trainer und andere ohne Leistungen können nach einer Beitrittsanfrage Admin werden**
-- **Der letzte Admin kann nicht entfernt werden** ([Mitglied] lässt sich nicht wählen). Um dich selbst zu entfernen, mache zuerst ein anderes Mitglied zum Admin
+- **Der letzte Admin kann weder entfernt noch gelöscht werden** ([Mitglied] lässt sich nicht wählen; ohne Admin könnte niemand das Team verwalten). Um dich selbst zu entfernen, mache zuerst ein anderes Mitglied zum Admin
+- Wenn du in [Leistungen von Mitgliedern empfangen] mit [Anderes Mitglied wählen] Leistungen, die ein Admin geschickt hat, einem anderen Mitglied zuordnest, **geht die Admin-Rolle ebenfalls auf dieses Mitglied über**
 - Nach der Wahl **verteile die Team-Daten**. Importieren sie sie, werden sie auf ihrem Gerät Admin (oder hören auf, es zu sein, wenn du sie entfernt hast)
 - **Haben sie Free, können sie erst als Admin handeln, wenn sie Standard haben** ([Kapitel 8 „Tarif“](#tarif))
 
@@ -738,7 +751,7 @@ In der Reihenfolge, in der ein Mitglied sie nutzt: von der Beitrittsanfrage übe
 Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (auch über das Menü einer Zeile oder die Team-Einstellungen) die Datei vom Admin (`.tafteam`) und gib das **Verteilungspasswort** ein (ist es falsch, meldet eine Nachricht das).
 
 - Bei einem Team, das noch nicht auf dem Gerät ist, erscheint „Dieses Team importieren?“. [Importieren] fügt es der Liste hinzu
-- **Ist dasselbe Team schon vorhanden, erscheint „Dieses Team auf dem Gerät überschreiben?“ mit der Anzahl der Mitglieder und Leistungen jetzt und in den erhaltenen Daten.** [Überschreiben] ersetzt das Team auf dem Gerät durch die erhaltenen Daten (der aktuelle Stand wird als Sicherung aufbewahrt; deine eigenen Leistungen ändern sich nicht). Prüfe die Zahlen, damit du nicht mit älteren Daten überschreibst
+- **Ist dasselbe Team schon vorhanden, erscheint „Dieses Team auf dem Gerät überschreiben?“ mit der Anzahl der Mitglieder und Leistungen jetzt und in den erhaltenen Daten.** [Überschreiben] ersetzt das Team auf dem Gerät durch die erhaltenen Daten (zum vorherigen Stand kommst du im Teambildschirm über „︙“ → [Rückgängig] zurück, [Kapitel 13](#rückgängig-und-wiederholen-im-team); deine eigenen Leistungen ändern sich nicht). Prüfe die Zahlen, damit du nicht mit älteren Daten überschreibst
 - Ob es dasselbe Team ist, wird nicht über den Teamnamen entschieden (ein anderes Team gleichen Namens wird nicht überschrieben)
 - Eine Datei, die keine Team-Daten enthält, eine Datei mit deinen eigenen Leistungen oder eine von einer neueren App-Version erstellte Datei zeigt „Import nicht möglich“ mit dem Grund
 - Nach dem Import **erscheinen die Team-Disziplinen auch auf deinem Bildschirm der eigenen Disziplinen als „Team-Disziplinen“**, und du kannst sie auch für deine eigenen Leistungen nutzen (hat eine deiner eigenen Disziplinen denselben Namen und dieselbe Form, werden sie automatisch verknüpft; stimmt nur der Name überein, wirst du informiert. [Kapitel 6](#6-eigene-disziplinen))
@@ -801,25 +814,30 @@ Sendet deine Leistungen an den Team-Admin. Der Admin prüft sie und fügt sie de
 ## 13. Team wiederherstellen und löschen
 {: id="13-team-wiederherstellen-und-löschen"}
 
-### Aus Sicherung wiederherstellen
-{: id="aus-sicherung-wiederherstellen"}
+### Rückgängig und Wiederholen im Team
+{: id="rückgängig-und-wiederholen-im-team"}
 
-<img src="images/37-team-restore.png" width="260" alt="Aus Sicherung wiederherstellen">
+<img src="images/72-undo-menu.png" width="260" alt="Rückgängig und Wiederholen">
 
-Bevor ein Team durch einen Import überschrieben und bevor es gelöscht wird, werden seine Daten als **Sicherung** auf dem Gerät aufbewahrt.
+[Rückgängig] und [Wiederholen] in „︙“ oben rechts auf dem Teambildschirm. Sie funktionieren wie bei deinen eigenen Leistungen ([Rückgängig und Wiederholen in Kapitel 2](#rückgängig-und-wiederholen)), bis zu den [Rückgängig-Schritten] je Team.
 
-- [Aus Sicherung wiederherstellen] in den Team-Einstellungen führt die Sicherungen dieses Teams auf, neueste zuerst, mit Datum und Grund (vor einem Import / vor dem Löschen / vor dem Wiederherstellen). Wähle eine und tippe auf [Wiederherstellen]
-  - **Admins geben das Team-Admin-Passwort ein**. Andere bestätigen nur
-  - Das Team wird durch diese Sicherung ersetzt (**der aktuelle Stand vor dem Wiederherstellen wird ebenfalls als Sicherung aufbewahrt**, du kannst also erneut wiederherstellen)
-- Bei einem gelöschten Team nutze [＋] in der Teamliste → [Gelöschtes Team wiederherstellen]. Wähle eines und tippe auf [Wiederherstellen]; du kehrst zur Teamliste zurück
-- Wie viele aufbewahrt werden, legst du mit [Aufbewahrte Team-Sicherungen] in [Einstellungen] fest (**pro Team, standardmäßig 1**; bei 0 wird keine aufbewahrt; beim Verringern werden die ältesten entfernt. [Kapitel 8](#8-einstellungen))
+- **Admins nutzen sie nach dem Wechsel in den Bearbeitungsmodus** (wer als Admin handeln kann: Admins mit Standard und die Person, die das Team erstellt hat). Die Daten des Admins sind der maßgebliche Stand des Teams, deshalb ist [Rückgängig] wie jede andere Bearbeitung durch das Team-Admin-Passwort geschützt (wie beim Löschen eines Teams). Im Bearbeitungsmodus lassen sich Bearbeitungen an Leistungen, Wettkämpfen und Mitgliedern sowie Importe von Teamdaten rückgängig machen
+- **Mitglieder und Helfer können sie ohne Bearbeitungsmodus nutzen** (auch mit Free zu Admins gewählte Personen). Rückgängig gemacht werden nur **Änderungen an den Daten dieses Teams auf diesem Gerät**:
+  - **Das Überschreiben durch importierte Teamdaten.** [Rückgängig (Import der Team-Daten)] bringt dich zum Stand vor dem Import zurück. Mehr macht ein Mitglied normalerweise nicht rückgängig
+  - Bearbeitungen, die du als Helfer im Bearbeitungsmodus gemacht hast (Leistungen, Wettkämpfe, Mitglieder)
+- Wenn ein Mitglied etwas rückgängig macht, ändern sich die Daten des Teams (auf dem Gerät des Admins) nicht. Mit dem Import der nächsten erhaltenen Teamdaten bist du wieder auf dem neuesten Stand
+
+### Gelöschtes Team wiederherstellen
+{: id="gelöschtes-team-wiederherstellen"}
+
+Wenn du ein Team löschst, wird der Stand vor dem Löschen auf diesem Gerät aufbewahrt (der neueste je Team). [＋] in der Teamliste → [Gelöschtes Team wiederherstellen] führt gelöschte Teams mit Datum auf, neueste zuerst. Wähle eines und tippe auf [Wiederherstellen], um es zurück in die Teamliste zu holen.
 
 ### Team löschen
 {: id="team-löschen"}
 
 <img src="images/15-team-delete.png" width="260" alt="Team löschen">
 
-[Team löschen] in den Team-Einstellungen. **Alle Mitglieder und Leistungen des Teams auf diesem Gerät werden gelöscht** (der Stand vor dem Löschen wird als Sicherung aufbewahrt).
+[Team löschen] in den Team-Einstellungen. **Alle Mitglieder und Leistungen des Teams auf diesem Gerät werden gelöscht** (der Stand vor dem Löschen wird aufbewahrt und lässt sich mit [Gelöschtes Team wiederherstellen](#gelöschtes-team-wiederherstellen) zurückholen).
 
 - **Admins geben das Team-Admin-Passwort ein und tippen auf [Löschen]** (um Fehler zu vermeiden)
 - Andere (Mitglieder und Helfer) können es nach einer einfachen Bestätigungsmeldung löschen. Gibt der Admin die Team-Daten erneut weiter, kannst du es wieder importieren

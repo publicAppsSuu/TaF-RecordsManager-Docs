@@ -9,7 +9,7 @@ lang: en
 This explains what information the app "Track & Field Records Manager" (the "app") handles and how.
 
 - Established: November 19, 2026
-- Last updated: December 11, 2026
+- Last updated: December 14, 2026
 
 ## 1. Summary
 {: id="1-summary"}
@@ -66,8 +66,8 @@ The app is expected to be used in school track and field clubs, including by jun
 
 - Records, competitions, members and teams can be deleted from the app's screens.
 - To let you undo a mistaken operation, the data from before the following operations is kept on the device.
-  - Before deleting a team, and before overwriting a team by importing team data: as many copies as set in [Team backups to keep] in Settings. If you do not want to keep them, set it to 0 (copies already kept are removed too).
-  - Your personal data from before restoring a device backup, and the data from before reading a CSV: one copy each.
+  - Before your records or a team’s records change (adding, changing or deleting records, competitions, members and so on, reading a CSV, and overwriting a team by importing team data): so that [Undo] in “︙” can go back, as many copies as [Undo steps] in Settings are kept for your records and for each team. The data from before deleting a team is also kept, one per team. To keep fewer, lower this number (down to 1; the oldest copies are removed).
+  - Your personal data from before restoring a device backup: one copy.
 - Uninstalling the app deletes all information on the device (including the kept copies above).
 - Files you have sent must be deleted at their destination (the developer cannot delete them).
 

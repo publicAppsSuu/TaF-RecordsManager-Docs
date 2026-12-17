@@ -9,7 +9,7 @@ lang: pt
 Aqui explicamos quais informações o app “Gestor de marcas de atletismo” (o “app”) trata e como.
 
 - Data de criação: 19 de novembro de 2026
-- Última atualização: 11 de dezembro de 2026
+- Última atualização: 14 de dezembro de 2026
 
 ## 1. Resumo
 {: id="1-resumo"}
@@ -66,8 +66,8 @@ O app foi pensado para equipes escolares de atletismo, incluindo alunos do ensin
 
 - Marcas, competições, membros e equipes podem ser excluídos pelas telas do app.
 - Para que você possa desfazer uma operação errada, os dados de antes das operações a seguir ficam guardados no aparelho.
-  - Antes de excluir uma equipe e antes de sobrescrever uma equipe ao importar dados da equipe: tantas cópias quanto o definido em [Backups de equipe a manter] nas Configurações. Se não quiser mantê-las, defina 0 (as cópias já guardadas também são apagadas).
-  - Seus dados pessoais de antes de restaurar um backup do aparelho e os dados de antes de ler um CSV: uma cópia de cada.
+  - Antes de suas marcas ou as de uma equipe mudarem (adicionar, alterar ou excluir marcas, competições, membros etc., ler um CSV e sobrescrever uma equipe ao importar dados da equipe): para que [Desfazer] em “︙” possa voltar, ficam guardadas tantas cópias quanto o definido em [Passos para desfazer] nas Configurações, para suas marcas e para cada equipe. Os dados de antes de excluir uma equipe também ficam guardados, um por equipe. Para guardar menos, diminua o número (até 1; as cópias mais antigas são apagadas).
+  - Seus dados pessoais de antes de restaurar um backup do aparelho: uma cópia.
 - Desinstalar o app apaga todas as informações do aparelho (incluindo as cópias guardadas acima).
 - Os arquivos que você enviou devem ser apagados no destino (o desenvolvedor não pode apagá-los).
 

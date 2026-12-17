@@ -9,7 +9,7 @@ lang: fr
 Ce document explique quelles informations l’app « Performances d’athlétisme » (l’« app ») traite et comment.
 
 - Date d’établissement : 19 novembre 2026
-- Dernière mise à jour : 11 décembre 2026
+- Dernière mise à jour : 14 décembre 2026
 
 ## 1. Résumé
 {: id="1-résumé"}
@@ -66,8 +66,8 @@ L’app est destinée aux clubs d’athlétisme scolaires, y compris aux collég
 
 - Les performances, compétitions, membres et équipes peuvent être supprimés depuis les écrans de l’app.
 - Pour vous permettre d’annuler une erreur, les données d’avant les opérations suivantes sont conservées sur l’appareil.
-  - Avant la suppression d’une équipe et avant l’écrasement d’une équipe par l’import de données d’équipe : autant de copies que [Sauvegardes d’équipe à conserver] dans Réglages. Si vous ne voulez pas les conserver, réglez-le sur 0 (les copies existantes sont aussi supprimées).
-  - Vos données personnelles d’avant la restauration d’une sauvegarde de l’appareil et les données d’avant la lecture d’un CSV : une copie de chaque.
+  - Avant que vos performances ou celles d’une équipe changent (ajout, modification ou suppression de performances, compétitions, membres, etc., lecture d’un CSV et écrasement d’une équipe par l’import de données d’équipe) : pour que [Annuler] dans « ︙ » puisse revenir en arrière, autant de copies que [Étapes d’annulation] dans Réglages sont conservées pour vos performances et pour chaque équipe. Les données d’avant la suppression d’une équipe sont aussi conservées, une par équipe. Pour en conserver moins, réduisez ce nombre (jusqu’à 1 ; les copies les plus anciennes sont supprimées).
+  - Vos données personnelles d’avant la restauration d’une sauvegarde de l’appareil : une copie.
 - La désinstallation de l’app supprime toutes les informations sur l’appareil (y compris les copies conservées ci-dessus).
 - Les fichiers que vous avez envoyés doivent être supprimés à leur destination (le développeur ne peut pas les supprimer).
 

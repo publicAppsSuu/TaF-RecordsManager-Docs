@@ -85,6 +85,7 @@ Tap "︙" at the top right to show the following, from the top.
 
 | Menu | Opens |
 |---|---|
+| Undo / Redo | Cancel the last change or do it again (“Undo and redo” below) |
 | Personal bests | [Chapter 4](#4-personal-bests) |
 | Competitions | [Chapter 5](#5-the-competition-list) |
 | Custom events | [Chapter 6](#6-custom-events) |
@@ -93,6 +94,17 @@ Tap "︙" at the top right to show the following, from the top.
 <img src="images/50-home-more.png" width="260" alt="The record list menu">
 
 On the team screen, Competitions, Custom events and Edit on a PC (CSV) are in "︙" → [Team settings] ([chapter 10](#team-settings)).
+
+### Undo and redo
+{: id="undo-and-redo"}
+
+Each time you add, change or delete a record, competition, custom event or your profile, **the data as it was before is kept on this device automatically**.
+
+- “︙” at the top right → [Undo] cancels the last change. What it cancels is shown next to [Undo], and a message appears when it is done
+- [Redo] does the cancelled change again. Once you make a new change after undoing, [Redo] is no longer available
+- You can go back as many steps as [Undo steps] in [Settings] (**10 by default**; the oldest are removed. [Chapter 8](#8-settings)). They remain after you close the app
+- Reading a CSV ([chapter 7](#7-edit-on-a-pc-csv)) is also one change that can be undone. While editing on a PC (after exporting a CSV), you cannot undo
+- The team screen has them too ([chapter 13](#undo-and-redo-in-a-team))
 
 ## 3. Adding and editing a record
 {: id="3-adding-and-editing-a-record"}
@@ -266,7 +278,7 @@ This turns your records into a **CSV** (a file that spreadsheet software can ope
 
 - Ticking [All] when exporting exports all records regardless of the period
 - **If records will be deleted, you are asked "Deletes N records" before reading** ([Cancel] changes nothing)
-- **If you read a CSV by mistake, you can undo it with [Undo the last read] on this screen** (for either way of reading). Only the last read can be undone, **until the next export or read**. **If you added or changed records, competitions, events or members in the app after reading, it cannot be undone** ("Cannot undo the read" appears)
+- **If you read a CSV by mistake, “︙” at the top right of the record list (for a team, the team screen) → [Undo] takes you back to before the read** (for either way of reading; a read is one change. [Undo and redo in chapter 2](#undo-and-redo))
 - In the member CSV, for either way of reading, **a row with a [Member number] updates that member and an empty one adds a member. Members are never deleted** (they stay even if you delete them from the member CSV. Set [Status] to `Inactive` for members who graduated or left)
 - If you choose only the member CSV, records do not change (no way to read is shown)
 
@@ -366,7 +378,7 @@ Open it with [Settings] in the bar at the bottom.
   Drag the handle on the right up or down; it is saved immediately. [Reset] at the top right goes back to the rule order.
   Added events ([chapter 6](#6-custom-events)) are listed too (after the standard events by default)
 - [Language]: the language of the app. At first it follows the device's language (English if the device's language is not supported). Choose a language to use it regardless of the device, or "Same as the device" to go back
-- [Team backups to keep]: how many copies of each team to keep before it is overwritten by an import or deleted (per team; 1 by default, 0 to 20; 0 keeps none). [?] next to the title shows an explanation. How to restore: [chapter 13](#13-restoring-and-deleting-a-team)
+- [Undo steps]: how many steps [Undo] in “︙” can go back ([Undo and redo in chapter 2](#undo-and-redo)). **Your own records and each team can each go back this many steps** (10 by default, 1 to 50). Lowering it removes the oldest. [?] next to the title shows an explanation
 - [Device backup / new phone]: for when you change devices (see "Device backup / new phone" below)
 - [Plan]: your current plan (see "Plan" below)
 - [User guide] [Privacy policy]: open in the browser (this guide and an explanation of the information the app handles; they need an internet connection)
@@ -399,13 +411,13 @@ There are two plans: **Free** and **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Device backup / new phone"> <img src="images/45-personal-import-confirm.png" width="260" alt="Restore from the backup?">
 
-**When you change devices, this moves all data on this device to the new one.** It includes your records, competitions, your own custom events and profile, **all teams on the device** (both teams you created and teams you received), your registered names in teams, the member who is you, the event order and the number of team backups to keep. On the new device you **stay an admin** of the teams where you are an admin (teams you created can be edited even on Free).
+**When you change devices, this moves all data on this device to the new one.** It includes your records, competitions, your own custom events and profile, **all teams on the device** (both teams you created and teams you received), your registered names in teams, the member who is you, the event order and the [Undo steps] setting. On the new device you **stay an admin** of the teams where you are an admin (teams you created can be edited even on Free).
 
 1. On the old device, go to [Settings] → [Device backup / new phone] → [Create and send backup]. Enter a password (at least 4 characters) twice and tap [Send]; the phone's share screen opens (the file is `<name>_backup.tafbackup`). **Send it to yourself, for example by email** (it contains members' names and dates of birth too, so do not send it to anyone else)
 2. On the new device, first enter your profile, then go to [Settings] → [Device backup / new phone] → [Restore from backup], choose the file you received and enter the password
 3. "Restore from the backup?" shows when it was made, your personal data (name, number of competitions and records) and the team names. With [Restore], **your current personal data is replaced and the teams are added**
 
-- If the new device already has the same team, it is overwritten (the team from before the overwrite can be restored in [chapter 13](#restore-from-backup)). Teams you created on the new device first are kept, and you stay their admin
+- If the new device already has the same team, it is overwritten (you can go back to the team from before the overwrite with “︙” → [Undo] on the team screen. [Chapter 13](#undo-and-redo-in-a-team)). Teams you created on the new device first are kept, and you stay their admin
 - One copy of your personal data from before the import is kept, and you can go back to it with [Go back to the personal data from before]
 - A file that contains something unreadable, or a file made by a newer version of the app, shows "Cannot import" with the reason, and nothing changes
 - Also possible on Free (you are sending it to yourself, so it does not count as handing out a team)
@@ -496,7 +508,7 @@ Tap [＋] at the bottom right and choose from:
 
 - [Create a team]: you become the admin ([chapter 11 "Creating a team"](#creating-a-team))
 - [Import team data]: import team data handed out by the admin. **Start here when you first join a team** ([chapter 12](#import-team-data))
-- [Restore a deleted team]: backups of deleted teams are listed, newest first ([chapter 13](#restore-from-backup))
+- [Restore a deleted team]: deleted teams are listed, newest first ([chapter 13](#restore-a-deleted-team))
 
 ### Reordering
 {: id="reordering"}
@@ -537,11 +549,11 @@ Open it with "︙" at the top right of the team screen → [Team settings]. The 
 | Sharing records | [Import team data](#import-team-data), [Send my records](#send-my-records) (until you are registered, [Request to join](#request-to-join)), [Registered name](#registered-name), [This member is not me](#the-member-who-is-you) (when linked; not shown to admins) | Always | Not needed |
 | Edit mode | [Receive members' records](#receive-members-records), [Distribute team data](#distribute-team-data), [Rename team](#rename-team), [Edit on a PC (CSV)](#7-edit-on-a-pc-csv) | **In edit mode** | Already checked by edit mode |
 | Admin | [Change team admin password](#change-team-admin-password) | **Admins** (even outside edit mode) | The current password is not needed |
-| Team data on this device | [Restore from backup](#restore-from-backup), [Delete team](#delete-team) | Always | **Admins enter the team admin password**. Others only confirm |
+| Team data on this device | [Delete team](#delete-team) | Always | **Admins enter the team admin password**. Others only confirm |
 
 - A name or theme color changed in the settings shows on the team screen right away
 - If you were chosen as an admin but are on Free, the "Admin" section says that you have been made an admin but cannot act as one on Free (except for teams you created), and that you need Standard to act as an admin
-- [Import team data], [Restore from backup] and [Delete team] close the team screen after you confirm and are carried out in the team list. Meanwhile "Importing…", "Restoring…" or "Deleting…" is shown (nothing else can be done until it finishes)
+- [Import team data] and [Delete team] close the team screen after you confirm and are carried out in the team list. Meanwhile “Importing…” or “Deleting…” is shown (nothing else can be done until it finishes)
 
 ### Theme color
 {: id="theme-color"}
@@ -610,7 +622,7 @@ Tap "︙" at the top right of the team screen → [Edit mode], enter the team ad
 
 - Add a member with [＋] at the bottom right: **name, gender, birth year, month and day (year, month and day are each optional)**. Enter the month and day with the number keys or the drum too (**the month only after the year, and the day only after the month**. Deleting the year also clears the month and day, and deleting the month clears the day. A day that does not exist in that month shows a message). Enter the birth year with the number keys (4 digits) or the drum
 - **A name cannot start with a symbol (`=` `+` `-` `@` and so on)** (a message appears and [Add] cannot be tapped). The same applies to your own name and your registered name in a team
-- Tap a row to edit it. Delete with the trash button on the row. **A member with records cannot be deleted** (the number is shown, so delete the records first)
+- Tap a row to edit it. Delete with the trash button on the row. **A member with records cannot be deleted** (the number is shown, so delete the records first). **The last admin cannot be deleted either** ("This member is the only admin" is shown, so first make another member an admin)
 - **For members who graduated or left, untick [Active] in the edit dialog.** They are listed at the end as "Inactive" and **are no longer offered as athletes or runners when adding records**. They stay in the records and the rankings (all time) (when editing one of their records, they are shown as the chosen member). You can make them active again
 - The member list can also be edited on a PC with CSV, together with the records ([chapter 7](#7-edit-on-a-pc-csv))
 - If the same person is in another team too, add them as a member in each team
@@ -629,7 +641,8 @@ Tap "︙" at the top right of the team screen → [Edit mode], enter the team ad
 
 - [Role] is only shown **to people who can act as an admin**
 - Only **registered members** (who have sent you records or a request to join) can be made admins (so that it is clear whose device it is). For other members [Admin] cannot be chosen, and a message says they can be chosen once the member sends you records or a request to join. **Coaches and others with no records can be made admins once they send a request to join**
-- **The last admin cannot be removed** ([Member] cannot be chosen). To remove yourself, first make another member an admin
+- **The last admin cannot be removed or deleted** ([Member] cannot be chosen; without an admin, nobody could manage the team). To remove yourself, first make another member an admin
+- If you use [Choose another member] in [Receive members' records] to merge records sent by an admin into another member, **the admin role moves to that member too**
 - After choosing, **distribute the team data**. When they import it, they become an admin on their device (or stop being one if you removed them)
 - **If they are on Free, they cannot act as an admin until they get Standard** ([chapter 8 "Plan"](#plan))
 
@@ -738,7 +751,7 @@ In the order a member uses them, from sending a request to join to receiving tea
 From [＋] at the bottom right of the team list → [Import team data] (also from a row's menu or the team settings), choose the file from the admin (`.tafteam`) and enter the **distribution password** (if it is wrong, a message says so).
 
 - For a team not yet on the device, "Import this team?" appears. [Import] adds it to the list
-- **If the same team is already there, "Overwrite this team on the device?" appears with the number of members and records now and in the received data.** [Overwrite] replaces the team on the device with the received data (the current version is kept as a backup; your own records do not change). Check the numbers so that you do not overwrite with older data
+- **If the same team is already there, "Overwrite this team on the device?" appears with the number of members and records now and in the received data.** [Overwrite] replaces the team on the device with the received data (you can go back to the team as it was before with [Undo] in the team screen’s “︙”, [chapter 13](#undo-and-redo-in-a-team); your own records do not change). Check the numbers so that you do not overwrite with older data
 - Whether it is the same team is not decided by the team name (a different team with the same name is not overwritten)
 - A file that is not team data, a file of your own records, or a file made by a newer version of the app shows "Cannot import" with the reason
 - After importing, **the team events also appear on your custom events screen as "team events"**, and you can use them for your own records too (if one of your own custom events has the same name and form, they are linked automatically; if only the name is the same, you are told. [Chapter 6](#6-custom-events))
@@ -801,25 +814,30 @@ Sends your records to the team admin. The admin checks them and adds them to the
 ## 13. Restoring and deleting a team
 {: id="13-restoring-and-deleting-a-team"}
 
-### Restore from backup
-{: id="restore-from-backup"}
+### Undo and redo in a team
+{: id="undo-and-redo-in-a-team"}
 
-<img src="images/37-team-restore.png" width="260" alt="Restore from backup">
+<img src="images/72-undo-menu.png" width="260" alt="Undo and redo">
 
-Before a team is overwritten by an import and before it is deleted, its data is kept on the device as a **backup**.
+[Undo] and [Redo] in “︙” at the top right of the team screen. They work as for your own records ([Undo and redo in chapter 2](#undo-and-redo)), up to [Undo steps] for each team.
 
-- [Restore from backup] in the team settings lists that team's backups, newest first, with the date and the reason (before an import / before deleting / before restoring). Choose one and tap [Restore]
-  - **Admins enter the team admin password**. Others only confirm
-  - The team is replaced by that backup (**the current version from before the restore is also kept as a backup**, so you can restore again)
-- For a deleted team, use [＋] in the team list → [Restore a deleted team]. Choose one and tap [Restore]; you return to the team list
-- How many are kept is set with [Team backups to keep] in [Settings] (**per team, 1 by default**; 0 keeps none; lowering it removes the oldest. [Chapter 8](#8-settings))
+- **Admins use them after entering edit mode** (people who can act as admins: admins on Standard, and the person who created the team). The admin’s data is the team’s master copy, so [Undo] is protected by the team admin password like any other edit (as with deleting a team). In edit mode, they can undo edits to records, competitions and members as well as team data imports
+- **Members and helpers can use them without edit mode** (including people chosen as admins who are on Free). They only undo **changes to this team’s data on this device**:
+  - **Overwriting with imported team data.** [Undo (team data import)] takes you back to before the import. This is usually the only thing a member undoes
+  - Edits made in edit mode as a helper (records, competitions, members)
+- When a member undoes something, the team’s data (on the admin’s device) does not change. Importing the next team data you receive brings it up to date
+
+### Restore a deleted team
+{: id="restore-a-deleted-team"}
+
+When you delete a team, the version from before deleting is kept on this device (the latest one per team). [＋] in the team list → [Restore a deleted team] lists deleted teams with the date, newest first. Choose one and tap [Restore] to bring it back to the team list.
 
 ### Delete team
 {: id="delete-team"}
 
 <img src="images/15-team-delete.png" width="260" alt="Delete team">
 
-[Delete team] in the team settings. **All members and records of the team on this device are deleted** (the version from before deleting is kept as a backup).
+[Delete team] in the team settings. **All members and records of the team on this device are deleted** (the version from before deleting is kept and can be brought back with [Restore a deleted team](#restore-a-deleted-team)).
 
 - **Admins enter the team admin password and tap [Delete]** (to avoid mistakes)
 - Others (members and helpers) can delete it after just a confirmation message. If the admin hands out the team data again, you can import it again
