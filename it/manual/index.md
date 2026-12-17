@@ -85,6 +85,7 @@ Tocca «︙» in alto a destra per vedere, dall’alto in basso:
 
 | Menu | Apre |
 |---|---|
+| Annulla / Ripeti | Annullare l’ultima modifica o rifarla («Annulla e ripeti» qui sotto) |
 | Primati personali | [Capitolo 4](#4-primati-personali) |
 | Gare | [Capitolo 5](#5-lelenco-delle-gare) |
 | Discipline aggiunte | [Capitolo 6](#6-discipline-aggiunte) |
@@ -93,6 +94,17 @@ Tocca «︙» in alto a destra per vedere, dall’alto in basso:
 <img src="images/50-home-more.png" width="260" alt="Il menu dell’elenco dei risultati">
 
 Nella schermata della squadra, Gare, Discipline aggiunte e Modifica su PC (CSV) si trovano in «︙» → [Impostazioni della squadra] ([capitolo 10](#impostazioni-della-squadra)).
+
+### Annulla e ripeti
+{: id="annulla-e-ripeti"}
+
+Ogni volta che aggiungi, cambi o elimini un risultato, una gara, una disciplina aggiunta o il tuo profilo, **lo stato precedente viene conservato automaticamente su questo dispositivo**.
+
+- «︙» in alto a destra → [Annulla] annulla l’ultima modifica. Accanto ad [Annulla] compare cosa verrà annullato, e alla fine appare un messaggio
+- [Ripeti] rifà la modifica annullata. Se dopo aver annullato fai una nuova modifica, [Ripeti] non è più disponibile
+- Puoi tornare indietro di tanti passi quanti indicati in [Passi da annullare] nelle [Impostazioni] (**10 per impostazione predefinita**; i più vecchi vengono rimossi. [Capitolo 8](#8-impostazioni)). Restano anche dopo aver chiuso l’app
+- Anche la lettura di un CSV ([capitolo 7](#7-modifica-su-pc-csv)) è una modifica che si può annullare. Durante la modifica su PC (dopo aver esportato un CSV) non si può annullare
+- Ci sono anche nella schermata della squadra ([capitolo 13](#annulla-e-ripeti-in-una-squadra))
 
 ## 3. Aggiungere e modificare un risultato
 {: id="3-aggiungere-e-modificare-un-risultato"}
@@ -266,7 +278,7 @@ Trasforma i tuoi risultati in un **CSV** (un file che i fogli di calcolo sanno a
 
 - Spuntando [Tutto] all’esportazione si esportano tutti i risultati, indipendentemente dal periodo
 - **Se verranno eliminati dei risultati, prima della lettura ti viene chiesto quanti ne verranno eliminati** ([Annulla] non cambia nulla)
-- **Se leggi un CSV per errore, puoi annullarlo con [Annulla l’ultima lettura] in questa schermata** (con qualsiasi modo di lettura). Si può annullare solo l’ultima lettura, **fino alla successiva esportazione o lettura**. **Se dopo la lettura hai aggiunto o cambiato risultati, gare, discipline o membri nell’app, non si può annullare** (compare «Impossibile annullare la lettura»)
+- **Se leggi un CSV per errore, «︙» in alto a destra nell’elenco dei risultati (per una squadra, la schermata della squadra) → [Annulla] ti riporta a prima della lettura** (con qualsiasi modo di lettura; una lettura è una modifica. [Annulla e ripeti nel capitolo 2](#annulla-e-ripeti))
 - Nel CSV dei membri, con qualsiasi modo di lettura, **una riga con [Numero membro] aggiorna quel membro e una vuota aggiunge un membro. I membri non vengono mai eliminati** (restano anche se li cancelli dal CSV dei membri. Imposta [Stato] su `Non più attivo` per i membri che si sono diplomati o hanno lasciato)
 - Se scegli solo il CSV dei membri, i risultati non cambiano (il modo di lettura non è mostrato)
 
@@ -366,7 +378,7 @@ Aprile con [Impostazioni] nella barra in basso.
   Trascina la maniglia a destra in alto o in basso; viene salvato subito. [Ripristina] in alto a destra torna all’ordine del regolamento.
   Sono elencate anche le discipline aggiunte ([capitolo 6](#6-discipline-aggiunte)) (per impostazione predefinita dopo quelle standard)
 - [Lingua]: la lingua dell’app. All’inizio segue la lingua del dispositivo (inglese se la lingua del dispositivo non è supportata). Scegli una lingua per usarla indipendentemente dal dispositivo, oppure «Come il dispositivo» per tornare
-- [Backup di squadra da conservare]: quante copie di ogni squadra conservare prima che venga sovrascritta da un’importazione o eliminata (per squadra; 1 per impostazione predefinita, da 0 a 20; 0 non ne conserva nessuna). [?] accanto al titolo mostra una spiegazione. Come ripristinare: [capitolo 13](#13-ripristinare-ed-eliminare-una-squadra)
+- [Passi da annullare]: di quanti passi può tornare indietro [Annulla] in «︙» ([Annulla e ripeti nel capitolo 2](#annulla-e-ripeti)). **I tuoi risultati e ogni squadra possono ciascuno tornare indietro di questo numero di passi** (10 per impostazione predefinita, da 1 a 50). Riducendolo si rimuovono i più vecchi. [?] accanto al titolo mostra una spiegazione
 - [Backup / nuovo telefono]: per quando cambi dispositivo (vedi «Backup / nuovo telefono» più sotto)
 - [Piano]: il tuo piano attuale (vedi «Piano» più sotto)
 - [Guida all’uso] [Informativa sulla privacy]: si aprono nel browser (questa guida e una spiegazione delle informazioni trattate dall’app; serve una connessione a internet)
@@ -399,13 +411,13 @@ Ci sono due piani: **Free** e **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Backup / nuovo telefono"> <img src="images/45-personal-import-confirm.png" width="260" alt="Ripristinare dal backup?">
 
-**Quando cambi dispositivo, questa funzione trasferisce tutti i dati di questo dispositivo su quello nuovo.** Comprende i tuoi risultati, le gare, le tue discipline e il profilo, **tutte le squadre sul dispositivo** (sia quelle che hai creato sia quelle ricevute), i tuoi nomi registrati nelle squadre, il membro che sei tu, l’ordine delle discipline e il numero di backup di squadra da conservare. Sul nuovo dispositivo **resti amministratore** delle squadre in cui lo sei (le squadre che hai creato si possono modificare anche con Free).
+**Quando cambi dispositivo, questa funzione trasferisce tutti i dati di questo dispositivo su quello nuovo.** Comprende i tuoi risultati, le gare, le tue discipline e il profilo, **tutte le squadre sul dispositivo** (sia quelle che hai creato sia quelle ricevute), i tuoi nomi registrati nelle squadre, il membro che sei tu, l’ordine delle discipline e l’impostazione [Passi da annullare]. Sul nuovo dispositivo **resti amministratore** delle squadre in cui lo sei (le squadre che hai creato si possono modificare anche con Free).
 
 1. Sul vecchio dispositivo, vai in [Impostazioni] → [Backup / nuovo telefono] → [Crea e invia backup]. Inserisci due volte una password (almeno 4 caratteri) e tocca [Invia]; si apre la schermata di condivisione del telefono (il file è `backup <nome>.tafbackup`). **Invialo a te stesso, per esempio via e-mail** (contiene anche nomi e date di nascita dei membri, quindi non inviarlo a nessun altro)
 2. Sul nuovo dispositivo, inserisci prima il profilo, poi vai in [Impostazioni] → [Backup / nuovo telefono] → [Ripristina da backup], scegli il file ricevuto e inserisci la password
 3. «Ripristinare dal backup?» mostra quando è stato creato, i tuoi dati personali (nome, numero di gare e di risultati) e i nomi delle squadre. Con [Ripristina], **i tuoi dati personali attuali vengono sostituiti e le squadre vengono aggiunte**
 
-- Se il nuovo dispositivo ha già la stessa squadra, viene sovrascritta (la squadra di prima della sovrascrittura si può ripristinare nel [capitolo 13](#ripristinare-da-backup)). Le squadre create prima sul nuovo dispositivo restano, e ne resti amministratore
+- Se il nuovo dispositivo ha già la stessa squadra, viene sovrascritta (puoi tornare alla squadra di prima della sovrascrittura con «︙» → [Annulla] nella schermata della squadra. [Capitolo 13](#annulla-e-ripeti-in-una-squadra)). Le squadre create prima sul nuovo dispositivo restano, e ne resti amministratore
 - Viene conservata una copia dei tuoi dati personali di prima dell’importazione, e puoi tornarci con [Torna ai dati personali precedenti]
 - Un file che contiene qualcosa di illeggibile, o un file creato da una versione più recente dell’app, mostra «Impossibile importare» con il motivo, e non cambia nulla
 - Possibile anche con Free (lo invii a te stesso, quindi non conta come consegnare una squadra)
@@ -496,7 +508,7 @@ Tocca [＋] in basso a destra e scegli tra:
 
 - [Crea una squadra]: diventi amministratore ([capitolo 11 «Creare una squadra»](#creare-una-squadra))
 - [Importa dati della squadra]: importa i dati della squadra consegnati dall’amministratore. **Inizia da qui quando entri in una squadra per la prima volta** ([capitolo 12](#importare-i-dati-della-squadra))
-- [Ripristina una squadra eliminata]: sono elencati i backup delle squadre eliminate, dal più recente ([capitolo 13](#ripristinare-da-backup))
+- [Ripristina una squadra eliminata]: le squadre eliminate sono elencate, dalla più recente ([capitolo 13](#ripristinare-una-squadra-eliminata))
 
 ### Riordinare
 {: id="riordinare"}
@@ -537,11 +549,11 @@ Aprile con «︙» in alto a destra nella schermata della squadra → [Impostazi
 | Condivisione dei risultati | [Importa dati della squadra](#importare-i-dati-della-squadra), [Invia i miei risultati](#inviare-i-miei-risultati) (finché non sei registrato, [Richiesta di adesione](#richiesta-di-adesione)), [Nome registrato](#nome-registrato), [Questo membro non sono io](#il-membro-che-sei-tu) (quando c’è un collegamento; non mostrato agli amministratori) | Sempre | Non serve |
 | Modalità modifica | [Ricevi risultati dei membri](#ricevere-i-risultati-dei-membri), [Distribuisci dati della squadra](#distribuire-i-dati-della-squadra), [Rinomina squadra](#rinominare-la-squadra), [Modifica su PC (CSV)](#7-modifica-su-pc-csv) | **In modalità modifica** | Già verificata dalla modalità modifica |
 | Amministratore | [Cambia password di gestione della squadra](#cambiare-la-password-di-gestione-della-squadra) | **Amministratori** (anche fuori dalla modalità modifica) | La password attuale non serve |
-| Dati della squadra su questo dispositivo | [Ripristina da backup](#ripristinare-da-backup), [Elimina squadra](#eliminare-la-squadra) | Sempre | **Gli amministratori inseriscono la password di gestione della squadra**. Gli altri confermano soltanto |
+| Dati della squadra su questo dispositivo | [Elimina squadra](#eliminare-la-squadra) | Sempre | **Gli amministratori inseriscono la password di gestione della squadra**. Gli altri confermano soltanto |
 
 - Un nome o un colore del tema cambiati nelle impostazioni compaiono subito nella schermata della squadra
 - Se sei stato scelto come amministratore ma hai Free, la sezione «Amministratore» indica che sei stato nominato amministratore ma con Free non puoi agire come tale (tranne per le squadre che hai creato) e che per agire da amministratore serve Standard
-- [Importa dati della squadra], [Ripristina da backup] ed [Elimina squadra] chiudono la schermata della squadra dopo la conferma e vengono eseguiti nell’elenco delle squadre. Nel frattempo compare «Importazione…», «Ripristino…» o «Eliminazione…» (finché non termina non si può fare altro)
+- [Importa dati della squadra] ed [Elimina squadra] chiudono la schermata della squadra dopo la conferma e vengono eseguiti nell’elenco delle squadre. Nel frattempo compare «Importazione…» o «Eliminazione…» (finché non termina non si può fare altro)
 
 ### Colore del tema
 {: id="colore-del-tema"}
@@ -610,7 +622,7 @@ Tocca «︙» in alto a destra nella schermata della squadra → [Modalità modi
 
 - Aggiungi un membro con [＋] in basso a destra: **nome, sesso, anno, mese e giorno di nascita (anno, mese e giorno sono ciascuno facoltativi)**. Inserisci mese e giorno anche con i tasti numerici o la rotella (**il mese solo dopo l’anno e il giorno solo dopo il mese**. Cancellare l’anno svuota anche mese e giorno, cancellare il mese svuota il giorno. Un giorno che non esiste in quel mese mostra un messaggio). Inserisci l’anno di nascita con i tasti numerici (4 cifre) o la rotella
 - **Un nome non può iniziare con un simbolo (`=` `+` `-` `@`, ecc.)** (compare un messaggio e [Aggiungi] non si può toccare). Lo stesso vale per il tuo nome e il tuo nome registrato in una squadra
-- Tocca una riga per modificarla. Elimina con il pulsante del cestino nella riga. **Un membro con risultati non può essere eliminato** (viene mostrato il numero: elimina prima i risultati)
+- Tocca una riga per modificarla. Elimina con il pulsante del cestino nella riga. **Un membro con risultati non può essere eliminato** (viene mostrato il numero: elimina prima i risultati). **Nemmeno l’ultimo amministratore può essere eliminato** (compare «Questo membro è l’unico amministratore»: nomina prima amministratore un altro membro)
 - **Per i membri che si sono diplomati o hanno lasciato, togli la spunta da [Attivo] nella finestra di modifica.** Sono elencati alla fine come «Non più attivo» e **non vengono più proposti come atleti o frazionisti quando aggiungi risultati**. Restano nei risultati e nella classifica (di sempre) (quando modifichi un loro risultato, sono mostrati come membro scelto). Puoi renderli di nuovo attivi
 - L’elenco dei membri si può modificare anche su un PC con un CSV, insieme ai risultati ([capitolo 7](#7-modifica-su-pc-csv))
 - Se la stessa persona fa parte anche di un’altra squadra, aggiungila come membro in ciascuna squadra
@@ -629,7 +641,8 @@ Tocca «︙» in alto a destra nella schermata della squadra → [Modalità modi
 
 - [Ruolo] è mostrato **solo a chi può agire da amministratore**
 - Possono diventare amministratori solo i **membri registrati** (che ti hanno inviato risultati o una richiesta di adesione), così si sa di quale dispositivo si tratta. Per gli altri non si può scegliere [Amministratore] e un messaggio dice che sarà possibile quando ti avranno inviato risultati o una richiesta di adesione. **Allenatori e altre persone senza risultati possono diventare amministratori dopo aver inviato una richiesta di adesione**
-- **L’ultimo amministratore non può essere rimosso** ([Membro] non si può scegliere). Per rimuovere te stesso, rendi prima amministratore un altro membro
+- **L’ultimo amministratore non può essere né rimosso né eliminato** ([Membro] non si può scegliere; senza amministratore nessuno potrebbe gestire la squadra). Per rimuovere te stesso, rendi prima amministratore un altro membro
+- Se in [Ricevi risultati dei membri] usi [Scegli un altro membro] per unire a un altro membro i risultati inviati da un amministratore, **anche il ruolo di amministratore passa a quel membro**
 - Dopo la scelta, **distribuisci i dati della squadra**. Quando li importano, diventano amministratori sul loro dispositivo (o smettono di esserlo se li hai rimossi)
 - **Se hanno Free, non possono agire da amministratore finché non hanno Standard** ([capitolo 8 «Piano»](#piano))
 
@@ -738,7 +751,7 @@ Nell’ordine in cui li usa un membro: dall’invio della richiesta di adesione 
 Da [＋] in basso a destra nell’elenco delle squadre → [Importa dati della squadra] (anche dal menu di una riga o dalle impostazioni della squadra), scegli il file dell’amministratore (`.tafteam`) e inserisci la **password di distribuzione** (se è sbagliata, un messaggio lo indica).
 
 - Per una squadra non ancora presente sul dispositivo compare «Importare questa squadra?». [Importa] la aggiunge all’elenco
-- **Se la stessa squadra è già presente, compare «Sovrascrivere questa squadra sul dispositivo?» con il numero di membri e di risultati attuali e dei dati ricevuti.** [Sovrascrivi] sostituisce la squadra sul dispositivo con i dati ricevuti (la versione attuale viene conservata come backup; i tuoi risultati non cambiano). Controlla i numeri per non sovrascrivere con dati più vecchi
+- **Se la stessa squadra è già presente, compare «Sovrascrivere questa squadra sul dispositivo?» con il numero di membri e di risultati attuali e dei dati ricevuti.** [Sovrascrivi] sostituisce la squadra sul dispositivo con i dati ricevuti (puoi tornare alla squadra di prima con «︙» → [Annulla] nella schermata della squadra, [capitolo 13](#annulla-e-ripeti-in-una-squadra); i tuoi risultati non cambiano). Controlla i numeri per non sovrascrivere con dati più vecchi
 - Se si tratti della stessa squadra non viene deciso dal nome (una squadra diversa con lo stesso nome non viene sovrascritta)
 - Un file che non è un file di dati della squadra, un file dei tuoi risultati o un file creato da una versione più recente dell’app mostra «Impossibile importare» con il motivo
 - Dopo l’importazione, **le discipline della squadra compaiono anche nella tua schermata delle discipline aggiunte come «discipline della squadra»**, e puoi usarle anche per i tuoi risultati (se una delle tue discipline ha lo stesso nome e la stessa forma, vengono collegate automaticamente; se coincide solo il nome, ti viene segnalato. [Capitolo 6](#6-discipline-aggiunte))
@@ -801,25 +814,30 @@ Invia i tuoi risultati all’amministratore della squadra. L’amministratore li
 ## 13. Ripristinare ed eliminare una squadra
 {: id="13-ripristinare-ed-eliminare-una-squadra"}
 
-### Ripristinare da backup
-{: id="ripristinare-da-backup"}
+### Annulla e ripeti in una squadra
+{: id="annulla-e-ripeti-in-una-squadra"}
 
-<img src="images/37-team-restore.png" width="260" alt="Ripristina da backup">
+<img src="images/72-undo-menu.png" width="260" alt="Annulla e ripeti">
 
-Prima che una squadra venga sovrascritta da un’importazione e prima che venga eliminata, i suoi dati vengono conservati sul dispositivo come **backup**.
+[Annulla] e [Ripeti] in «︙» in alto a destra nella schermata della squadra. Funzionano come per i tuoi risultati ([Annulla e ripeti nel capitolo 2](#annulla-e-ripeti)), fino a [Passi da annullare] per ogni squadra.
 
-- [Ripristina da backup] nelle impostazioni della squadra elenca i backup di quella squadra, dal più recente, con data e motivo (prima di un’importazione / prima dell’eliminazione / prima del ripristino). Scegline uno e tocca [Ripristina]
-  - **Gli amministratori inseriscono la password di gestione della squadra**. Gli altri confermano soltanto
-  - La squadra viene sostituita da quel backup (**anche la versione attuale di prima del ripristino viene conservata come backup**, quindi puoi ripristinare di nuovo)
-- Per una squadra eliminata, usa [＋] nell’elenco delle squadre → [Ripristina una squadra eliminata]. Scegline una e tocca [Ripristina]; torni all’elenco delle squadre
-- Quanti conservarne si imposta con [Backup di squadra da conservare] in [Impostazioni] (**per squadra, 1 per impostazione predefinita**; 0 non ne conserva nessuno; riducendolo si eliminano i più vecchi. [Capitolo 8](#8-impostazioni))
+- **Gli amministratori li usano dopo essere entrati in modalità modifica** (chi può agire come amministratore: gli amministratori con Standard e la persona che ha creato la squadra). I dati dell’amministratore sono la copia di riferimento della squadra, quindi [Annulla] è protetto dalla password di amministrazione della squadra come ogni altra modifica (come l’eliminazione di una squadra). In modalità modifica si possono annullare le modifiche a risultati, gare e membri e anche le importazioni dei dati della squadra
+- **Membri e collaboratori possono usarli senza la modalità modifica** (anche le persone scelte come amministratori ma con Free). Annullano solo **le modifiche ai dati di questa squadra su questo dispositivo**:
+  - **La sovrascrittura con dati della squadra importati.** [Annulla (importazione dei dati della squadra)] ti riporta a prima dell’importazione. Di solito è l’unica cosa che un membro annulla
+  - Le modifiche fatte in modalità modifica come collaboratore (risultati, gare, membri)
+- Quando un membro annulla qualcosa, i dati della squadra (sul dispositivo dell’amministratore) non cambiano. Importando i prossimi dati della squadra ricevuti, tornerai aggiornato
+
+### Ripristinare una squadra eliminata
+{: id="ripristinare-una-squadra-eliminata"}
+
+Quando elimini una squadra, la versione di prima dell’eliminazione viene conservata su questo dispositivo (la più recente per squadra). [＋] nell’elenco delle squadre → [Ripristina una squadra eliminata] elenca le squadre eliminate con la data, dalla più recente. Scegline una e tocca [Ripristina] per riportarla nell’elenco delle squadre.
 
 ### Eliminare la squadra
 {: id="eliminare-la-squadra"}
 
 <img src="images/15-team-delete.png" width="260" alt="Elimina squadra">
 
-[Elimina squadra] nelle impostazioni della squadra. **Vengono eliminati tutti i membri e i risultati della squadra su questo dispositivo** (la versione di prima dell’eliminazione viene conservata come backup).
+[Elimina squadra] nelle impostazioni della squadra. **Vengono eliminati tutti i membri e i risultati della squadra su questo dispositivo** (la versione di prima dell’eliminazione viene conservata e si può recuperare con [Ripristina una squadra eliminata](#ripristinare-una-squadra-eliminata)).
 
 - **Gli amministratori inseriscono la password di gestione della squadra e toccano [Elimina]** (per evitare errori)
 - Gli altri (membri e aiutanti) possono eliminarla dopo un semplice messaggio di conferma. Se l’amministratore consegna di nuovo i dati della squadra, puoi importarla di nuovo

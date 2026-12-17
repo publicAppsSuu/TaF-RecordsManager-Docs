@@ -9,7 +9,7 @@ lang: it
 Questa informativa spiega quali informazioni tratta l’app «Gestione risultati atletica» (l’«app») e in che modo.
 
 - Data di redazione: 19 novembre 2026
-- Ultimo aggiornamento: 11 dicembre 2026
+- Ultimo aggiornamento: 14 dicembre 2026
 
 ## 1. In sintesi
 {: id="1-in-sintesi"}
@@ -66,8 +66,8 @@ L’app è pensata per i gruppi sportivi di atletica delle scuole, anche da part
 
 - Risultati, gare, membri e squadre si possono eliminare dalle schermate dell’app.
 - Per permetterti di annullare un’operazione sbagliata, sul dispositivo vengono conservati i dati di prima delle seguenti operazioni.
-  - Prima di eliminare una squadra e prima di sovrascrivere una squadra importandone i dati: tante copie quante indicate in [Backup di squadra da conservare] nelle Impostazioni. Se non vuoi conservarle, impostalo a 0 (vengono eliminate anche le copie già conservate).
-  - I tuoi dati personali di prima del ripristino di un backup del dispositivo e i dati di prima della lettura di un CSV: una copia ciascuno.
+  - Prima che cambino i tuoi risultati o quelli di una squadra (aggiunta, modifica o eliminazione di risultati, gare, membri e così via, lettura di un CSV e sovrascrittura di una squadra importandone i dati): perché [Annulla] in «︙» possa tornare indietro, vengono conservate tante copie quante indicate in [Passi da annullare] nelle Impostazioni, per i tuoi risultati e per ogni squadra. Vengono conservati anche i dati di prima dell’eliminazione di una squadra, uno per squadra. Per conservarne meno, riduci il numero (fino a 1; le copie più vecchie vengono eliminate).
+  - I tuoi dati personali di prima del ripristino di un backup del dispositivo: una copia.
 - Disinstallando l’app vengono eliminate tutte le informazioni sul dispositivo (comprese le copie conservate).
 - I file che hai inviato vanno eliminati presso il destinatario (lo sviluppatore non può eliminarli).
 

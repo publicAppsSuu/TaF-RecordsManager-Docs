@@ -85,6 +85,7 @@ Touchez « ︙ » en haut à droite pour afficher, de haut en bas :
 
 | Menu | Ouvre |
 |---|---|
+| Annuler / Rétablir | Annuler la dernière modification ou la refaire (« Annuler et rétablir » ci-dessous) |
 | Records personnels | [Chapitre 4](#4-records-personnels) |
 | Compétitions | [Chapitre 5](#5-la-liste-des-compétitions) |
 | Épreuves ajoutées | [Chapitre 6](#6-épreuves-ajoutées) |
@@ -93,6 +94,17 @@ Touchez « ︙ » en haut à droite pour afficher, de haut en bas :
 <img src="images/50-home-more.png" width="260" alt="Le menu de la liste des performances">
 
 Sur l’écran de l’équipe, Compétitions, Épreuves ajoutées et Modifier sur un PC (CSV) se trouvent dans « ︙ » → [Réglages de l’équipe] ([chapitre 10](#réglages-de-léquipe)).
+
+### Annuler et rétablir
+{: id="annuler-et-rétablir"}
+
+Chaque fois que vous ajoutez, modifiez ou supprimez une performance, une compétition, une épreuve ajoutée ou votre profil, **l’état d’avant est conservé automatiquement sur cet appareil**.
+
+- « ︙ » en haut à droite → [Annuler] annule la dernière modification. Ce qui sera annulé s’affiche à côté d’[Annuler], et un message apparaît ensuite
+- [Rétablir] refait la modification annulée. Dès que vous faites une nouvelle modification après avoir annulé, [Rétablir] n’est plus possible
+- Vous pouvez revenir en arrière d’autant d’étapes que [Étapes d’annulation] dans [Réglages] (**10 par défaut** ; les plus anciennes sont supprimées. [Chapitre 8](#8-réglages)). Elles restent après la fermeture de l’application
+- La lecture d’un CSV ([chapitre 7](#7-modifier-sur-un-pc-csv)) est aussi une modification que l’on peut annuler. Pendant la modification sur PC (après l’export d’un CSV), l’annulation est impossible
+- L’écran de l’équipe les a aussi ([chapitre 13](#annuler-et-rétablir-dans-une-équipe))
 
 ## 3. Ajouter et modifier une performance
 {: id="3-ajouter-et-modifier-une-performance"}
@@ -266,7 +278,7 @@ Cette fonction transforme vos performances en **CSV** (un fichier que les tableu
 
 - Cocher [Tout] à l’export exporte toutes les performances, quelle que soit la période
 - **Si des performances vont être supprimées, on vous demande avant la lecture combien seront supprimées** ([Annuler] ne change rien)
-- **Si vous lisez un CSV par erreur, vous pouvez l’annuler avec [Annuler la dernière lecture] sur cet écran** (quelle que soit la façon de lire). Seule la dernière lecture peut être annulée, **jusqu’au prochain export ou à la prochaine lecture**. **Si vous avez ajouté ou modifié des performances, compétitions, épreuves ou membres dans l’application après la lecture, l’annulation est impossible** (« Impossible d’annuler la lecture » apparaît)
+- **Si vous lisez un CSV par erreur, « ︙ » en haut à droite de la liste des performances (pour une équipe, l’écran de l’équipe) → [Annuler] vous ramène à l’état d’avant la lecture** (quelle que soit la façon de lire ; une lecture est une modification. [Annuler et rétablir au chapitre 2](#annuler-et-rétablir))
 - Dans le CSV des membres, quelle que soit la façon de lire, **une ligne avec un [Numéro de membre] met à jour ce membre et une ligne vide ajoute un membre. Les membres ne sont jamais supprimés** (ils restent même si vous les supprimez du CSV des membres. Mettez [Statut] à `Parti` pour les membres qui ont terminé leur scolarité ou quitté l’équipe)
 - Si vous ne choisissez que le CSV des membres, les performances ne changent pas (aucune façon de lire n’est affichée)
 
@@ -366,7 +378,7 @@ Ouvrez-les avec [Réglages] dans la barre du bas.
   Faites glisser la poignée de droite vers le haut ou le bas ; c’est enregistré immédiatement. [Réinitialiser] en haut à droite revient à l’ordre du règlement.
   Les épreuves ajoutées ([chapitre 6](#6-épreuves-ajoutées)) sont aussi listées (par défaut après les épreuves standard)
 - [Langue] : la langue de l’application. Au départ, elle suit la langue de l’appareil (l’anglais si la langue de l’appareil n’est pas prise en charge). Choisissez une langue pour l’utiliser quel que soit l’appareil, ou « Comme l’appareil » pour revenir
-- [Sauvegardes d’équipe à conserver] : combien de copies de chaque équipe conserver avant qu’elle soit écrasée par une importation ou supprimée (par équipe ; 1 par défaut, de 0 à 20 ; 0 n’en conserve aucune). [?] à côté du titre affiche une explication. Pour restaurer : [chapitre 13](#13-restaurer-et-supprimer-une-équipe)
+- [Étapes d’annulation] : de combien d’étapes [Annuler] dans « ︙ » peut revenir en arrière ([Annuler et rétablir au chapitre 2](#annuler-et-rétablir)). **Vos propres performances et chaque équipe peuvent chacune revenir d’autant d’étapes** (10 par défaut, de 1 à 50). La réduire supprime les plus anciennes. [?] à côté du titre affiche une explication
 - [Sauvegarde / nouveau téléphone] : pour changer d’appareil (voir « Sauvegarde / nouveau téléphone » ci-dessous)
 - [Formule] : votre formule actuelle (voir « Formule » ci-dessous)
 - [Mode d’emploi] [Politique de confidentialité] : s’ouvrent dans le navigateur (ce mode d’emploi et une explication des informations traitées par l’application ; une connexion internet est nécessaire)
@@ -399,13 +411,13 @@ Il existe deux formules : **Free** et **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Sauvegarde / nouveau téléphone"> <img src="images/45-personal-import-confirm.png" width="260" alt="Restaurer depuis la sauvegarde ?">
 
-**Quand vous changez d’appareil, cette fonction transfère toutes les données de cet appareil vers le nouveau.** Elle comprend vos performances, compétitions, vos propres épreuves et votre profil, **toutes les équipes de l’appareil** (celles que vous avez créées comme celles que vous avez reçues), vos noms enregistrés dans les équipes, le membre qui est vous, l’ordre des épreuves et le nombre de sauvegardes d’équipe à conserver. Sur le nouvel appareil, vous **restez administrateur** des équipes où vous l’êtes (les équipes que vous avez créées peuvent être modifiées même avec Free).
+**Quand vous changez d’appareil, cette fonction transfère toutes les données de cet appareil vers le nouveau.** Elle comprend vos performances, compétitions, vos propres épreuves et votre profil, **toutes les équipes de l’appareil** (celles que vous avez créées comme celles que vous avez reçues), vos noms enregistrés dans les équipes, le membre qui est vous, l’ordre des épreuves et le réglage [Étapes d’annulation]. Sur le nouvel appareil, vous **restez administrateur** des équipes où vous l’êtes (les équipes que vous avez créées peuvent être modifiées même avec Free).
 
 1. Sur l’ancien appareil, allez dans [Réglages] → [Sauvegarde / nouveau téléphone] → [Créer et envoyer une sauvegarde]. Saisissez deux fois un mot de passe (au moins 4 caractères) et touchez [Envoyer] ; l’écran de partage du téléphone s’ouvre (le fichier est `sauvegarde <nom>.tafbackup`). **Envoyez-le-vous à vous-même, par exemple par e-mail** (il contient aussi les noms et dates de naissance des membres : ne l’envoyez à personne d’autre)
 2. Sur le nouvel appareil, saisissez d’abord votre profil, puis allez dans [Réglages] → [Sauvegarde / nouveau téléphone] → [Restaurer une sauvegarde], choisissez le fichier reçu et saisissez le mot de passe
 3. « Restaurer depuis la sauvegarde ? » affiche la date de création, vos données personnelles (nom, nombre de compétitions et de performances) et les noms des équipes. Avec [Restaurer], **vos données personnelles actuelles sont remplacées et les équipes sont ajoutées**
 
-- Si le nouvel appareil a déjà la même équipe, elle est écrasée (l’équipe d’avant l’écrasement peut être restaurée au [chapitre 13](#restaurer-une-sauvegarde)). Les équipes créées d’abord sur le nouvel appareil sont conservées, et vous en restez administrateur
+- Si le nouvel appareil a déjà la même équipe, elle est écrasée (vous pouvez revenir à l’équipe d’avant l’écrasement avec « ︙ » → [Annuler] sur l’écran de l’équipe. [Chapitre 13](#annuler-et-rétablir-dans-une-équipe)). Les équipes créées d’abord sur le nouvel appareil sont conservées, et vous en restez administrateur
 - Une copie de vos données personnelles d’avant l’importation est conservée, et vous pouvez y revenir avec [Revenir aux données personnelles précédentes]
 - Un fichier contenant quelque chose d’illisible, ou créé par une version plus récente de l’application, affiche « Import impossible » avec la raison, et rien ne change
 - Possible aussi avec Free (vous vous l’envoyez à vous-même : cela ne compte pas comme transmettre une équipe)
@@ -496,7 +508,7 @@ Touchez [＋] en bas à droite et choisissez :
 
 - [Créer une équipe] : vous en devenez l’administrateur ([chapitre 11 « Créer une équipe »](#créer-une-équipe))
 - [Importer les données d’équipe] : importez les données transmises par l’administrateur. **Commencez ici quand vous rejoignez une équipe pour la première fois** ([chapitre 12](#importer-les-données-déquipe))
-- [Restaurer une équipe supprimée] : les sauvegardes des équipes supprimées sont listées, de la plus récente à la plus ancienne ([chapitre 13](#restaurer-une-sauvegarde))
+- [Restaurer une équipe supprimée] : les équipes supprimées sont listées, de la plus récente à la plus ancienne ([chapitre 13](#restaurer-une-équipe-supprimée))
 
 ### Réorganiser
 {: id="réorganiser"}
@@ -537,11 +549,11 @@ Ouvrez-les avec « ︙ » en haut à droite de l’écran de l’équipe → [R�
 | Partage des performances | [Importer les données d’équipe](#importer-les-données-déquipe), [Envoyer mes performances](#envoyer-mes-performances) (tant que vous n’êtes pas inscrit, [Demande d’adhésion](#demande-dadhésion)), [Nom enregistré](#nom-enregistré), [Ce membre n’est pas moi](#le-membre-qui-est-vous) (quand un lien existe ; non affiché pour les administrateurs) | Toujours | Non nécessaire |
 | Mode édition | [Recevoir les performances des membres](#recevoir-les-performances-des-membres), [Distribuer les données d’équipe](#distribuer-les-données-déquipe), [Renommer l’équipe](#renommer-léquipe), [Modifier sur un PC (CSV)](#7-modifier-sur-un-pc-csv) | **En mode édition** | Déjà vérifié par le mode édition |
 | Administrateur | [Changer le mot de passe d’administration](#changer-le-mot-de-passe-dadministration) | **Administrateurs** (même hors mode édition) | Le mot de passe actuel n’est pas nécessaire |
-| Données de l’équipe sur cet appareil | [Restaurer une sauvegarde](#restaurer-une-sauvegarde), [Supprimer l’équipe](#supprimer-léquipe) | Toujours | **Les administrateurs saisissent le mot de passe d’administration**. Les autres confirment seulement |
+| Données de l’équipe sur cet appareil | [Supprimer l’équipe](#supprimer-léquipe) | Toujours | **Les administrateurs saisissent le mot de passe d’administration**. Les autres confirment seulement |
 
 - Un nom ou une couleur du thème changés dans les réglages apparaissent aussitôt sur l’écran de l’équipe
 - Si vous avez été choisi comme administrateur mais êtes en Free, la section « Administrateur » indique que vous avez été nommé administrateur mais ne pouvez pas agir comme tel avec Free (sauf pour les équipes que vous avez créées), et qu’il faut Standard pour agir en administrateur
-- [Importer les données d’équipe], [Restaurer une sauvegarde] et [Supprimer l’équipe] ferment l’écran de l’équipe après confirmation et s’effectuent dans la liste des équipes. Pendant ce temps, « Import en cours… », « Restauration… » ou « Suppression… » s’affiche (rien d’autre n’est possible avant la fin)
+- [Importer les données d’équipe] et [Supprimer l’équipe] ferment l’écran de l’équipe après confirmation et s’effectuent dans la liste des équipes. Pendant ce temps, « Import en cours… » ou « Suppression… » s’affiche (rien d’autre n’est possible avant la fin)
 
 ### Couleur du thème
 {: id="couleur-du-thème"}
@@ -610,7 +622,7 @@ Touchez « ︙ » en haut à droite de l’écran de l’équipe → [Mode édit
 
 - Ajoutez un membre avec [＋] en bas à droite : **nom, sexe, année, mois et jour de naissance (année, mois et jour sont chacun facultatifs)**. Saisissez le mois et le jour aussi avec les touches numériques ou la molette (**le mois seulement après l’année, et le jour seulement après le mois**. Effacer l’année efface aussi le mois et le jour, et effacer le mois efface le jour. Un jour qui n’existe pas dans ce mois affiche un message). Saisissez l’année de naissance avec les touches numériques (4 chiffres) ou la molette
 - **Un nom ne peut pas commencer par un symbole (`=` `+` `-` `@`, etc.)** (un message apparaît et [Ajouter] ne peut pas être touché). Il en va de même pour votre propre nom et votre nom enregistré dans une équipe
-- Touchez une ligne pour la modifier. Supprimez avec le bouton corbeille de la ligne. **Un membre qui a des performances ne peut pas être supprimé** (le nombre s’affiche : supprimez d’abord les performances)
+- Touchez une ligne pour la modifier. Supprimez avec le bouton corbeille de la ligne. **Un membre qui a des performances ne peut pas être supprimé** (le nombre s’affiche : supprimez d’abord les performances). **Le dernier administrateur ne peut pas non plus être supprimé** (« Ce membre est le seul administrateur » s’affiche : nommez d’abord un autre membre administrateur)
 - **Pour les membres qui ont terminé leur scolarité ou quitté l’équipe, décochez [Actif] dans la boîte de modification.** Ils sont listés à la fin comme « Parti » et **ne sont plus proposés comme athlètes ou relayeurs lors de l’ajout de performances**. Ils restent dans les performances et le classement (toutes saisons) (lors de la modification d’une de leurs performances, ils apparaissent comme membre choisi). Vous pouvez les rendre à nouveau actifs
 - La liste des membres peut aussi être modifiée sur un PC avec un CSV, avec les performances ([chapitre 7](#7-modifier-sur-un-pc-csv))
 - Si la même personne fait aussi partie d’une autre équipe, ajoutez-la comme membre dans chaque équipe
@@ -629,7 +641,8 @@ Touchez « ︙ » en haut à droite de l’écran de l’équipe → [Mode édit
 
 - [Rôle] n’est affiché **qu’aux personnes qui peuvent agir en administrateur**
 - Seuls les **membres inscrits** (qui vous ont envoyé des performances ou une demande d’adhésion) peuvent devenir administrateurs (pour savoir à quel appareil ils correspondent). Pour les autres, [Administrateur] ne peut pas être choisi et un message indique que ce sera possible une fois qu’ils vous auront envoyé des performances ou une demande d’adhésion. **Les entraîneurs et autres personnes sans performances peuvent devenir administrateurs après avoir envoyé une demande d’adhésion**
-- **Le dernier administrateur ne peut pas être retiré** ([Membre] ne peut pas être choisi). Pour vous retirer vous-même, faites d’abord d’un autre membre un administrateur
+- **Le dernier administrateur ne peut être ni retiré ni supprimé** ([Membre] ne peut pas être choisi ; sans administrateur, personne ne pourrait gérer l’équipe). Pour vous retirer vous-même, faites d’abord d’un autre membre un administrateur
+- Si, dans [Recevoir les performances des membres], vous utilisez [Choisir un autre membre] pour rattacher à un autre membre les performances envoyées par un administrateur, **le rôle d’administrateur passe aussi à ce membre**
 - Après le choix, **distribuez les données de l’équipe**. Quand ils les importent, ils deviennent administrateurs sur leur appareil (ou cessent de l’être si vous les avez retirés)
 - **S’ils sont en Free, ils ne peuvent pas agir en administrateur avant d’avoir Standard** ([chapitre 8 « Formule »](#formule))
 
@@ -738,7 +751,7 @@ Dans l’ordre où un membre les utilise : de l’envoi de la demande d’adhés
 Depuis [＋] en bas à droite de la liste des équipes → [Importer les données d’équipe] (aussi depuis le menu d’une ligne ou les réglages de l’équipe), choisissez le fichier de l’administrateur (`.tafteam`) et saisissez le **mot de passe de distribution** (s’il est erroné, un message l’indique).
 
 - Pour une équipe qui n’est pas encore sur l’appareil, « Importer cette équipe ? » apparaît. [Importer] l’ajoute à la liste
-- **Si la même équipe est déjà présente, « Écraser cette équipe sur l’appareil ? » apparaît avec le nombre de membres et de performances actuels et dans les données reçues.** [Écraser] remplace l’équipe de l’appareil par les données reçues (la version actuelle est conservée en sauvegarde ; vos propres performances ne changent pas). Vérifiez les nombres pour ne pas écraser avec des données plus anciennes
+- **Si la même équipe est déjà présente, « Écraser cette équipe sur l’appareil ? » apparaît avec le nombre de membres et de performances actuels et dans les données reçues.** [Écraser] remplace l’équipe de l’appareil par les données reçues (vous pouvez revenir à l’équipe d’avant avec « ︙ » → [Annuler] dans l’écran de l’équipe, [chapitre 13](#annuler-et-rétablir-dans-une-équipe) ; vos propres performances ne changent pas). Vérifiez les nombres pour ne pas écraser avec des données plus anciennes
 - Le fait qu’il s’agisse de la même équipe n’est pas déterminé par le nom (une autre équipe de même nom n’est pas écrasée)
 - Un fichier qui n’est pas un fichier de données d’équipe, un fichier de vos propres performances, ou un fichier créé par une version plus récente de l’application affiche « Import impossible » avec la raison
 - Après l’importation, **les épreuves de l’équipe apparaissent aussi sur votre écran des épreuves ajoutées comme « épreuves de l’équipe »**, et vous pouvez les utiliser pour vos propres performances (si une de vos propres épreuves a le même nom et la même forme, elles sont liées automatiquement ; si seul le nom est identique, vous en êtes averti. [Chapitre 6](#6-épreuves-ajoutées))
@@ -801,25 +814,30 @@ Envoie vos performances à l’administrateur de l’équipe. L’administrateur
 ## 13. Restaurer et supprimer une équipe
 {: id="13-restaurer-et-supprimer-une-équipe"}
 
-### Restaurer une sauvegarde
-{: id="restaurer-une-sauvegarde"}
+### Annuler et rétablir dans une équipe
+{: id="annuler-et-rétablir-dans-une-équipe"}
 
-<img src="images/37-team-restore.png" width="260" alt="Restaurer une sauvegarde">
+<img src="images/72-undo-menu.png" width="260" alt="Annuler et rétablir">
 
-Avant qu’une équipe soit écrasée par une importation et avant sa suppression, ses données sont conservées sur l’appareil sous forme de **sauvegarde**.
+[Annuler] et [Rétablir] dans « ︙ » en haut à droite de l’écran de l’équipe. Ils fonctionnent comme pour vos propres performances ([Annuler et rétablir au chapitre 2](#annuler-et-rétablir)), jusqu’à [Étapes d’annulation] par équipe.
 
-- [Restaurer une sauvegarde] dans les réglages de l’équipe liste les sauvegardes de cette équipe, de la plus récente à la plus ancienne, avec la date et la raison (avant une importation / avant une suppression / avant une restauration). Choisissez-en une et touchez [Restaurer]
-  - **Les administrateurs saisissent le mot de passe d’administration**. Les autres confirment seulement
-  - L’équipe est remplacée par cette sauvegarde (**la version actuelle d’avant la restauration est aussi conservée en sauvegarde** : vous pouvez restaurer à nouveau)
-- Pour une équipe supprimée, utilisez [＋] dans la liste des équipes → [Restaurer une équipe supprimée]. Choisissez-en une et touchez [Restaurer] ; vous revenez à la liste des équipes
-- Le nombre conservé se règle avec [Sauvegardes d’équipe à conserver] dans [Réglages] (**par équipe, 1 par défaut** ; 0 n’en conserve aucune ; le réduire supprime les plus anciennes. [Chapitre 8](#8-réglages))
+- **Les administrateurs les utilisent après être passés en mode édition** (ceux qui peuvent agir en administrateur : les administrateurs en Standard et la personne qui a créé l’équipe). Les données de l’administrateur sont la référence de l’équipe ; [Annuler] est donc protégé par le mot de passe d’administration de l’équipe comme toute autre modification (comme la suppression d’une équipe). En mode édition, on peut annuler les modifications des performances, compétitions et membres ainsi que les importations de données d’équipe
+- **Les membres et collaborateurs peuvent les utiliser sans le mode édition** (y compris les personnes choisies comme administrateurs mais en Free). Ils n’annulent que **les modifications des données de cette équipe sur cet appareil** :
+  - **L’écrasement par des données d’équipe importées.** [Annuler (import des données d’équipe)] vous ramène à l’état d’avant l’import. C’est en général la seule chose qu’un membre annule
+  - Les modifications faites en mode édition en tant que collaborateur (performances, compétitions, membres)
+- Quand un membre annule quelque chose, les données de l’équipe (sur l’appareil de l’administrateur) ne changent pas. En important les prochaines données d’équipe reçues, vous serez à jour
+
+### Restaurer une équipe supprimée
+{: id="restaurer-une-équipe-supprimée"}
+
+Quand vous supprimez une équipe, la version d’avant la suppression est conservée sur cet appareil (la plus récente par équipe). [＋] dans la liste des équipes → [Restaurer une équipe supprimée] liste les équipes supprimées avec la date, de la plus récente à la plus ancienne. Choisissez-en une et touchez [Restaurer] pour la remettre dans la liste des équipes.
 
 ### Supprimer l’équipe
 {: id="supprimer-léquipe"}
 
 <img src="images/15-team-delete.png" width="260" alt="Supprimer l’équipe">
 
-[Supprimer l’équipe] dans les réglages de l’équipe. **Tous les membres et toutes les performances de l’équipe sur cet appareil sont supprimés** (la version d’avant la suppression est conservée en sauvegarde).
+[Supprimer l’équipe] dans les réglages de l’équipe. **Tous les membres et toutes les performances de l’équipe sur cet appareil sont supprimés** (la version d’avant la suppression est conservée et peut être récupérée avec [Restaurer une équipe supprimée](#restaurer-une-équipe-supprimée)).
 
 - **Les administrateurs saisissent le mot de passe d’administration et touchent [Supprimer]** (pour éviter les erreurs)
 - Les autres (membres et assistants) peuvent la supprimer après un simple message de confirmation. Si l’administrateur transmet à nouveau les données de l’équipe, vous pouvez l’importer de nouveau

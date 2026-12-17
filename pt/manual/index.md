@@ -85,6 +85,7 @@ Toque em “︙” no canto superior direito para ver, de cima para baixo:
 
 | Menu | Abre |
 |---|---|
+| Desfazer / Refazer | Desfazer a última alteração ou fazê-la de novo (“Desfazer e refazer” abaixo) |
 | Recordes pessoais | [Capítulo 4](#4-recordes-pessoais) |
 | Competições | [Capítulo 5](#5-a-lista-de-competições) |
 | Provas adicionadas | [Capítulo 6](#6-provas-adicionadas) |
@@ -93,6 +94,17 @@ Toque em “︙” no canto superior direito para ver, de cima para baixo:
 <img src="images/50-home-more.png" width="260" alt="O menu da lista de marcas">
 
 Na tela da equipe, Competições, Provas adicionadas e Editar no PC (CSV) ficam em “︙” → [Configurações da equipe] ([capítulo 10](#configurações-da-equipe)).
+
+### Desfazer e refazer
+{: id="desfazer-e-refazer"}
+
+Cada vez que você adiciona, altera ou exclui uma marca, uma competição, uma prova adicionada ou seu perfil, **o estado anterior fica guardado automaticamente neste aparelho**.
+
+- “︙” no canto superior direito → [Desfazer] cancela a última alteração. O que será cancelado aparece ao lado de [Desfazer], e depois aparece uma mensagem
+- [Refazer] faz de novo a alteração cancelada. Se você fizer uma alteração nova depois de desfazer, [Refazer] deixa de estar disponível
+- Você pode voltar tantos passos quanto indicado em [Passos para desfazer] nas [Configurações] (**10 por padrão**; os mais antigos são removidos. [Capítulo 8](#8-configurações)). Eles continuam mesmo depois de fechar o app
+- Ler um CSV ([capítulo 7](#7-editar-no-pc-csv)) também é uma alteração que pode ser desfeita. Durante a edição no PC (depois de exportar um CSV), não é possível desfazer
+- A tela da equipe também os tem ([capítulo 13](#desfazer-e-refazer-em-uma-equipe))
 
 ## 3. Adicionar e editar uma marca
 {: id="3-adicionar-e-editar-uma-marca"}
@@ -266,7 +278,7 @@ Isto transforma as suas marcas em um **CSV** (um arquivo que planilhas conseguem
 
 - Marcar [Tudo] ao exportar exporta todas as marcas, independentemente do período
 - **Se marcas forem ser excluídas, antes de ler você é perguntado quantas serão excluídas** ([Cancelar] não muda nada)
-- **Se você ler um CSV por engano, pode desfazer com [Desfazer a última leitura] nesta tela** (em qualquer forma de leitura). Só a última leitura pode ser desfeita, **até a próxima exportação ou leitura**. **Se depois de ler você adicionou ou mudou marcas, competições, provas ou membros no app, não é possível desfazer** (aparece “Não é possível desfazer a leitura”)
+- **Se você ler um CSV por engano, “︙” no canto superior direito da lista de marcas (em uma equipe, a tela da equipe) → [Desfazer] volta ao estado de antes da leitura** (em qualquer forma de leitura; uma leitura é uma alteração. [Desfazer e refazer no capítulo 2](#desfazer-e-refazer))
 - No CSV de membros, em qualquer forma de leitura, **uma linha com [Número do membro] atualiza esse membro e uma vazia adiciona um membro. Membros nunca são excluídos** (ficam mesmo se você os apagar do CSV de membros. Para membros que se formaram ou saíram, ponha [Situação] como `Desligado`)
 - Se você escolher só o CSV de membros, as marcas não mudam (a forma de leitura não aparece)
 
@@ -366,7 +378,7 @@ Abra com [Configurações] na barra de baixo.
   Arraste a alça da direita para cima ou para baixo; é salvo na hora. [Redefinir] no canto superior direito volta à ordem do regulamento.
   As provas adicionadas ([capítulo 6](#6-provas-adicionadas)) também aparecem (por padrão depois das provas padrão)
 - [Idioma]: o idioma do app. No começo segue o idioma do aparelho (inglês se o idioma do aparelho não for suportado). Escolha um idioma para usá-lo independentemente do aparelho, ou “Igual ao aparelho” para voltar
-- [Backups de equipe a manter]: quantas cópias de cada equipe manter antes de ela ser sobrescrita por uma importação ou excluída (por equipe; 1 por padrão, de 0 a 20; 0 não mantém nenhuma). [?] ao lado do título mostra uma explicação. Como restaurar: [capítulo 13](#13-restaurar-e-excluir-uma-equipe)
+- [Passos para desfazer]: quantos passos [Desfazer] em “︙” pode voltar ([Desfazer e refazer no capítulo 2](#desfazer-e-refazer)). **Suas próprias marcas e cada equipe podem, cada uma, voltar esse número de passos** (10 por padrão, de 1 a 50). Ao diminuir, os mais antigos são removidos. [?] ao lado do título mostra uma explicação
 - [Backup do aparelho / celular novo]: para quando você trocar de aparelho (veja “Backup do aparelho / celular novo” abaixo)
 - [Plano]: o seu plano atual (veja “Plano” abaixo)
 - [Manual de uso] [Política de privacidade]: abrem no navegador (este manual e uma explicação das informações que o app trata; é preciso conexão com a internet)
@@ -399,13 +411,13 @@ Há dois planos: **Free** e **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Backup do aparelho / celular novo"> <img src="images/45-personal-import-confirm.png" width="260" alt="Restaurar a partir do backup?">
 
-**Quando você troca de aparelho, isto leva todos os dados deste aparelho para o novo.** Inclui as suas marcas, competições, suas próprias provas e o perfil, **todas as equipes do aparelho** (tanto as que você criou quanto as que recebeu), os seus nomes registrados nas equipes, o membro que é você, a ordem das provas e o número de backups de equipe a manter. No aparelho novo você **continua administrador** das equipes em que é administrador (as equipes que você criou podem ser editadas mesmo no Free).
+**Quando você troca de aparelho, isto leva todos os dados deste aparelho para o novo.** Inclui as suas marcas, competições, suas próprias provas e o perfil, **todas as equipes do aparelho** (tanto as que você criou quanto as que recebeu), os seus nomes registrados nas equipes, o membro que é você, a ordem das provas e a configuração [Passos para desfazer]. No aparelho novo você **continua administrador** das equipes em que é administrador (as equipes que você criou podem ser editadas mesmo no Free).
 
 1. No aparelho antigo, vá em [Configurações] → [Backup do aparelho / celular novo] → [Criar e enviar backup]. Digite duas vezes uma senha (pelo menos 4 caracteres) e toque em [Enviar]; a tela de compartilhamento do celular abre (o arquivo é `backup de <nome>.tafbackup`). **Envie para você mesmo, por exemplo por e-mail** (ele também contém nomes e datas de nascimento dos membros, então não envie para mais ninguém)
 2. No aparelho novo, informe primeiro o seu perfil e depois vá em [Configurações] → [Backup do aparelho / celular novo] → [Restaurar do backup], escolha o arquivo recebido e digite a senha
 3. “Restaurar a partir do backup?” mostra quando foi criado, os seus dados pessoais (nome, número de competições e de marcas) e os nomes das equipes. Com [Restaurar], **os seus dados pessoais atuais são substituídos e as equipes são adicionadas**
 
-- Se o aparelho novo já tiver a mesma equipe, ela é sobrescrita (a equipe de antes da sobrescrita pode ser restaurada no [capítulo 13](#restaurar-do-backup)). As equipes criadas antes no aparelho novo ficam, e você continua administrador delas
+- Se o aparelho novo já tiver a mesma equipe, ela é sobrescrita (você pode voltar à equipe de antes da sobrescrita com “︙” → [Desfazer] na tela da equipe. [Capítulo 13](#desfazer-e-refazer-em-uma-equipe)). As equipes criadas antes no aparelho novo ficam, e você continua administrador delas
 - Uma cópia dos seus dados pessoais de antes da importação é mantida, e você pode voltar a ela com [Voltar aos dados pessoais anteriores]
 - Um arquivo com algo ilegível, ou feito por uma versão mais nova do app, mostra “Não é possível importar” com o motivo, e nada muda
 - Também é possível no Free (você envia para você mesmo, então não conta como entregar uma equipe)
@@ -496,7 +508,7 @@ Toque em [＋] no canto inferior direito e escolha entre:
 
 - [Criar uma equipe]: você se torna o administrador ([capítulo 11 “Criar uma equipe”](#criar-uma-equipe))
 - [Importar dados da equipe]: importe os dados da equipe entregues pelo administrador. **Comece por aqui ao entrar em uma equipe pela primeira vez** ([capítulo 12](#importar-dados-da-equipe))
-- [Restaurar uma equipe excluída]: os backups das equipes excluídas aparecem, do mais recente para o mais antigo ([capítulo 13](#restaurar-do-backup))
+- [Restaurar uma equipe excluída]: as equipes excluídas são listadas, da mais recente para a mais antiga ([capítulo 13](#restaurar-uma-equipe-excluída))
 
 ### Reordenar
 {: id="reordenar"}
@@ -537,11 +549,11 @@ Abra com “︙” no canto superior direito da tela da equipe → [Configuraç�
 | Compartilhar marcas | [Importar dados da equipe](#importar-dados-da-equipe), [Enviar minhas marcas](#enviar-minhas-marcas) (até você ser registrado, [Pedido de adesão](#pedido-de-adesão)), [Nome registrado](#nome-registrado), [Este membro não sou eu](#o-membro-que-é-você) (quando há vínculo; não aparece para administradores) | Sempre | Não é preciso |
 | Modo de edição | [Receber marcas dos membros](#receber-marcas-dos-membros), [Distribuir dados da equipe](#distribuir-dados-da-equipe), [Renomear equipe](#renomear-equipe), [Editar no PC (CSV)](#7-editar-no-pc-csv) | **No modo de edição** | Já conferida no modo de edição |
 | Administrador | [Mudar a senha de administração da equipe](#mudar-a-senha-de-administração-da-equipe) | **Administradores** (mesmo fora do modo de edição) | Não é preciso a senha atual |
-| Dados da equipe neste aparelho | [Restaurar do backup](#restaurar-do-backup), [Excluir equipe](#excluir-equipe) | Sempre | **Administradores digitam a senha de administração da equipe**. Os demais só confirmam |
+| Dados da equipe neste aparelho | [Excluir equipe](#excluir-equipe) | Sempre | **Administradores digitam a senha de administração da equipe**. Os demais só confirmam |
 
 - Um nome ou uma cor do tema mudados nas configurações aparecem na hora na tela da equipe
 - Se você foi escolhido como administrador mas está no Free, a seção “Administrador” diz que você foi nomeado administrador, mas no Free não pode agir como tal (exceto nas equipes que você criou), e que é preciso Standard para agir como administrador
-- [Importar dados da equipe], [Restaurar do backup] e [Excluir equipe] fecham a tela da equipe após a confirmação e são feitos na lista de equipes. Enquanto isso aparece “Importando…”, “Restaurando…” ou “Excluindo…” (nada mais pode ser feito até terminar)
+- [Importar dados da equipe] e [Excluir equipe] fecham a tela da equipe após a confirmação e são feitos na lista de equipes. Enquanto isso aparece “Importando…” ou “Excluindo…” (nada mais pode ser feito até terminar)
 
 ### Cor do tema
 {: id="cor-do-tema"}
@@ -610,7 +622,7 @@ Toque em “︙” no canto superior direito da tela da equipe → [Modo de edi�
 
 - Adicione um membro com [＋] no canto inferior direito: **nome, sexo, ano, mês e dia de nascimento (ano, mês e dia são opcionais cada um)**. Informe o mês e o dia também com as teclas numéricas ou a roda (**o mês só depois do ano, e o dia só depois do mês**. Apagar o ano também limpa o mês e o dia, e apagar o mês limpa o dia. Um dia que não existe naquele mês mostra uma mensagem). Informe o ano de nascimento com as teclas numéricas (4 dígitos) ou a roda
 - **Um nome não pode começar com um símbolo (`=` `+` `-` `@` etc.)** (aparece uma mensagem e não é possível tocar em [Adicionar]). O mesmo vale para o seu próprio nome e o seu nome registrado em uma equipe
-- Toque em uma linha para editá-la. Exclua com o botão de lixeira da linha. **Um membro com marcas não pode ser excluído** (o número aparece; exclua primeiro as marcas)
+- Toque em uma linha para editá-la. Exclua com o botão de lixeira da linha. **Um membro com marcas não pode ser excluído** (o número aparece; exclua primeiro as marcas). **O último administrador também não pode ser excluído** (aparece "Este membro é o único administrador"; torne primeiro outro membro administrador)
 - **Para membros que se formaram ou saíram, desmarque [Ativo] na caixa de edição.** Eles aparecem no final como “Desligado” e **deixam de ser oferecidos como atletas ou corredores ao adicionar marcas**. Continuam nas marcas e no ranking (histórico) (ao editar uma marca deles, aparecem como o membro escolhido). Você pode torná-los ativos de novo
 - A lista de membros também pode ser editada no PC com CSV, junto com as marcas ([capítulo 7](#7-editar-no-pc-csv))
 - Se a mesma pessoa estiver também em outra equipe, adicione-a como membro em cada equipe
@@ -629,7 +641,8 @@ Toque em “︙” no canto superior direito da tela da equipe → [Modo de edi�
 
 - [Função] só aparece **para quem pode agir como administrador**
 - Só **membros registrados** (que já enviaram marcas ou um pedido de adesão) podem ser administradores (para saber de qual dispositivo se trata). Para os demais não dá para escolher [Administrador], e uma mensagem diz que será possível quando o membro enviar marcas ou um pedido de adesão. **Técnicos e outras pessoas sem marcas podem virar administradores depois de enviar um pedido de adesão**
-- **O último administrador não pode ser removido** (não é possível escolher [Membro]). Para remover a si mesmo, primeiro torne outro membro administrador
+- **O último administrador não pode ser removido nem excluído** (não é possível escolher [Membro]; sem administrador, ninguém poderia gerenciar a equipe). Para remover a si mesmo, primeiro torne outro membro administrador
+- Se em [Receber marcas dos membros] você usar [Escolher outro membro] para juntar a outro membro as marcas enviadas por um administrador, **o papel de administrador também passa para esse membro**
 - Depois de escolher, **distribua os dados da equipe**. Quando eles os importarem, passam a ser administradores no aparelho deles (ou deixam de ser, se você os removeu)
 - **Se eles estiverem no Free, não podem agir como administrador até terem Standard** ([capítulo 8 “Plano”](#plano))
 
@@ -738,7 +751,7 @@ Na ordem em que um membro os usa: do envio do pedido de adesão ao recebimento d
 Em [＋] no canto inferior direito da lista de equipes → [Importar dados da equipe] (também pelo menu de uma linha ou pelas configurações da equipe), escolha o arquivo do administrador (`.tafteam`) e digite a **senha de distribuição** (se estiver errada, uma mensagem avisa).
 
 - Para uma equipe que ainda não está no aparelho, aparece “Importar esta equipe?”. [Importar] a adiciona à lista
-- **Se a mesma equipe já estiver lá, aparece “Sobrescrever esta equipe no aparelho?” com o número de membros e de marcas atuais e dos dados recebidos.** [Sobrescrever] substitui a equipe no aparelho pelos dados recebidos (a versão atual fica guardada como backup; as suas próprias marcas não mudam). Confira os números para não sobrescrever com dados mais antigos
+- **Se a mesma equipe já estiver lá, aparece “Sobrescrever esta equipe no aparelho?” com o número de membros e de marcas atuais e dos dados recebidos.** [Sobrescrever] substitui a equipe no aparelho pelos dados recebidos (você pode voltar à equipe de antes com “︙” → [Desfazer] na tela da equipe, [capítulo 13](#desfazer-e-refazer-em-uma-equipe); as suas próprias marcas não mudam). Confira os números para não sobrescrever com dados mais antigos
 - Se é a mesma equipe não é decidido pelo nome (uma equipe diferente com o mesmo nome não é sobrescrita)
 - Um arquivo que não é de dados de equipe, um arquivo das suas próprias marcas ou um arquivo feito por uma versão mais nova do app mostra “Não é possível importar” com o motivo
 - Depois de importar, **as provas da equipe também aparecem na sua tela de provas adicionadas como “provas da equipe”**, e você pode usá-las também nas suas próprias marcas (se uma das suas próprias provas tiver o mesmo nome e a mesma forma, elas são vinculadas automaticamente; se só o nome for igual, você é avisado. [Capítulo 6](#6-provas-adicionadas))
@@ -801,25 +814,30 @@ Envia as suas marcas ao administrador da equipe. O administrador as confere e as
 ## 13. Restaurar e excluir uma equipe
 {: id="13-restaurar-e-excluir-uma-equipe"}
 
-### Restaurar do backup
-{: id="restaurar-do-backup"}
+### Desfazer e refazer em uma equipe
+{: id="desfazer-e-refazer-em-uma-equipe"}
 
-<img src="images/37-team-restore.png" width="260" alt="Restaurar do backup">
+<img src="images/72-undo-menu.png" width="260" alt="Desfazer e refazer">
 
-Antes de uma equipe ser sobrescrita por uma importação e antes de ser excluída, os dados dela ficam guardados no aparelho como **backup**.
+[Desfazer] e [Refazer] em “︙” no canto superior direito da tela da equipe. Funcionam como para suas próprias marcas ([Desfazer e refazer no capítulo 2](#desfazer-e-refazer)), até [Passos para desfazer] por equipe.
 
-- [Restaurar do backup] nas configurações da equipe lista os backups dessa equipe, do mais recente para o mais antigo, com a data e o motivo (antes de uma importação / antes de excluir / antes de restaurar). Escolha um e toque em [Restaurar]
-  - **Administradores digitam a senha de administração da equipe**. Os demais só confirmam
-  - A equipe é substituída por esse backup (**a versão atual de antes da restauração também fica guardada como backup**, então você pode restaurar de novo)
-- Para uma equipe excluída, use [＋] na lista de equipes → [Restaurar uma equipe excluída]. Escolha uma e toque em [Restaurar]; você volta para a lista de equipes
-- Quantos guardar é definido em [Backups de equipe a manter] em [Configurações] (**por equipe, 1 por padrão**; 0 não guarda nenhum; ao diminuir, os mais antigos são apagados. [Capítulo 8](#8-configurações))
+- **Os administradores os usam depois de entrar no modo de edição** (quem pode agir como administrador: administradores com Standard e a pessoa que criou a equipe). Os dados do administrador são a cópia principal da equipe, então [Desfazer] é protegido pela senha de administração da equipe como qualquer outra edição (como ao excluir uma equipe). No modo de edição, é possível desfazer edições de marcas, competições e membros, e também importações de dados da equipe
+- **Membros e colaboradores podem usá-los sem o modo de edição** (inclusive pessoas escolhidas como administradores que usam o Free). Eles só desfazem **alterações nos dados desta equipe neste aparelho**:
+  - **Sobrescrever com dados da equipe importados.** [Desfazer (importação dos dados da equipe)] volta ao estado de antes da importação. Normalmente é a única coisa que um membro desfaz
+  - Edições feitas no modo de edição como colaborador (marcas, competições, membros)
+- Quando um membro desfaz algo, os dados da equipe (no aparelho do administrador) não mudam. Ao importar os próximos dados da equipe que receber, você fica atualizado
+
+### Restaurar uma equipe excluída
+{: id="restaurar-uma-equipe-excluída"}
+
+Ao excluir uma equipe, a versão de antes da exclusão fica guardada neste aparelho (a mais recente por equipe). [＋] na lista de equipes → [Restaurar uma equipe excluída] lista as equipes excluídas com a data, da mais recente para a mais antiga. Escolha uma e toque em [Restaurar] para trazê-la de volta à lista de equipes.
 
 ### Excluir equipe
 {: id="excluir-equipe"}
 
 <img src="images/15-team-delete.png" width="260" alt="Excluir equipe">
 
-[Excluir equipe] nas configurações da equipe. **Todos os membros e marcas da equipe neste aparelho são excluídos** (a versão de antes da exclusão fica guardada como backup).
+[Excluir equipe] nas configurações da equipe. **Todos os membros e marcas da equipe neste aparelho são excluídos** (a versão de antes da exclusão fica guardada e pode ser recuperada com [Restaurar uma equipe excluída](#restaurar-uma-equipe-excluída)).
 
 - **Administradores digitam a senha de administração da equipe e tocam em [Excluir]** (para evitar erros)
 - Os demais (membros e ajudantes) podem excluí-la após uma simples mensagem de confirmação. Se o administrador entregar de novo os dados da equipe, você pode importá-la de novo

@@ -85,6 +85,7 @@ Toca «︙» arriba a la derecha para ver lo siguiente, de arriba abajo.
 
 | Menú | Abre |
 |---|---|
+| Deshacer / Rehacer | Deshacer el último cambio o volver a hacerlo («Deshacer y rehacer» más abajo) |
 | Mejores marcas personales | [Capítulo 4](#4-mejores-marcas-personales) |
 | Competiciones | [Capítulo 5](#5-la-lista-de-competiciones) |
 | Pruebas añadidas | [Capítulo 6](#6-pruebas-añadidas) |
@@ -93,6 +94,17 @@ Toca «︙» arriba a la derecha para ver lo siguiente, de arriba abajo.
 <img src="images/50-home-more.png" width="260" alt="El menú de la lista de marcas">
 
 En la pantalla del equipo, Competiciones, Pruebas añadidas y Editar en un PC (CSV) están en «︙» → [Ajustes del equipo] ([capítulo 10](#ajustes-del-equipo)).
+
+### Deshacer y rehacer
+{: id="deshacer-y-rehacer"}
+
+Cada vez que añades, cambias o eliminas una marca, una competición, una prueba añadida o tu perfil, **el estado anterior se guarda automáticamente en este dispositivo**.
+
+- «︙» arriba a la derecha → [Deshacer] anula el último cambio. Junto a [Deshacer] se muestra qué se anula, y al terminar aparece un mensaje
+- [Rehacer] vuelve a hacer el cambio anulado. Si haces un cambio nuevo después de deshacer, ya no se puede [Rehacer]
+- Puedes retroceder tantos pasos como indique [Pasos para deshacer] en [Ajustes] (**10 de forma predeterminada**; los más antiguos se eliminan. [Capítulo 8](#8-ajustes)). Se conservan aunque cierres la app
+- Leer un CSV ([capítulo 7](#7-editar-en-un-pc-csv)) también es un cambio que se puede deshacer. Mientras editas en un PC (después de exportar un CSV) no se puede deshacer
+- La pantalla del equipo también los tiene ([capítulo 13](#deshacer-y-rehacer-en-un-equipo))
 
 ## 3. Añadir y editar una marca
 {: id="3-añadir-y-editar-una-marca"}
@@ -266,7 +278,7 @@ Convierte tus marcas en un **CSV** (un archivo que abren las hojas de cálculo) 
 
 - Si marcas [Todo] al exportar, se exportan todas las marcas sin importar el periodo
 - **Si se van a eliminar marcas, se te pregunta antes de leer cuántas se eliminan** ([Cancelar] no cambia nada)
-- **Si lees un CSV por error, puedes deshacerlo con [Deshacer la última lectura] en esta pantalla** (con cualquier forma de leer). Solo se puede deshacer la última lectura, **hasta la siguiente exportación o lectura**. **Si después de leer añadiste o cambiaste marcas, competiciones, pruebas o miembros en la app, no se puede deshacer** (aparece «No se puede deshacer la lectura»)
+- **Si lees un CSV por error, «︙» arriba a la derecha de la lista de marcas (en un equipo, la pantalla del equipo) → [Deshacer] te devuelve al estado de antes de leer** (con cualquier forma de leer; una lectura es un cambio. [Deshacer y rehacer en el capítulo 2](#deshacer-y-rehacer))
 - En el CSV de miembros, con cualquier forma de leer, **una fila con [Número de miembro] actualiza ese miembro y una vacía añade un miembro. Los miembros nunca se eliminan** (se quedan aunque los borres del CSV de miembros. Pon [Situación] en `De baja` para los miembros que terminaron o se fueron)
 - Si eliges solo el CSV de miembros, las marcas no cambian (no se muestra la forma de leer)
 
@@ -366,7 +378,7 @@ Número de miembro,Nombre,Lectura,Sexo,Año de nacimiento,Mes de nacimiento,Día
   Arrastra el asa de la derecha hacia arriba o hacia abajo; se guarda al instante. [Restablecer] arriba a la derecha vuelve al orden del reglamento.
   También se listan las pruebas añadidas ([capítulo 6](#6-pruebas-añadidas)) (de forma predeterminada, después de las estándar)
 - [Idioma]: el idioma de la app. Al principio sigue el idioma del dispositivo (inglés si el idioma del dispositivo no es compatible). Elige un idioma para usarlo sin importar el dispositivo, o «Igual que el dispositivo» para volver
-- [Copias de equipo que guardar]: cuántas copias de cada equipo guardar antes de que se sobrescriba por una importación o se elimine (por equipo; 1 de forma predeterminada, de 0 a 20; 0 no guarda ninguna). [?] junto al título muestra una explicación. Cómo restaurar: [capítulo 13](#13-restaurar-y-eliminar-un-equipo)
+- [Pasos para deshacer]: cuántos pasos puede retroceder [Deshacer] en «︙» ([Deshacer y rehacer en el capítulo 2](#deshacer-y-rehacer)). **Tus propias marcas y cada equipo pueden retroceder, cada uno, esta cantidad de pasos** (10 de forma predeterminada, de 1 a 50). Al reducirlo se eliminan los más antiguos. [?] junto al título muestra una explicación
 - [Copia del dispositivo / móvil nuevo]: para cuando cambias de dispositivo (consulta «Copia del dispositivo / móvil nuevo» más abajo)
 - [Plan]: tu plan actual (consulta «Plan» más abajo)
 - [Guía de uso] [Política de privacidad]: se abren en el navegador (esta guía y una explicación de la información que maneja la app; necesitan conexión a internet)
@@ -399,13 +411,13 @@ Hay dos planes: **Free** y **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Copia del dispositivo / móvil nuevo"> <img src="images/45-personal-import-confirm.png" width="260" alt="¿Restaurar desde la copia?">
 
-**Cuando cambias de dispositivo, esto traslada todos los datos de este dispositivo al nuevo.** Incluye tus marcas, competiciones, tus propias pruebas y tu perfil, **todos los equipos del dispositivo** (tanto los que creaste como los que recibiste), tus nombres registrados en los equipos, el miembro que eres tú, el orden de las pruebas y el número de copias de equipo que guardar. En el dispositivo nuevo **sigues siendo administrador** de los equipos en los que eres administrador (los equipos que creaste se pueden editar incluso en Free).
+**Cuando cambias de dispositivo, esto traslada todos los datos de este dispositivo al nuevo.** Incluye tus marcas, competiciones, tus propias pruebas y tu perfil, **todos los equipos del dispositivo** (tanto los que creaste como los que recibiste), tus nombres registrados en los equipos, el miembro que eres tú, el orden de las pruebas y el ajuste [Pasos para deshacer]. En el dispositivo nuevo **sigues siendo administrador** de los equipos en los que eres administrador (los equipos que creaste se pueden editar incluso en Free).
 
 1. En el dispositivo antiguo, ve a [Ajustes] → [Copia del dispositivo / móvil nuevo] → [Crear y enviar copia]. Introduce dos veces una contraseña (al menos 4 caracteres) y toca [Enviar]; se abre la pantalla de compartir del móvil (el archivo es `copia de <nombre>.tafbackup`). **Envíatelo a ti mismo, por ejemplo por correo** (contiene también los nombres y fechas de nacimiento de los miembros, así que no se lo envíes a nadie más)
 2. En el dispositivo nuevo, introduce primero tu perfil y luego ve a [Ajustes] → [Copia del dispositivo / móvil nuevo] → [Restaurar desde copia], elige el archivo que recibiste e introduce la contraseña
 3. «¿Restaurar desde la copia?» muestra cuándo se hizo, tus datos personales (nombre, número de competiciones y marcas) y los nombres de los equipos. Con [Restaurar], **tus datos personales actuales se sustituyen y los equipos se añaden**
 
-- Si el dispositivo nuevo ya tiene el mismo equipo, se sobrescribe (el equipo de antes de sobrescribir se puede restaurar en el [capítulo 13](#restaurar-desde-copia)). Los equipos que creaste primero en el dispositivo nuevo se mantienen, y sigues siendo su administrador
+- Si el dispositivo nuevo ya tiene el mismo equipo, se sobrescribe (puedes volver al equipo de antes de sobrescribir con «︙» → [Deshacer] en la pantalla del equipo. [Capítulo 13](#deshacer-y-rehacer-en-un-equipo)). Los equipos que creaste primero en el dispositivo nuevo se mantienen, y sigues siendo su administrador
 - Se guarda una copia de tus datos personales de antes de la importación, y puedes volver a ella con [Volver a los datos personales anteriores]
 - Un archivo que contiene algo ilegible, o un archivo hecho por una versión más nueva de la app, muestra «No se puede importar» con el motivo, y no cambia nada
 - También es posible en Free (te lo envías a ti mismo, así que no cuenta como pasar un equipo)
@@ -496,7 +508,7 @@ Toca [＋] abajo a la derecha y elige entre:
 
 - [Crear un equipo]: pasas a ser el administrador ([capítulo 11 «Crear un equipo»](#crear-un-equipo))
 - [Importar datos del equipo]: importa los datos del equipo que pasó el administrador. **Empieza aquí cuando te unas a un equipo por primera vez** ([capítulo 12](#importar-datos-del-equipo))
-- [Restaurar un equipo eliminado]: se listan las copias de los equipos eliminados, de la más reciente a la más antigua ([capítulo 13](#restaurar-desde-copia))
+- [Restaurar un equipo eliminado]: se listan los equipos eliminados, del más reciente al más antiguo ([capítulo 13](#restaurar-un-equipo-eliminado))
 
 ### Reordenar
 {: id="reordenar"}
@@ -537,11 +549,11 @@ La barra inferior se queda en la pantalla del equipo ([Marcas del equipo] resalt
 | Compartir marcas | [Importar datos del equipo](#importar-datos-del-equipo), [Enviar mis marcas](#enviar-mis-marcas) (hasta que te registren, [Solicitud de ingreso](#solicitud-de-ingreso)), [Nombre registrado](#nombre-registrado), [Este miembro no soy yo](#el-miembro-que-eres-tú) (cuando hay vínculo; no se muestra a los administradores) | Siempre | No hace falta |
 | Modo de edición | [Recibir marcas de miembros](#recibir-marcas-de-miembros), [Distribuir datos del equipo](#distribuir-datos-del-equipo), [Cambiar el nombre del equipo](#cambiar-el-nombre-del-equipo), [Editar en un PC (CSV)](#7-editar-en-un-pc-csv) | **En modo de edición** | Ya se comprobó en el modo de edición |
 | Administrador | [Cambiar la contraseña de administración del equipo](#cambiar-la-contraseña-de-administración-del-equipo) | **Administradores** (incluso fuera del modo de edición) | No hace falta la contraseña actual |
-| Datos del equipo en este dispositivo | [Restaurar desde copia](#restaurar-desde-copia), [Eliminar equipo](#eliminar-equipo) | Siempre | **Los administradores introducen la contraseña de administración del equipo**. Los demás solo confirman |
+| Datos del equipo en este dispositivo | [Eliminar equipo](#eliminar-equipo) | Siempre | **Los administradores introducen la contraseña de administración del equipo**. Los demás solo confirman |
 
 - Un nombre o un color del tema cambiado en los ajustes se ve enseguida en la pantalla del equipo
 - Si te eligieron administrador pero tienes Free, la sección «Administrador» indica que te hicieron administrador pero no puedes actuar como tal en Free (salvo en los equipos que creaste), y que necesitas Standard para actuar como administrador
-- [Importar datos del equipo], [Restaurar desde copia] y [Eliminar equipo] cierran la pantalla del equipo tras confirmar y se realizan en la lista de equipos. Mientras tanto se muestra «Importando…», «Restaurando…» o «Eliminando…» (no se puede hacer nada más hasta que termine)
+- [Importar datos del equipo] y [Eliminar equipo] cierran la pantalla del equipo tras confirmar y se realizan en la lista de equipos. Mientras tanto se muestra «Importando…» o «Eliminando…» (no se puede hacer nada más hasta que termine)
 
 ### Color del tema
 {: id="color-del-tema"}
@@ -610,7 +622,7 @@ Toca «︙» arriba a la derecha de la pantalla del equipo → [Modo de edición
 
 - Añade un miembro con [＋] abajo a la derecha: **nombre, sexo, año, mes y día de nacimiento (año, mes y día son opcionales cada uno)**. Introduce el mes y el día también con las teclas numéricas o la rueda (**el mes solo después del año y el día solo después del mes**. Borrar el año borra también el mes y el día, y borrar el mes borra el día. Un día que no existe en ese mes muestra un mensaje). Introduce el año de nacimiento con las teclas numéricas (4 cifras) o la rueda
 - **Un nombre no puede empezar por un símbolo (`=` `+` `-` `@`, etc.)** (aparece un mensaje y no se puede tocar [Añadir]). Lo mismo vale para tu propio nombre y tu nombre registrado en un equipo
-- Toca una fila para editarla. Elimina con el botón de la papelera de la fila. **Un miembro con marcas no se puede eliminar** (se muestra el número, así que elimina primero las marcas)
+- Toca una fila para editarla. Elimina con el botón de la papelera de la fila. **Un miembro con marcas no se puede eliminar** (se muestra el número, así que elimina primero las marcas). **Tampoco se puede eliminar al último administrador** (aparece «Este miembro es el único administrador», así que haz antes administrador a otro miembro)
 - **Para los miembros que terminaron o se fueron, desmarca [En activo] en el diálogo de edición.** Se listan al final como «De baja» y **ya no se ofrecen como atletas ni relevistas al añadir marcas**. Se quedan en las marcas y en el ranking (histórico) (al editar una de sus marcas se muestran como el miembro elegido). Puedes volver a ponerlos en activo
 - La lista de miembros también se puede editar en un PC con CSV, junto con las marcas ([capítulo 7](#7-editar-en-un-pc-csv))
 - Si la misma persona está también en otro equipo, añádela como miembro en cada equipo
@@ -629,7 +641,8 @@ Toca «︙» arriba a la derecha de la pantalla del equipo → [Modo de edición
 
 - [Rol] solo se muestra **a quienes pueden actuar como administrador**
 - Solo los **miembros registrados** (que te han enviado marcas o una solicitud de ingreso) pueden ser administradores (así se sabe de qué dispositivo es cada uno). Para los demás no se puede elegir [Administrador], y un mensaje indica que podrás hacerlo cuando te envíen marcas o una solicitud de ingreso. **Entrenadores y otras personas sin marcas pueden ser administradores una vez que envían una solicitud de ingreso**
-- **No se puede quitar al último administrador** (no se puede elegir [Miembro]). Para quitarte a ti, haz antes administrador a otro miembro
+- **No se puede quitar ni eliminar al último administrador** (no se puede elegir [Miembro]; sin administrador nadie podría gestionar el equipo). Para quitarte a ti, haz antes administrador a otro miembro
+- Si en [Recibir marcas de miembros] usas [Elegir otro miembro] para unir a otro miembro las marcas que envió un administrador, **el rol de administrador también pasa a ese miembro**
 - Después de elegir, **distribuye los datos del equipo**. Cuando los importen, pasan a ser administradores en su dispositivo (o dejan de serlo si los quitaste)
 - **Si tienen Free, no pueden actuar como administrador hasta que tengan Standard** ([capítulo 8 «Plan»](#plan))
 
@@ -738,7 +751,7 @@ En el orden en que lo usa un miembro: desde enviar la solicitud de ingreso hasta
 Desde [＋] abajo a la derecha de la lista de equipos → [Importar datos del equipo] (también desde el menú de una fila o los ajustes del equipo), elige el archivo del administrador (`.tafteam`) e introduce la **contraseña de distribución** (si es incorrecta, un mensaje lo indica).
 
 - Para un equipo que aún no está en el dispositivo, aparece «¿Importar este equipo?». [Importar] lo añade a la lista
-- **Si el mismo equipo ya está, aparece «¿Sobrescribir este equipo en el dispositivo?» con el número de miembros y de marcas actuales y de los datos recibidos.** [Sobrescribir] sustituye el equipo del dispositivo por los datos recibidos (la versión actual se guarda como copia; tus propias marcas no cambian). Revisa los números para no sobrescribir con datos más antiguos
+- **Si el mismo equipo ya está, aparece «¿Sobrescribir este equipo en el dispositivo?» con el número de miembros y de marcas actuales y de los datos recibidos.** [Sobrescribir] sustituye el equipo del dispositivo por los datos recibidos (puedes volver al equipo como estaba con «︙» → [Deshacer] en la pantalla del equipo, [capítulo 13](#deshacer-y-rehacer-en-un-equipo); tus propias marcas no cambian). Revisa los números para no sobrescribir con datos más antiguos
 - Si es el mismo equipo no se decide por el nombre del equipo (un equipo distinto con el mismo nombre no se sobrescribe)
 - Un archivo que no es de datos del equipo, un archivo de tus propias marcas o un archivo hecho por una versión más nueva de la app muestra «No se puede importar» con el motivo
 - Después de importar, **las pruebas del equipo también aparecen en tu pantalla de pruebas añadidas como «pruebas del equipo»**, y puedes usarlas también para tus propias marcas (si una de tus propias pruebas tiene el mismo nombre y forma, se vinculan automáticamente; si solo coincide el nombre, se te avisa. [Capítulo 6](#6-pruebas-añadidas))
@@ -801,25 +814,30 @@ Envía tus marcas al administrador del equipo. El administrador las revisa y las
 ## 13. Restaurar y eliminar un equipo
 {: id="13-restaurar-y-eliminar-un-equipo"}
 
-### Restaurar desde copia
-{: id="restaurar-desde-copia"}
+### Deshacer y rehacer en un equipo
+{: id="deshacer-y-rehacer-en-un-equipo"}
 
-<img src="images/37-team-restore.png" width="260" alt="Restaurar desde copia">
+<img src="images/72-undo-menu.png" width="260" alt="Deshacer y rehacer">
 
-Antes de que un equipo se sobrescriba por una importación y antes de eliminarlo, sus datos se guardan en el dispositivo como **copia de seguridad**.
+[Deshacer] y [Rehacer] en «︙» arriba a la derecha de la pantalla del equipo. Funcionan igual que con tus propias marcas ([Deshacer y rehacer en el capítulo 2](#deshacer-y-rehacer)), hasta [Pasos para deshacer] por equipo.
 
-- [Restaurar desde copia] en los ajustes del equipo lista las copias de ese equipo, de la más reciente a la más antigua, con la fecha y el motivo (antes de una importación / antes de eliminar / antes de restaurar). Elige una y toca [Restaurar]
-  - **Los administradores introducen la contraseña de administración del equipo**. Los demás solo confirman
-  - El equipo se sustituye por esa copia (**la versión actual de antes de restaurar también se guarda como copia**, así que puedes volver a restaurar)
-- Para un equipo eliminado, usa [＋] en la lista de equipos → [Restaurar un equipo eliminado]. Elige uno y toca [Restaurar]; vuelves a la lista de equipos
-- Cuántas se guardan se ajusta con [Copias de equipo que guardar] en [Ajustes] (**por equipo, 1 de forma predeterminada**; 0 no guarda ninguna; al reducirlo se borran las más antiguas. [Capítulo 8](#8-ajustes))
+- **Los administradores los usan tras entrar en el modo de edición** (quienes pueden actuar como administradores: los administradores con Standard y la persona que creó el equipo). Los datos del administrador son la copia principal del equipo, así que [Deshacer] está protegido por la contraseña de administración del equipo como cualquier otra edición (igual que eliminar un equipo). En el modo de edición pueden deshacer ediciones de marcas, competiciones y miembros, y también importaciones de datos del equipo
+- **Los miembros y colaboradores pueden usarlos sin el modo de edición** (también las personas elegidas como administradores que usan Free). Solo deshacen **cambios en los datos de este equipo en este dispositivo**:
+  - **Sobrescribir con datos del equipo importados.** [Deshacer (importación de datos del equipo)] te devuelve al estado de antes de importar. Normalmente es lo único que deshace un miembro
+  - Ediciones hechas en el modo de edición como colaborador (marcas, competiciones, miembros)
+- Cuando un miembro deshace algo, los datos del equipo (en el dispositivo del administrador) no cambian. Al importar los próximos datos del equipo que recibas, quedarán al día
+
+### Restaurar un equipo eliminado
+{: id="restaurar-un-equipo-eliminado"}
+
+Al eliminar un equipo, la versión de antes de eliminar se guarda en este dispositivo (la más reciente por equipo). [＋] en la lista de equipos → [Restaurar un equipo eliminado] lista los equipos eliminados con la fecha, del más reciente al más antiguo. Elige uno y toca [Restaurar] para que vuelva a la lista de equipos.
 
 ### Eliminar equipo
 {: id="eliminar-equipo"}
 
 <img src="images/15-team-delete.png" width="260" alt="Eliminar equipo">
 
-[Eliminar equipo] en los ajustes del equipo. **Se eliminan todos los miembros y las marcas del equipo en este dispositivo** (la versión de antes de eliminar se guarda como copia).
+[Eliminar equipo] en los ajustes del equipo. **Se eliminan todos los miembros y las marcas del equipo en este dispositivo** (la versión de antes de eliminar se guarda y se puede recuperar con [Restaurar un equipo eliminado](#restaurar-un-equipo-eliminado)).
 
 - **Los administradores introducen la contraseña de administración del equipo y tocan [Eliminar]** (para evitar errores)
 - Los demás (miembros y ayudantes) pueden eliminarlo tras un simple mensaje de confirmación. Si el administrador vuelve a pasar los datos del equipo, puedes volver a importarlo
