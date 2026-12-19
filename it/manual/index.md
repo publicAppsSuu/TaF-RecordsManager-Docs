@@ -43,9 +43,17 @@ Inserisci i tuoi risultati e consulta i tuoi primati personali. Puoi usare quest
 ## 1. Primi passi (primo avvio)
 {: id="1-primi-passi-primo-avvio"}
 
-<img src="images/01-start.png" width="260" alt="Primi passi">
+<img src="images/01-start.png" width="260" alt="Benvenuto"> <img src="images/74-start-how-to.png" width="260" alt="Come si usa"> <img src="images/75-start-profile.png" width="260" alt="Profilo (primo avvio)">
 
-La prima volta che apri l’app, inserisci **nome, data di nascita e sesso**. In questa app inserisci solo i tuoi risultati
+La prima volta che apri l’app compare una guida di tre pagine.
+
+1. **[Benvenuto]**: cosa fa l’app e **come vengono trattati i tuoi dati** (i tuoi risultati e il tuo profilo sono salvati solo su questo dispositivo e non vengono mai inviati ai server dello sviluppatore; escono dal dispositivo solo quando invii tu un file scegliendo la destinazione e nei casi dell’informativa sulla privacy, come il backup del dispositivo). [Informativa sulla privacy] apre il testo completo nel browser. [Avanti]
+2. **[Come si usa]**: come aggiungere i risultati, «︙» in alto a destra e l’uso in squadra. [Guida all’uso] apre questo manuale. [Inserisci il profilo]
+3. **[Profilo]**: inserisci **nome, data di nascita e sesso** e tocca [Salva] per aprire l’elenco dei risultati
+
+Con ← in alto a sinistra o il tasto Indietro del telefono torni alla pagina precedente.
+
+In questa app inserisci solo i tuoi risultati
 (i risultati della squadra si inseriscono nella schermata della squadra; vedi la [parte 2](#parte-2-gestire-i-risultati-in-squadra)).
 
 - Per la data di nascita, tocca [Scegli] per aprire il calendario e scegli prima l’anno
@@ -78,8 +86,12 @@ La schermata [I miei risultati] è l’elenco dei tuoi risultati.
 - **Tocca l’intestazione di una gara per comprimerla o espanderla**. Il [＋] nell’intestazione avvia un nuovo risultato con quella gara già scelta
 - Con [Disciplina] puoi mostrare solo i risultati di una disciplina
 - All’interno di una gara, le discipline seguono l’ordine delle discipline (modificabile nelle impostazioni). La stessa disciplina segue l’ordine dei turni (batteria → finale)
-- **Un risultato che ha stabilito un nuovo primato personale è mostrato in arancione grassetto** con «Nuovo primato personale»
+- Una riga mostra la disciplina e il risultato (il tuo nome non è mostrato; per una staffetta o un ekiden anche la tua frazione, come «4×100mR (2ª frazione)»)
+- Un esito senza risultato mostra `DNS` e simili al posto del risultato. Un risultato con posizione mostra «2º in batteria» o «1º posto» accanto al turno. Per un tratto di ekiden con distanza, la distanza appare accanto al tratto, come «Ekiden (2º tratto 8.107km)»
+- **Il tuo primato personale attuale è mostrato in oro grassetto con un trofeo** e «Primato personale» (stabilito come nel [capitolo 4](#4-primati-personali))
+- **I risultati precedenti che hanno stabilito un nuovo primato personale sono mostrati in arancione** con «Nuovo primato personale»
 - Tocca una riga per aprire la schermata di modifica di quel risultato. Tocca [＋] in basso a destra per aggiungere un nuovo risultato
+- Finché non ci sono risultati, un messaggio invita ad aggiungerne uno con [＋] in basso a destra
 
 Tocca «︙» in alto a destra per vedere, dall’alto in basso:
 
@@ -113,17 +125,26 @@ Ogni volta che aggiungi, cambi o elimini un risultato, una gara, una disciplina 
 
 Scegli e inserisci dall’alto in basso.
 
-1. Scegli la **gara**. Se non c’è, aggiungila subito con [＋] a destra (nome, data di inizio, data di fine, luogo, tipo). Modifica la gara scelta con il pulsante della matita
-2. Scegli la **disciplina**. Per una staffetta o un ekiden, scegli anche la tua frazione o il tuo tratto (gli altri frazionisti non li inserisci)
+1. Scegli la **gara** (**obbligatoria**). Se non c’è, aggiungila subito con [＋] a destra (nome, data di inizio, data di fine, luogo, tipo). Se non c’è ancora nessuna gara, anche toccando il campo della gara si apre la schermata per aggiungerla. Modifica la gara scelta con il pulsante della matita
+2. Scegli la **disciplina**. Per una staffetta o un ekiden, scegli anche la tua frazione o il tuo tratto (gli altri frazionisti non li inserisci). **Per un ekiden, la distanza del tratto va accanto al tratto** (facoltativa: [km] e [m]; per 8,107 km inserisci `8` e `107`)
 3. Il **turno** (Nessuno, Batteria, 2º turno, 3º turno, Semifinale, Finale)
-4. Inserisci il **risultato** nel campo di ciascuna unità (`11` [s] `88` [1/100 s], `6` [m] `12` [cm]). Usa i tasti numerici o i pulsanti su e giù (rotella) a destra di un campo. I numeri fuori intervallo non si possono digitare
-5. Per una disciplina a tempo, scegli cronometraggio elettrico o manuale. Per una disciplina in cui si misura il vento, inserisci [＋] / [－] e la velocità del vento (m/s, in decimi)
-6. [Salva]
+4. **Esito**: di solito lascia [Con risultato]. Se non sei partito o non c’è un risultato, scegli DNS (Non partito), DNF (Ritirato), DSQ (Squalificato) o NM (Nessuna misura). I campi di risultato, vento e cronometraggio spariscono e puoi salvare così (DNF solo per le corse, NM solo per salti e lanci). **Gli esiti senza risultato non contano per i primati personali**
+5. La **posizione** (facoltativa). È [Piazzamento] quando il turno è una finale, altrimenti [Posizione in batteria]. Non compare per un esito senza risultato
+6. Inserisci il **risultato** nel campo di ciascuna unità (`11` [s] `88` [1/100 s], `6` [m] `12` [cm]). Usa i tasti numerici o i pulsanti su e giù (rotella) a destra di un campo. I numeri fuori intervallo non si possono digitare
+7. Per una disciplina a tempo, scegli cronometraggio elettrico o manuale. Per una disciplina in cui si misura il vento, inserisci [＋] / [－] e la velocità del vento (m/s, in decimi)
+8. [Salva] in alto a destra (si può toccare anche con la tastiera aperta)
+
+<img src="images/76-record-ekiden-dnf.png" width="260" alt="Distanza del tratto di un ekiden con esito senza risultato (DNF) scelto">
 
 <img src="images/04-record-problems.png" width="260" alt="Impossibile salvare">
 
 Se manca qualcosa, toccando [Salva] viene mostrato **tutto ciò che manca insieme in una schermata «Impossibile salvare»** (non viene salvato nulla).
-[Indietro] ti riporta al modulo con quanto inserito. Quando è salvato, compare una schermata «Salvato»; chiudila per tornare all’elenco.
+[Indietro] ti riporta al modulo con quanto inserito. Quando è salvato, compare una schermata «Salvato».
+
+<img src="images/73-record-saved.png" width="260" alt="Salvato">
+
+- [OK] ti riporta all’elenco
+- **[Aggiungi un altro risultato] ti permette di inserire il risultato successivo nella stessa schermata.** La gara, la disciplina e il cronometraggio (la tua frazione o il tuo tratto in una staffetta o un ekiden; gli atleti in un risultato della squadra) restano, mentre risultato, vento e turno vengono svuotati (come «Copia e aggiungi», più sotto). Non compare dopo una modifica Si svuotano anche la posizione e il tipo di esito; la distanza del tratto resta.
 
 **In modifica** (tocca una riga dell’elenco), il modulo si apre con i valori attuali. Con «︙» in alto a destra → [Elimina] puoi eliminarlo dopo la conferma.
 
@@ -136,7 +157,7 @@ Usalo **per inserire un altro turno della stessa disciplina nella stessa gara (p
 
 - **Tieni premuta** una riga dell’elenco e scegli [Copia e aggiungi]. Oppure usa «︙» in alto a destra nella schermata di modifica → [Copia e aggiungi]
 - Si apre una schermata «Copia e aggiungi» con gara, disciplina e cronometraggio già compilati (la tua frazione o il tuo tratto per una staffetta o un ekiden; l’atleta o i frazionisti per un risultato della squadra).
-  **Risultato, vento e turno sono vuoti**: inserisci turno e risultato e tocca [Salva]
+  **Risultato, vento e turno sono vuoti**: inserisci turno e risultato e tocca [Salva] (Anche la posizione e il tipo di esito sono vuoti.)
 - Viene aggiunto un nuovo risultato (l’originale non cambia). Se l’hai aperto dalla schermata di modifica, dopo il salvataggio torni all’elenco
 - [Modifica] nel menu della pressione prolungata fa lo stesso che toccare la riga
 
@@ -151,6 +172,7 @@ Aprili da «︙» in alto a destra nell’elenco dei risultati → [Primati pers
 - [Stagione]: [Di sempre] per impostazione predefinita. Una stagione va da aprile a marzo dell’anno successivo
 - [Posizioni mostrate]: quante posizioni mostrare (1 per impostazione predefinita)
 - [Includi non ufficiali] (un piccolo pulsante che mostra una spunta quando lo tocchi): per impostazione predefinita contano solo i risultati delle gare ufficiali. I risultati di allenamento non contano mai
+- Gli esiti senza risultato (DNS e simili) non contano
 - I risultati con vento a favore oltre il limite (più di +2,0 m/s) e quelli senza misura del vento in una disciplina in cui il vento si misura non contano
   (nell’elenco sopra, i 100m con +2,4 ai campionati provinciali non sono un primato personale)
 
@@ -296,20 +318,21 @@ Un esempio dei tuoi risultati:
 
 ```csv
 CSV di TaF-RecordsManager,Personale,(il tuo ID),Nome,Giulia Fittizia,Esportato il,2026-11-16 09:30
-ID risultato,Gara,Data di inizio,Data di fine,Luogo,Tipo di gara,Disciplina,Codice disciplina,Turno,Frazione,Risultato,Vento,Cronometraggio
-12,Meeting di primavera,2026-04-26,,Stadio di Città Fittizia,Ufficiale,100m,100m,Batteria,,12.31,+1.2,Elettrico
-13,Meeting di primavera,2026-04-26,,Stadio di Città Fittizia,Ufficiale,Salto in lungo,LJ,,,5.02,-0.4,
-14,Giochi cittadini,2026-05-16,2026-05-17,,Ufficiale,Staffetta 4×100 m,4x100mR,Finale,3,51.20,,Elettrico
-,Meeting estivo,2026-07-20,,,Non ufficiale,800m,,,,2.21.40,,Elettrico
+ID risultato,Gara,Data di inizio,Data di fine,Luogo,Tipo di gara,Disciplina,Codice disciplina,Turno,Frazione,Risultato,Vento,Cronometraggio,Piazzamento,Distanza del tratto (km)
+12,Meeting di primavera,2026-04-26,,Stadio di Città Fittizia,Ufficiale,100m,100m,Batteria,,12.31,+1.2,Elettrico,2,
+13,Meeting di primavera,2026-04-26,,Stadio di Città Fittizia,Ufficiale,Salto in lungo,LJ,,,5.02,-0.4,,,
+14,Giochi cittadini,2026-05-16,2026-05-17,,Ufficiale,Staffetta 4×100 m,4x100mR,Finale,3,51.20,,Elettrico,1,
+15,Ekiden cittadino,2026-11-03,,,Ufficiale,Ekiden (staffetta su strada),ekiden,,2,0.25.30,,,,8.107
+,Meeting estivo,2026-07-20,,,Non ufficiale,800m,,,,DNS,,,,
 ```
 
 Un esempio di risultati della squadra ([Atleta] e [Frazionisti] al posto di [Frazione]; usa gli stessi nomi di [Nome] nel CSV dei membri):
 
 ```csv
 CSV di TaF-RecordsManager,Squadra,(ID della squadra),Nome della squadra,Atletica Scuola Fittizia,Esportato il,2026-11-16 09:30
-ID risultato,Gara,Data di inizio,Data di fine,Luogo,Tipo di gara,Disciplina,Codice disciplina,Turno,Atleta,Frazionisti,Risultato,Vento,Cronometraggio
-5,Campionati distrettuali,2026-06-07,,,Ufficiale,100m,100m,Finale,Marco Fittizio,,11.85,+0.8,Elettrico
-6,Campionati distrettuali,2026-06-07,,,Ufficiale,Staffetta 4×100 m,4x100mR,Finale,,Marco Fittizio／Luca Fittizio／Paolo Fittizio／Andrea Fittizio,46.10,,Elettrico
+ID risultato,Gara,Data di inizio,Data di fine,Luogo,Tipo di gara,Disciplina,Codice disciplina,Turno,Atleta,Frazionisti,Risultato,Vento,Cronometraggio,Piazzamento
+5,Campionati distrettuali,2026-06-07,,,Ufficiale,100m,100m,Finale,Marco Fittizio,,11.85,+0.8,Elettrico,3
+6,Campionati distrettuali,2026-06-07,,,Ufficiale,Staffetta 4×100 m,4x100mR,Finale,,Marco Fittizio／Luca Fittizio／Paolo Fittizio／Andrea Fittizio,46.10,,Elettrico,
 ```
 
 Un esempio di membri della squadra (`<nome della squadra>_membri.csv`):
@@ -348,10 +371,13 @@ Numero membro,Nome,Lettura,Sesso,Anno di nascita,Mese di nascita,Giorno di nasci
 | Frazione (i tuoi risultati) | La frazione o il tratto che hai corso in una staffetta o in un ekiden (`3`). Vuota per una disciplina individuale | Vuota per le discipline individuali |
 | Atleta (squadra) | Il nome del membro per una disciplina individuale (lo stesso di [Nome] nel CSV dei membri; se non leggi insieme il CSV dei membri, il nome mostrato nella schermata dei membri) | Vuota per staffette ed ekiden |
 | Frazionisti (squadra) | I nomi dei membri per una staffetta o un ekiden, dalla prima frazione, separati da `／` (va bene anche `/` a mezza larghezza). Una staffetta richiede esattamente il suo numero di frazionisti. **I membri il cui nome contiene `/` o `／` non si possono rileggere**: rinominali nella schermata dei membri | Vuota per le discipline individuali |
-| Risultato | Per i tempi, **separa i campi con punti**: `secondi.centesimi` per i 100m e simili (`12.31`), `minuti.secondi.centesimi` per gli 800m e simili (`2.21.40`; anche `0.59.80` sotto il minuto), `ore.minuti.secondi` su strada (`2.06.12`). Quale parte siano minuti o secondi dipende dal numero di punti e dalla disciplina (puoi omettere i centesimi; **`58.32` negli 800m significa 58 minuti e 32 secondi**). **I tempi manuali solo ai decimi** (`12.3`). Viene letta anche la forma con i due punti (`2:21.40`). **Le misure in metri con decimali** (`5.02`; `5.2` è 5m20). I punti come `5120` | No |
+| Risultato | Per i tempi, **separa i campi con punti**: `secondi.centesimi` per i 100m e simili (`12.31`), `minuti.secondi.centesimi` per gli 800m e simili (`2.21.40`; anche `0.59.80` sotto il minuto), `ore.minuti.secondi` su strada (`2.06.12`). Quale parte siano minuti o secondi dipende dal numero di punti e dalla disciplina (puoi omettere i centesimi; **`58.32` negli 800m significa 58 minuti e 32 secondi**). **I tempi manuali solo ai decimi** (`12.3`). Viene letta anche la forma con i due punti (`2:21.40`). **Le misure in metri con decimali** (`5.02`; `5.2` è 5m20). I punti come `5120` **Un esito senza risultato è `DNS`, `DNF`, `DSQ` o `NM`** (vento e cronometraggio vuoti). | No |
 | Vento | `+1.2` o `-0.4` (viene letto anche `1.2`). **Solo per le discipline in cui si misura il vento**. Vuoto se non è stato misurato | Sì |
 | Cronometraggio | `Elettrico` o `Manuale`. **Obbligatorio per le discipline a tempo (tranne su strada)**, vuoto altrimenti | No per le discipline a tempo |
+| Piazzamento | La posizione come numero (`2`). **Per una squadra, solo nelle righe di finale**. Vuoto in una riga senza risultato (`DNS` ecc.) | Sì |
+| Distanza del tratto (km) (i tuoi risultati) | La distanza del tratto di ekiden in km (`8.107`; fino a 3 decimali) | Sì |
 
+- Si può leggere anche un CSV senza le colonne [Piazzamento] e [Distanza del tratto (km)] (esportato prima). In tal caso posizione e distanza dei risultati modificati restano come sono, e i risultati aggiunti non le hanno
 - **Non si possono aggiungere discipline tramite CSV.** Una riga con una disciplina sconosciuta non va bene. Aggiungila prima nell’app ([capitolo 6](#6-discipline-aggiunte)). I membri si possono aggiungere nel CSV dei membri
 - Le righe della stessa gara (stesso nome e data di inizio) devono avere la stessa data di fine, lo stesso luogo e lo stesso tipo (altrimenti non vanno bene). Cambiali tutti insieme e la gara viene aggiornata
 - Una gara rimasta senza risultati non viene eliminata (eliminala nell’elenco delle gare del [capitolo 5](#5-lelenco-delle-gare))
@@ -654,6 +680,7 @@ Tocca «︙» in alto a destra nella schermata della squadra → [Modalità modi
 In modalità modifica, tocca [＋] in basso a destra (o il [＋] nell’intestazione di una gara). È la stessa schermata dell’inserimento dei risultati personali ([capitolo 3](#3-aggiungere-e-modificare-un-risultato)) con in più i campi dell’atleta. Anche Copia e aggiungi e l’aggiunta di gare funzionano come nel capitolo 3.
 
 - Per una disciplina individuale, scegli il membro in [Atleta]
+- **Puoi inserire un [Piazzamento] solo quando il turno è una finale** (i risultati della squadra non hanno posizione in batteria né distanza del tratto). Gli esiti senza risultato (DNS e simili) funzionano come per i risultati personali
 - Per una staffetta, scegli un membro per ogni frazione. L’ekiden inizia con il tratto 1; aggiungi tratti con [Aggiungi un tratto] (toglili con [Rimuovi l’ultimo tratto])
 - Se lo stesso atleta viene scelto due volte, un messaggio indica che lo stesso atleta corre due volte e il risultato non viene salvato
 - **Le gare della squadra sono solo ufficiali**: quando aggiungi o modifichi una gara il tipo non si può scegliere ed è Ufficiale (i risultati della squadra sono solo risultati ufficiali)
@@ -766,6 +793,7 @@ Da [＋] in basso a destra nell’elenco delle squadre → [Importa dati della s
 
 - **Se quel membro non sei tu, tocca [Questo membro non sono io]** (vedi «Il membro che sei tu» più sotto)
 - I tuoi risultati sono quelli **del membro che sei tu**, più i risultati di staffette ed ekiden in cui quel membro ha corso (aggiunti ai tuoi risultati personali come tua frazione o tuo tratto)
+- Gli esiti senza risultato (DNS e simili) non sono mostrati. Il piazzamento in finale viene incluso
 - I risultati che hai già non sono mostrati. Se sia lo stesso risultato si decide in base a **data della gara, disciplina e risultato** (se i periodi delle gare si sovrappongono anche di un solo giorno e disciplina e risultato sono uguali, è lo stesso risultato; i nomi delle gare possono essere diversi)
 - Dove vanno: se i tuoi risultati personali hanno una gara **ufficiale** il cui periodo si sovrappone (non allenamenti né gare non ufficiali, perché i risultati non escano dai tuoi primati personali), vanno in **quella gara (con il nome che le hai dato tu)**. Altrimenti viene aggiunta ai tuoi risultati personali una gara con il nome e le date della gara della squadra
 - Se i tuoi risultati personali sono in modifica su un PC ([capitolo 7](#in-modifica-su-un-pc)), non vengono importati (rileggi il CSV e poi importa di nuovo i dati della squadra per vederlo)
@@ -806,6 +834,7 @@ Invia i tuoi risultati all’amministratore della squadra. L’amministratore li
   - **I risultati già presenti nella squadra non sono elencati** (quando i dati della squadra ricevuti hanno già lo stesso risultato tuo; il numero è mostrato più sotto in «Risultati non inviati»)
   - Si inviano solo **i risultati di discipline individuali in gare ufficiali** (i risultati della squadra sono solo ufficiali)
   - **I risultati di staffette ed ekiden non vengono inviati** (staffette ed ekiden della squadra li inserisce l’amministratore)
+  - **Gli esiti senza risultato (DNS e simili) non vengono inviati**. Delle posizioni, **solo il piazzamento in finale** viene inviato insieme
   - **I risultati in discipline che la squadra non ha non vengono inviati**. I risultati di una tua disciplina vengono inviati come disciplina della squadra se le hai collegate ([capitolo 6](#collegare-le-discipline-della-squadra))
   - I numeri dei risultati non inviati sono mostrati sotto, per motivo
 - Con la graffetta a destra di un risultato puoi aggiungere una **prova** (facoltativa): un **URL della fonte** (come la pagina ufficiale dei risultati; che inizi con http:// o https://) e **foto** (come una foto dei risultati affissi; fino a 5, **fino a 10 MB ciascuna**. Le foto troppo grandi non vengono allegate e ti viene segnalato). Serve all’amministratore per controllare il risultato e non viene conservata nei risultati della squadra
