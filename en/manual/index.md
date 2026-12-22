@@ -430,7 +430,7 @@ There are two plans: **Free** and **Standard**.
 - Tapping something Free cannot do shows "You need Standard to …". **For a team someone else created, it refuses without asking for the team admin password**
 - "A team you created" means a team created by the profile's you (it stays yours even if you move it to a new device with a device backup). After you distribute team data, it is "a team someone else created" on the devices of those who received it
 - **What the paid plan (Standard) adds is that the admin can hand out team data.** If one admin in a team has Standard, the team can be managed
-- How to get Standard (purchase) will be provided when the app is published in the store
+- **For now, everyone can use the Standard features** (there are no purchases or ads; [Plan] in [Settings] shows Standard)
 
 ### Device backup / new phone
 {: id="device-backup--new-phone"}
@@ -447,6 +447,7 @@ There are two plans: **Free** and **Standard**.
 - One copy of your personal data from before the import is kept, and you can go back to it with [Go back to the personal data from before]
 - A file that contains something unreadable, or a file made by a newer version of the app, shows "Cannot import" with the reason, and nothing changes
 - Also possible on Free (you are sending it to yourself, so it does not count as handing out a team)
+- **On Android, Google backup can also bring your data back**: if backup is turned on in the device settings, your records, teams and settings come back automatically when you reinstall the app or set up a new device with the same Google account (the undo/redo history and the personal data from before an import do not come back). When the backup runs is up to the device, so to move your data for sure, send the file with the steps above
 
 ---
 

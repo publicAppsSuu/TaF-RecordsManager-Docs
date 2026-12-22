@@ -430,7 +430,7 @@ Es gibt zwei Tarife: **Free** und **Standard**.
 - Tippst du auf etwas, das Free nicht kann, erscheint, dass du dafür Standard brauchst. **Bei einem von jemand anderem erstellten Team wird abgelehnt, ohne nach dem Team-Admin-Passwort zu fragen**
 - „Ein selbst erstelltes Team“ ist ein Team, das das Du des Profils erstellt hat (es bleibt deins, auch wenn du es per Gerätesicherung auf ein neues Gerät überträgst). Nachdem du Team-Daten verteilt hast, ist es auf den Geräten der Empfänger „ein von jemand anderem erstelltes Team“
 - **Der bezahlte Tarif (Standard) ermöglicht dem Admin, Team-Daten weiterzugeben.** Hat ein Admin im Team Standard, kann das Team verwaltet werden
-- Wie du Standard erhältst (Kauf), wird bereitgestellt, wenn die App im Store veröffentlicht wird
+- **Derzeit können alle die Funktionen von Standard nutzen** (es gibt weder Käufe noch Werbung; [Tarif] in [Einstellungen] zeigt Standard)
 
 ### Gerätesicherung / neues Handy
 {: id="gerätesicherung--neues-handy"}
@@ -447,6 +447,7 @@ Es gibt zwei Tarife: **Free** und **Standard**.
 - Eine Kopie deiner persönlichen Daten von vor dem Import wird aufbewahrt, und du kannst mit [Zu den vorherigen persönlichen Daten zurückkehren] dorthin zurück
 - Eine Datei mit Unlesbarem oder eine von einer neueren App-Version erstellte Datei zeigt „Import nicht möglich“ mit dem Grund, und nichts ändert sich
 - Auch bei Free möglich (du sendest sie an dich selbst; das zählt nicht als Weitergabe eines Teams)
+- **Unter Android kommen die Daten auch über die Google-Sicherung zurück**: Ist die Sicherung in den Geräteeinstellungen eingeschaltet, kommen Leistungen, Teams und Einstellungen automatisch zurück, wenn du die App neu installierst oder ein neues Gerät mit demselben Google-Konto einrichtest (der Verlauf für Rückgängig/Wiederholen und die persönlichen Daten vor einem Import kommen nicht zurück). Wann gesichert wird, bestimmt das Gerät; um sicher umzuziehen, sende die Datei mit den Schritten oben
 
 ---
 

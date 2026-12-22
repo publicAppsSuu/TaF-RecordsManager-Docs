@@ -430,7 +430,7 @@ Il existe deux formules : **Free** et **Standard**.
 - Toucher une fonction que Free ne permet pas affiche qu’il faut Standard. **Pour une équipe créée par quelqu’un d’autre, c’est refusé sans demander le mot de passe d’administration**
 - « Une équipe que vous avez créée » est une équipe créée par le vous du profil (elle reste la vôtre même si vous la transférez sur un nouvel appareil avec une sauvegarde). Après la distribution des données d’équipe, c’est « une équipe créée par quelqu’un d’autre » sur les appareils de ceux qui les ont reçues
 - **Ce qu’apporte la formule payante (Standard), c’est que l’administrateur peut transmettre les données de l’équipe.** Si un administrateur de l’équipe a Standard, l’équipe peut être gérée
-- La façon d’obtenir Standard (achat) sera fournie lors de la publication de l’application dans la boutique
+- **Pour l’instant, tout le monde peut utiliser les fonctions de Standard** (il n’y a ni achat ni publicité ; [Formule] dans [Réglages] affiche Standard)
 
 ### Sauvegarde / nouveau téléphone
 {: id="sauvegarde--nouveau-téléphone"}
@@ -447,6 +447,7 @@ Il existe deux formules : **Free** et **Standard**.
 - Une copie de vos données personnelles d’avant l’importation est conservée, et vous pouvez y revenir avec [Revenir aux données personnelles précédentes]
 - Un fichier contenant quelque chose d’illisible, ou créé par une version plus récente de l’application, affiche « Import impossible » avec la raison, et rien ne change
 - Possible aussi avec Free (vous vous l’envoyez à vous-même : cela ne compte pas comme transmettre une équipe)
+- **Sur Android, la sauvegarde Google peut aussi restaurer les données** : si la sauvegarde est activée dans les réglages de l’appareil, vos performances, équipes et réglages reviennent automatiquement quand vous réinstallez l’application ou configurez un nouvel appareil avec le même compte Google (l’historique annuler/rétablir et les données personnelles d’avant une importation ne reviennent pas). Le moment de la sauvegarde dépend de l’appareil ; pour transférer à coup sûr, envoyez le fichier avec les étapes ci-dessus
 
 ---
 

@@ -430,7 +430,7 @@ Ci sono due piani: **Free** e **Standard**.
 - Toccando qualcosa che Free non può fare, compare che serve Standard. **Per una squadra creata da qualcun altro, viene rifiutato senza chiedere la password di gestione della squadra**
 - «Una squadra che hai creato tu» è una squadra creata dal te del profilo (resta tua anche se la trasferisci su un nuovo dispositivo con un backup del dispositivo). Dopo che hai distribuito i dati della squadra, sui dispositivi di chi li ha ricevuti è «una squadra creata da qualcun altro»
 - **Ciò che aggiunge il piano a pagamento (Standard) è che l’amministratore può consegnare i dati della squadra.** Se un amministratore della squadra ha Standard, la squadra può essere gestita
-- Il modo per ottenere Standard (acquisto) sarà fornito quando l’app sarà pubblicata nello store
+- **Per ora tutti possono usare le funzioni di Standard** (non ci sono acquisti né annunci; [Piano] in [Impostazioni] mostra Standard)
 
 ### Backup / nuovo telefono
 {: id="backup--nuovo-telefono"}
@@ -447,6 +447,7 @@ Ci sono due piani: **Free** e **Standard**.
 - Viene conservata una copia dei tuoi dati personali di prima dell’importazione, e puoi tornarci con [Torna ai dati personali precedenti]
 - Un file che contiene qualcosa di illeggibile, o un file creato da una versione più recente dell’app, mostra «Impossibile importare» con il motivo, e non cambia nulla
 - Possibile anche con Free (lo invii a te stesso, quindi non conta come consegnare una squadra)
+- **Su Android, anche il backup di Google riporta i dati**: se il backup è attivo nelle impostazioni del dispositivo, prestazioni, squadre e impostazioni tornano da sole quando reinstalli l’app o configuri un nuovo dispositivo con lo stesso account Google (la cronologia di annulla/ripeti e i dati personali di prima di un’importazione non tornano). Quando avviene il backup dipende dal dispositivo; per trasferire con sicurezza, invia il file con i passaggi sopra
 
 ---
 

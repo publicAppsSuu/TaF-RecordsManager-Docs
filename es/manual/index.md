@@ -430,7 +430,7 @@ Hay dos planes: **Free** y **Standard**.
 - Al tocar algo que Free no puede hacer, aparece que necesitas Standard para ello. **En un equipo creado por otra persona, se rechaza sin pedir la contraseña de administración del equipo**
 - «Un equipo que creaste tú» es un equipo creado por el tú del perfil (sigue siendo tuyo aunque lo pases a un dispositivo nuevo con una copia del dispositivo). Después de distribuir los datos del equipo, en los dispositivos de quienes los reciben es «un equipo creado por otra persona»
 - **Lo que añade el plan de pago (Standard) es que el administrador puede pasar los datos del equipo.** Si un administrador del equipo tiene Standard, el equipo se puede gestionar
-- La forma de conseguir Standard (compra) se ofrecerá cuando la app se publique en la tienda
+- **Por ahora, todo el mundo puede usar las funciones de Standard** (no hay compras ni anuncios; [Plan] en [Ajustes] muestra Standard)
 
 ### Copia del dispositivo / móvil nuevo
 {: id="copia-del-dispositivo--móvil-nuevo"}
@@ -447,6 +447,7 @@ Hay dos planes: **Free** y **Standard**.
 - Se guarda una copia de tus datos personales de antes de la importación, y puedes volver a ella con [Volver a los datos personales anteriores]
 - Un archivo que contiene algo ilegible, o un archivo hecho por una versión más nueva de la app, muestra «No se puede importar» con el motivo, y no cambia nada
 - También es posible en Free (te lo envías a ti mismo, así que no cuenta como pasar un equipo)
+- **En Android, la copia de Google también recupera los datos**: si la copia de seguridad está activada en los ajustes del dispositivo, tus marcas, equipos y ajustes vuelven solos al reinstalar la app o al configurar un dispositivo nuevo con la misma cuenta de Google (el historial de deshacer/rehacer y los datos personales de antes de una importación no vuelven). Cuándo se hace la copia depende del dispositivo; para pasar los datos con seguridad, envía el archivo con los pasos de arriba
 
 ---
 

@@ -430,7 +430,7 @@ Há dois planos: **Free** e **Standard**.
 - Ao tocar em algo que o Free não pode fazer, aparece que é preciso Standard. **Em uma equipe criada por outra pessoa, é recusado sem pedir a senha de administração da equipe**
 - “Uma equipe que você criou” é uma equipe criada pelo você do perfil (continua sua mesmo se você a levar para um aparelho novo com um backup do aparelho). Depois que você distribui os dados da equipe, nos aparelhos de quem os recebeu ela é “uma equipe criada por outra pessoa”
 - **O que o plano pago (Standard) acrescenta é que o administrador pode entregar os dados da equipe.** Se um administrador da equipe tiver Standard, a equipe pode ser gerenciada
-- A forma de obter o Standard (compra) será oferecida quando o app for publicado na loja
+- **Por enquanto, todos podem usar as funções do Standard** (não há compras nem anúncios; [Plano] em [Configurações] mostra Standard)
 
 ### Backup do aparelho / celular novo
 {: id="backup-do-aparelho--celular-novo"}
@@ -447,6 +447,7 @@ Há dois planos: **Free** e **Standard**.
 - Uma cópia dos seus dados pessoais de antes da importação é mantida, e você pode voltar a ela com [Voltar aos dados pessoais anteriores]
 - Um arquivo com algo ilegível, ou feito por uma versão mais nova do app, mostra “Não é possível importar” com o motivo, e nada muda
 - Também é possível no Free (você envia para você mesmo, então não conta como entregar uma equipe)
+- **No Android, o backup do Google também traz os dados de volta**: se o backup estiver ativado nas configurações do aparelho, suas marcas, equipes e configurações voltam sozinhas ao reinstalar o app ou configurar um aparelho novo com a mesma conta Google (o histórico de desfazer/refazer e os dados pessoais de antes de uma importação não voltam). Quando o backup acontece depende do aparelho; para transferir com certeza, envie o arquivo com os passos acima
 
 ---
 
