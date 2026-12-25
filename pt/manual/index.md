@@ -216,7 +216,7 @@ como as provas padrão. **As marcas das suas próprias provas não entram nas ma
 - **Uma prova não pode ter o mesmo nome de uma prova padrão ou de outra prova adicionada** (aparece “Já existe uma prova com o mesmo nome” e não é possível tocar em [Adicionar])
 - Toque em uma linha para editá-la. **Em uma prova com marcas, só o nome e os campos de tempo podem ser mudados** (mudar o que é medido mudaria o sentido das marcas; os campos de tempo só mudam a aparência dos campos de entrada)
 - Exclua com o botão de lixeira. **Uma prova com marcas não pode ser excluída** (exclua primeiro as marcas)
-- As provas recebidas de uma equipe também aparecem como “provas da equipe” (não podem ser editadas)
+- As provas recebidas de uma equipe também aparecem como “provas da equipe” (**não podem ser editadas**, porque são da equipe, mas podem ser excluídas). Com o botão da corrente → [Vincular a uma das suas provas] você pode vinculá-las a uma prova própria (veja “Vincular provas da equipe” abaixo)
 
 ### Exportar e importar provas (complementos)
 {: id="exportar-e-importar-provas-complementos"}
@@ -231,7 +231,8 @@ Use [Exportar provas] e [Importar provas] em “︙” no canto superior direito
   - **Provas importadas antes e atualizadas para o novo conteúdo**: a **mesma prova** importada antes (do mesmo complemento ou da mesma equipe) cujo nome ou outros dados o administrador mudou. A prova no seu aparelho também passa a ter esse nome. **Uma prova diferente que só tem o mesmo nome não entra aqui**
   - **Provas vinculadas às suas provas de mesmo nome e mesma forma**: se uma prova da equipe chegar **pela primeira vez** e uma das suas próprias provas tiver **o mesmo nome e a mesma forma (o que é medido, onde, formato, número de corredores, vento)**, elas são vinculadas automaticamente (veja “Vincular provas da equipe” abaixo; a mesma prova não aparece duas vezes). Provas que já estão no aparelho nunca são vinculadas automaticamente, então um vínculo removido com [Remover vínculo] continua removido mesmo se você importar de novo
   - **“Mesmo nome de outra prova”**: provas com o mesmo nome, mas **forma diferente**, que não puderam ser vinculadas (por exemplo, os seus “150m” não medem vento e os “150m” da equipe medem). As duas ficam; **renomeie a sua própria prova** para diferenciá-las (provas da equipe não podem ser renomeadas)
-  - Provas com marcas e forma diferente não são alteradas. Se o arquivo não for um arquivo de provas, aparece que as provas não podem ser importadas
+  - Provas com marcas e forma diferente não são alteradas (aparecem em “Não atualizadas porque têm marcas e uma forma diferente”). Se o arquivo não for um arquivo de provas, aparece que as provas não podem ser importadas
+  - Ao importar na tela de uma equipe, as suas provas próprias do arquivo não são adicionadas à equipe (aparecem em “Provas pessoais, que não são adicionadas a uma equipe (ignoradas)”)
 - O mesmo funciona em “Provas adicionadas” na tela da equipe (só no modo de edição). O administrador exporta as provas da equipe e as entrega aos membros
 
 ### Vincular provas da equipe
@@ -252,7 +253,7 @@ Só **as suas próprias provas e as provas da equipe** podem ser vinculadas (as 
 - Dentro da linha expandida, [Nome exibido] permite escolher o nome que aparece nas telas entre o nome da sua própria prova e os das provas vinculadas. **Escolher não muda o nome da sua prova** (o nome da sua prova é mostrado; escolha de novo o seu nome para voltar)
 - Para editar, use [Editar esta prova] dentro da linha expandida. Mesmo vinculada, o nome e os campos de tempo podem ser mudados
 - Se você excluir a sua própria prova, as provas da equipe vinculadas são desvinculadas e voltam a aparecer
-- De uma prova vinculada só o nome pode ser mudado. As provas da equipe não mudam
+- Vincular não muda a prova da equipe em si (os dados da equipe)
 
 ## 7. Editar no PC (CSV)
 {: id="7-editar-no-pc-csv"}
@@ -437,7 +438,7 @@ Há dois planos: **Free** e **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Backup do aparelho / celular novo"> <img src="images/45-personal-import-confirm.png" width="260" alt="Restaurar a partir do backup?">
 
-**Quando você troca de aparelho, isto leva todos os dados deste aparelho para o novo.** Inclui as suas marcas, competições, suas próprias provas e o perfil, **todas as equipes do aparelho** (tanto as que você criou quanto as que recebeu), os seus nomes registrados nas equipes, o membro que é você, a ordem das provas e a configuração [Passos para desfazer]. No aparelho novo você **continua administrador** das equipes em que é administrador (as equipes que você criou podem ser editadas mesmo no Free).
+**Quando você troca de aparelho, isto leva todos os dados deste aparelho para o novo.** Inclui as suas marcas, competições, suas próprias provas e o perfil, **todas as equipes do aparelho** (tanto as que você criou quanto as que recebeu), os seus nomes registrados nas equipes, o membro que é você (inclusive membros desvinculados com [Este membro não sou eu]), as cores do tema, a ordem das equipes, a ordem das provas e a configuração [Passos para desfazer]. O idioma da tela não é incluído (o aparelho novo segue o próprio idioma). No aparelho novo você **continua administrador** das equipes em que é administrador (as equipes que você criou podem ser editadas mesmo no Free).
 
 1. No aparelho antigo, vá em [Configurações] → [Backup do aparelho / celular novo] → [Criar e enviar backup]. Digite duas vezes uma senha (pelo menos 4 caracteres) e toque em [Enviar]; a tela de compartilhamento do celular abre (o arquivo é `backup de <nome>.tafbackup`). **Envie para você mesmo, por exemplo por e-mail** (ele também contém nomes e datas de nascimento dos membros, então não envie para mais ninguém)
 2. No aparelho novo, informe primeiro o seu perfil e depois vá em [Configurações] → [Backup do aparelho / celular novo] → [Restaurar do backup], escolha o arquivo recebido e digite a senha
@@ -542,7 +543,7 @@ Toque em [＋] no canto inferior direito e escolha entre:
 
 <img src="images/62-team-reorder.png" width="260" alt="Reordenar equipes">
 
-“︙” no canto superior direito → [Reordenar] passa para o modo de reordenação. Arraste a alça (＝) à direita de uma linha e a nova ordem é mantida. Termine com [Concluído] no canto superior direito.
+“︙” no canto superior direito → [Reordenar] passa para o modo de reordenação. Arraste a alça (＝) à direita de uma linha e a nova ordem é mantida. Termine com [Concluído] no canto superior direito. No modo de reordenação, o [＋] no canto inferior direito e os menus das linhas não aparecem.
 
 - **É uma configuração só deste aparelho**. Ela vai junto no backup do aparelho
 
@@ -557,6 +558,7 @@ A barra de baixo continua na tela da equipe ([Marcas da equipe] fica destacado).
 
 **No canto superior direito há só um “︙”**; toque nele para ver:
 
+- [Desfazer] [Refazer]: desfaz ou refaz a última ação. Para administradores, aparecem só no modo de edição ([capítulo 13 “Desfazer e refazer em uma equipe”](#desfazer-e-refazer-em-uma-equipe))
 - [Modo de edição] ([Voltar a só visualização] no modo de edição): [capítulo 11 “Modo de edição”](#modo-de-edição)
 - [Ranking]: veja “Ranking” abaixo
 - [Configurações da equipe]: veja “Configurações da equipe” abaixo

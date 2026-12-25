@@ -216,7 +216,7 @@ comme les épreuves standard. **Les performances de vos propres épreuves n’en
 - **Une épreuve ne peut pas avoir le même nom qu’une épreuve standard ou qu’une autre épreuve ajoutée** (« Une épreuve du même nom existe » apparaît et [Ajouter] ne peut pas être touché)
 - Touchez une ligne pour la modifier. **Pour une épreuve qui a des performances, seuls le nom et les champs de temps peuvent être changés** (changer ce qui est mesuré changerait le sens des performances ; les champs de temps ne changent que l’affichage des champs de saisie)
 - Supprimez avec le bouton corbeille. **Une épreuve qui a des performances ne peut pas être supprimée** (supprimez d’abord les performances)
-- Les épreuves reçues d’une équipe sont aussi listées comme « épreuves de l’équipe » (elles ne peuvent pas être modifiées)
+- Les épreuves reçues d’une équipe sont aussi listées comme « épreuves de l’équipe » (**elles ne peuvent pas être modifiées**, car elles appartiennent à l’équipe, mais elles peuvent être supprimées). Avec le bouton chaîne → [Lier à l’une de vos épreuves], vous pouvez les lier à une épreuve personnelle (voir « Lier des épreuves de l’équipe » plus bas)
 
 ### Exporter et importer des épreuves (modules)
 {: id="exporter-et-importer-des-épreuves-modules"}
@@ -231,7 +231,8 @@ Utilisez [Exporter les épreuves] et [Importer des épreuves] dans « ︙ » en 
   - **Épreuves importées auparavant et mises à jour avec le nouveau contenu** : la **même épreuve**, importée auparavant (depuis le même module ou la même équipe), dont l’administrateur a changé le nom ou d’autres informations. L’épreuve de votre appareil prend aussi ce nom. **Une autre épreuve qui a seulement le même nom n’est pas comptée ici**
   - **Épreuves liées à vos épreuves de même nom et de même forme** : si une épreuve d’équipe arrive **pour la première fois** et qu’une de vos propres épreuves a **le même nom et la même forme (ce qui est mesuré, où, format, nombre de relayeurs, vent)**, elles sont liées automatiquement (voir « Lier des épreuves de l’équipe » ci-dessous ; la même épreuve n’est pas listée deux fois). Les épreuves déjà sur l’appareil ne sont jamais liées automatiquement : un lien retiré avec [Supprimer le lien] reste retiré même si vous importez à nouveau
   - **« Même nom qu’une autre épreuve »** : épreuves de même nom mais **de forme différente**, qui n’ont pas pu être liées (par exemple, votre « 150m » ne mesure pas le vent et le « 150m » de l’équipe le mesure). Les deux sont présentes : **renommez votre propre épreuve** pour les distinguer (les épreuves de l’équipe ne peuvent pas être renommées)
-  - Les épreuves qui ont des performances et une forme différente ne sont pas modifiées. Si le fichier n’est pas un fichier d’épreuves, un message indique que les épreuves ne peuvent pas être importées
+  - Les épreuves qui ont des performances et une forme différente ne sont pas modifiées (elles apparaissent sous « Non mises à jour car elles ont des performances et une forme différente »). Si le fichier n’est pas un fichier d’épreuves, un message indique que les épreuves ne peuvent pas être importées
+  - Si vous importez sur un écran d’équipe, vos propres épreuves contenues dans le fichier ne sont pas ajoutées à l’équipe (elles apparaissent sous « Épreuves personnelles, qui ne sont pas ajoutées à une équipe (ignorées) »)
 - La même chose fonctionne dans « Épreuves ajoutées » de l’écran de l’équipe (en mode édition uniquement). L’administrateur exporte les épreuves de l’équipe et les transmet aux membres
 
 ### Lier des épreuves de l’équipe
@@ -252,7 +253,7 @@ Seules **vos propres épreuves et les épreuves de l’équipe** peuvent être l
 - Dans la ligne dépliée, [Nom affiché] vous permet de choisir le nom affiché à l’écran entre le nom de votre propre épreuve et ceux des épreuves liées. **Ce choix ne change pas le nom de votre épreuve** (le nom de votre épreuve est indiqué ; choisissez à nouveau votre propre nom pour revenir)
 - Pour modifier, utilisez [Modifier cette épreuve] dans la ligne dépliée. Même liée, son nom et ses champs de temps peuvent être changés
 - Si vous supprimez votre propre épreuve, les épreuves de l’équipe liées sont déliées et réapparaissent
-- Pour une épreuve liée, seul le nom peut être changé. Les épreuves de l’équipe ne changent pas
+- La liaison ne modifie pas l’épreuve de l’équipe elle-même (les données de l’équipe)
 
 ## 7. Modifier sur un PC (CSV)
 {: id="7-modifier-sur-un-pc-csv"}
@@ -437,7 +438,7 @@ Il existe deux formules : **Free** et **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Sauvegarde / nouveau téléphone"> <img src="images/45-personal-import-confirm.png" width="260" alt="Restaurer depuis la sauvegarde ?">
 
-**Quand vous changez d’appareil, cette fonction transfère toutes les données de cet appareil vers le nouveau.** Elle comprend vos performances, compétitions, vos propres épreuves et votre profil, **toutes les équipes de l’appareil** (celles que vous avez créées comme celles que vous avez reçues), vos noms enregistrés dans les équipes, le membre qui est vous, l’ordre des épreuves et le réglage [Étapes d’annulation]. Sur le nouvel appareil, vous **restez administrateur** des équipes où vous l’êtes (les équipes que vous avez créées peuvent être modifiées même avec Free).
+**Quand vous changez d’appareil, cette fonction transfère toutes les données de cet appareil vers le nouveau.** Elle comprend vos performances, compétitions, vos propres épreuves et votre profil, **toutes les équipes de l’appareil** (celles que vous avez créées comme celles que vous avez reçues), vos noms enregistrés dans les équipes, le membre qui est vous (y compris les membres déliés avec [Ce membre n’est pas moi]), les couleurs du thème, l’ordre des équipes, l’ordre des épreuves et le réglage [Étapes d’annulation]. La langue de l’affichage n’est pas incluse (le nouvel appareil suit sa propre langue). Sur le nouvel appareil, vous **restez administrateur** des équipes où vous l’êtes (les équipes que vous avez créées peuvent être modifiées même avec Free).
 
 1. Sur l’ancien appareil, allez dans [Réglages] → [Sauvegarde / nouveau téléphone] → [Créer et envoyer une sauvegarde]. Saisissez deux fois un mot de passe (au moins 4 caractères) et touchez [Envoyer] ; l’écran de partage du téléphone s’ouvre (le fichier est `sauvegarde <nom>.tafbackup`). **Envoyez-le-vous à vous-même, par exemple par e-mail** (il contient aussi les noms et dates de naissance des membres : ne l’envoyez à personne d’autre)
 2. Sur le nouvel appareil, saisissez d’abord votre profil, puis allez dans [Réglages] → [Sauvegarde / nouveau téléphone] → [Restaurer une sauvegarde], choisissez le fichier reçu et saisissez le mot de passe
@@ -542,7 +543,7 @@ Touchez [＋] en bas à droite et choisissez :
 
 <img src="images/62-team-reorder.png" width="260" alt="Réorganiser les équipes">
 
-« ︙ » en haut à droite → [Réorganiser] passe en mode de réorganisation. Faites glisser la poignée (＝) à droite d’une ligne et le nouvel ordre est conservé. Terminez avec [Terminé] en haut à droite.
+« ︙ » en haut à droite → [Réorganiser] passe en mode de réorganisation. Faites glisser la poignée (＝) à droite d’une ligne et le nouvel ordre est conservé. Terminez avec [Terminé] en haut à droite. En mode de réorganisation, le [＋] en bas à droite et les menus des lignes ne s’affichent pas.
 
 - **C’est un réglage propre à cet appareil**. Il est transféré avec la sauvegarde de l’appareil
 
@@ -557,6 +558,7 @@ La barre du bas reste affichée sur l’écran de l’équipe ([Équipes] est mi
 
 **Il n’y a qu’un seul « ︙ » en haut à droite** ; touchez-le pour afficher :
 
+- [Annuler] [Rétablir] : annuler ou rétablir la dernière action. Pour les administrateurs, uniquement en mode édition ([chapitre 13 « Annuler et rétablir dans une équipe »](#annuler-et-rétablir-dans-une-équipe))
 - [Mode édition] ([Revenir en lecture seule] en mode édition) : [chapitre 11 « Mode édition »](#mode-édition)
 - [Classement] : voir « Classement » ci-dessous
 - [Réglages de l’équipe] : voir « Réglages de l’équipe » ci-dessous

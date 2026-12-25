@@ -216,7 +216,7 @@ Nutze dies, **um eine weitere Runde derselben Disziplin beim selben Wettkampf ei
 - **Eine Disziplin darf nicht denselben Namen wie eine Standarddisziplin oder eine andere hinzugefügte Disziplin haben** („Eine Disziplin mit demselben Namen existiert“ erscheint und [Hinzufügen] lässt sich nicht antippen)
 - Tippe auf eine Zeile, um sie zu bearbeiten. **Bei einer Disziplin mit Leistungen lassen sich nur Name und Zeitfelder ändern** (eine Änderung dessen, was gemessen wird, würde die Bedeutung der Leistungen ändern; die Zeitfelder ändern nur die Darstellung der Eingabefelder)
 - Lösche mit dem Papierkorb-Knopf. **Eine Disziplin mit Leistungen kann nicht gelöscht werden** (lösche zuerst die Leistungen)
-- Von einem Team erhaltene Team-Disziplinen werden ebenfalls als „Team-Disziplinen“ aufgeführt (sie können nicht bearbeitet werden)
+- Von einem Team erhaltene Team-Disziplinen werden ebenfalls als „Team-Disziplinen“ aufgeführt (**sie können nicht bearbeitet werden**, weil sie dem Team gehören, aber gelöscht werden). Mit dem Kettensymbol → [Mit einer deiner Disziplinen verknüpfen] kannst du sie mit einer eigenen Disziplin verknüpfen (siehe unten „Team-Disziplinen verknüpfen“)
 
 ### Disziplinen exportieren und importieren (Add-ons)
 {: id="disziplinen-exportieren-und-importieren-add-ons"}
@@ -231,7 +231,8 @@ Nutze [Disziplinen exportieren] und [Disziplinen importieren] unter „︙“ ob
   - **Früher importierte und auf den neuen Inhalt aktualisierte Disziplinen**: **dieselbe Disziplin**, die du früher (aus demselben Add-on oder vom selben Team) importiert hast und deren Namen oder andere Angaben der Admin geändert hat. Die Disziplin auf deinem Gerät übernimmt diesen Namen. **Eine andere Disziplin, die nur denselben Namen hat, zählt hier nicht**
   - **Mit deinen Disziplinen gleichen Namens und gleicher Form verknüpfte Disziplinen**: Kommt eine Team-Disziplin **zum ersten Mal** an und hat eine deiner eigenen Disziplinen **denselben Namen und dieselbe Form (was gemessen wird, wo, Form, Anzahl der Läufer, Wind)**, werden sie automatisch verknüpft (siehe unten „Team-Disziplinen verknüpfen“; dieselbe Disziplin wird nicht doppelt aufgeführt). Bereits vorhandene Disziplinen werden nie automatisch verknüpft; eine mit [Verknüpfung lösen] gelöste Verknüpfung bleibt also gelöst, auch wenn du erneut importierst
   - **„Gleicher Name wie eine andere Disziplin“**: Disziplinen mit gleichem Namen, aber **anderer Form**, die nicht verknüpft werden konnten (zum Beispiel misst dein „150m“ keinen Wind, das „150m“ des Teams schon). Beide sind vorhanden; **benenne also deine eigene Disziplin um**, um sie zu unterscheiden (Team-Disziplinen lassen sich nicht umbenennen)
-  - Disziplinen mit Leistungen und anderer Form werden nicht geändert. Ist die Datei keine Disziplinendatei, erscheint, dass die Disziplinen nicht importiert werden können
+  - Disziplinen mit Leistungen und anderer Form werden nicht geändert (sie stehen unter „Nicht aktualisiert, weil sie Leistungen und eine andere Form haben“). Ist die Datei keine Disziplinendatei, erscheint, dass die Disziplinen nicht importiert werden können
+  - Wenn du auf einem Team-Bildschirm importierst, werden deine eigenen Disziplinen aus der Datei nicht dem Team hinzugefügt (sie stehen unter „Eigene Disziplinen, die keinem Team hinzugefügt werden (übersprungen)“)
 - Dasselbe funktioniert unter „Eigene Disziplinen“ auf dem Teambildschirm (nur im Bearbeitungsmodus). Der Admin exportiert die Team-Disziplinen und gibt sie an die Mitglieder weiter
 
 ### Team-Disziplinen verknüpfen
@@ -252,7 +253,7 @@ Verknüpfen lassen sich nur **deine eigenen Disziplinen und Team-Disziplinen** (
 - In der aufgeklappten Zeile kannst du mit [Angezeigter Name] wählen, welcher Name auf den Bildschirmen erscheint: der Name deiner eigenen Disziplin oder der einer verknüpften Disziplin. **Die Auswahl ändert den Namen deiner Disziplin nicht** (der Name deiner Disziplin wird angezeigt; wähle wieder deinen eigenen Namen, um zurückzugehen)
 - Zum Bearbeiten nutzt du [Diese Disziplin bearbeiten] in der aufgeklappten Zeile. Auch verknüpft lassen sich Name und Zeitfelder ändern
 - Löschst du deine eigene Disziplin, werden die verknüpften Team-Disziplinen gelöst und erscheinen wieder
-- Bei einer verknüpften Disziplin lässt sich nur der Name ändern. Die Disziplinen des Teams ändern sich nicht
+- Durch das Verknüpfen ändert sich die Team-Disziplin selbst (die Team-Daten) nicht
 
 ## 7. Am PC bearbeiten (CSV)
 {: id="7-am-pc-bearbeiten-csv"}
@@ -437,7 +438,7 @@ Es gibt zwei Tarife: **Free** und **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Gerätesicherung / neues Handy"> <img src="images/45-personal-import-confirm.png" width="260" alt="Aus der Sicherung wiederherstellen?">
 
-**Beim Gerätewechsel überträgt dies alle Daten dieses Geräts auf das neue.** Enthalten sind deine Leistungen, Wettkämpfe, eigenen Disziplinen und dein Profil, **alle Teams auf dem Gerät** (sowohl selbst erstellte als auch erhaltene), deine registrierten Namen in Teams, das Mitglied, das du bist, die Reihenfolge der Disziplinen und die Einstellung [Rückgängig-Schritte]. Auf dem neuen Gerät **bleibst du Admin** der Teams, in denen du Admin bist (selbst erstellte Teams kannst du auch bei Free bearbeiten).
+**Beim Gerätewechsel überträgt dies alle Daten dieses Geräts auf das neue.** Enthalten sind deine Leistungen, Wettkämpfe, eigenen Disziplinen und dein Profil, **alle Teams auf dem Gerät** (sowohl selbst erstellte als auch erhaltene), deine registrierten Namen in Teams, das Mitglied, das du bist (auch Mitglieder, die du mit [Dieses Mitglied bin nicht ich] gelöst hast), die Designfarben, die Reihenfolge der Teams, die Reihenfolge der Disziplinen und die Einstellung [Rückgängig-Schritte]. Die Sprache der Anzeige ist nicht enthalten (das neue Gerät folgt seiner eigenen Sprache). Auf dem neuen Gerät **bleibst du Admin** der Teams, in denen du Admin bist (selbst erstellte Teams kannst du auch bei Free bearbeiten).
 
 1. Gehe auf dem alten Gerät zu [Einstellungen] → [Gerätesicherung / neues Handy] → [Sicherung erstellen und senden]. Gib zweimal ein Passwort ein (mindestens 4 Zeichen) und tippe auf [Senden]; der Teilen-Bildschirm des Handys öffnet sich (die Datei heißt `Sicherung <Name>.tafbackup`). **Sende sie an dich selbst, zum Beispiel per E-Mail** (sie enthält auch Namen und Geburtsdaten der Mitglieder; sende sie also an niemand anderen)
 2. Gib auf dem neuen Gerät zuerst dein Profil ein, gehe dann zu [Einstellungen] → [Gerätesicherung / neues Handy] → [Aus Sicherung wiederherstellen], wähle die erhaltene Datei und gib das Passwort ein
@@ -542,7 +543,7 @@ Tippe unten rechts auf [＋] und wähle:
 
 <img src="images/62-team-reorder.png" width="260" alt="Teams neu anordnen">
 
-„︙“ oben rechts → [Neu anordnen] wechselt in den Modus zum Umordnen. Ziehe den Griff (＝) rechts in einer Zeile; die neue Reihenfolge bleibt erhalten. Beende mit [Fertig] oben rechts.
+„︙“ oben rechts → [Neu anordnen] wechselt in den Modus zum Umordnen. Ziehe den Griff (＝) rechts in einer Zeile; die neue Reihenfolge bleibt erhalten. Beende mit [Fertig] oben rechts. Im Modus zum Umordnen werden [＋] unten rechts und die Zeilenmenüs nicht angezeigt.
 
 - **Dies ist eine Einstellung nur für dieses Gerät**. Sie wird mit der Gerätesicherung übertragen
 
@@ -557,6 +558,7 @@ Die Leiste unten bleibt auf dem Teambildschirm ([Team-Leistungen] ist hervorgeho
 
 **Oben rechts gibt es nur ein „︙“**; tippe darauf, um Folgendes zu sehen:
 
+- [Rückgängig] [Wiederholen]: die letzte Aktion rückgängig machen oder wiederholen. Für Admins nur im Bearbeitungsmodus ([Kapitel 13 „Rückgängig und Wiederholen im Team“](#rückgängig-und-wiederholen-im-team))
 - [Bearbeitungsmodus] ([Zurück zur Ansicht] im Bearbeitungsmodus): [Kapitel 11 „Bearbeitungsmodus“](#bearbeitungsmodus)
 - [Bestenliste]: siehe unten „Bestenliste“
 - [Team-Einstellungen]: siehe unten „Team-Einstellungen“

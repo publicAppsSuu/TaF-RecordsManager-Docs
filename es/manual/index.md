@@ -216,7 +216,7 @@ igual que las pruebas estándar. **Las marcas de tus propias pruebas no entran e
 - **Una prueba no puede tener el mismo nombre que una prueba estándar u otra prueba añadida** (aparece «Ya existe una prueba con el mismo nombre» y no se puede tocar [Añadir])
 - Toca una fila para editarla. **En una prueba con marcas solo se pueden cambiar el nombre y los campos de tiempo** (cambiar lo que se mide cambiaría el significado de las marcas; los campos de tiempo solo cambian cómo se muestran los campos de entrada)
 - Elimina con el botón de la papelera. **Una prueba con marcas no se puede eliminar** (elimina primero las marcas)
-- Las pruebas del equipo recibidas de un equipo también se listan como «pruebas del equipo» (no se pueden editar)
+- Las pruebas del equipo recibidas de un equipo también se listan como «pruebas del equipo» (**no se pueden editar**, porque son del equipo, pero sí eliminar). Con el botón de la cadena → [Vincular a una de tus pruebas] puedes vincularlas a una prueba propia (ver «Vincular pruebas del equipo» abajo)
 
 ### Exportar e importar pruebas (complementos)
 {: id="exportar-e-importar-pruebas-complementos"}
@@ -231,7 +231,8 @@ Usa [Exportar pruebas] e [Importar pruebas] en «︙» arriba a la derecha. Solo
   - **Pruebas importadas antes y actualizadas al nuevo contenido**: la **misma prueba** que importaste antes (del mismo complemento o del mismo equipo) cuyo nombre u otros datos cambió el administrador. La prueba de tu dispositivo toma también ese nombre. **Una prueba distinta que solo tiene el mismo nombre no cuenta aquí**
   - **Pruebas vinculadas a una prueba tuya con el mismo nombre y forma**: si una prueba del equipo llega **por primera vez** y una de tus propias pruebas tiene **el mismo nombre y la misma forma (qué se mide, dónde, formato, número de relevistas, viento)**, se vinculan automáticamente (consulta «Vincular pruebas del equipo» más abajo; la misma prueba no aparece dos veces). Las pruebas que ya están en el dispositivo nunca se vinculan automáticamente, así que un vínculo que quitaste con [Quitar vínculo] sigue quitado aunque vuelvas a importar
   - **«Mismo nombre que otra prueba»**: pruebas con el mismo nombre pero **una forma distinta**, que no se pudieron vincular (por ejemplo, tu «150m» no mide el viento y el «150m» del equipo sí). Están las dos, así que **cambia el nombre de tu propia prueba** para distinguirlas (las pruebas del equipo no se pueden renombrar)
-  - Las pruebas con marcas y una forma distinta no se cambian. Si el archivo no es un archivo de pruebas, aparece que no se pueden importar las pruebas
+  - Las pruebas con marcas y una forma distinta no se cambian (aparecen en «No se actualizaron porque tienen marcas y una forma distinta»). Si el archivo no es un archivo de pruebas, aparece que no se pueden importar las pruebas
+  - Si importas en una pantalla de equipo, tus propias pruebas del archivo no se añaden al equipo (aparecen en «Pruebas personales, que no se añaden a un equipo (omitidas)»)
 - Lo mismo funciona en «Pruebas añadidas» de la pantalla del equipo (solo en modo de edición). El administrador exporta las pruebas del equipo y se las pasa a los miembros
 
 ### Vincular pruebas del equipo
@@ -252,7 +253,7 @@ Solo se pueden vincular **tus propias pruebas y pruebas del equipo** (las prueba
 - Dentro de la fila desplegada, [Nombre que se muestra] te deja elegir el nombre que aparece en las pantallas entre el nombre de tu propia prueba y los nombres de las pruebas vinculadas. **Elegir uno no cambia el nombre de tu prueba** (se muestra el nombre de tu prueba; vuelve a elegir tu propio nombre para regresar)
 - Para editar, usa [Editar esta prueba] dentro de la fila desplegada. Aunque esté vinculada, se pueden cambiar el nombre y los campos de tiempo
 - Si eliminas tu propia prueba, las pruebas del equipo vinculadas se desvinculan y vuelven a aparecer
-- De una prueba vinculada solo se puede cambiar el nombre. Las pruebas del equipo no cambian
+- Vincular no cambia la prueba del equipo en sí (los datos del equipo)
 
 ## 7. Editar en un PC (CSV)
 {: id="7-editar-en-un-pc-csv"}
@@ -437,7 +438,7 @@ Hay dos planes: **Free** y **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Copia del dispositivo / móvil nuevo"> <img src="images/45-personal-import-confirm.png" width="260" alt="¿Restaurar desde la copia?">
 
-**Cuando cambias de dispositivo, esto traslada todos los datos de este dispositivo al nuevo.** Incluye tus marcas, competiciones, tus propias pruebas y tu perfil, **todos los equipos del dispositivo** (tanto los que creaste como los que recibiste), tus nombres registrados en los equipos, el miembro que eres tú, el orden de las pruebas y el ajuste [Pasos para deshacer]. En el dispositivo nuevo **sigues siendo administrador** de los equipos en los que eres administrador (los equipos que creaste se pueden editar incluso en Free).
+**Cuando cambias de dispositivo, esto traslada todos los datos de este dispositivo al nuevo.** Incluye tus marcas, competiciones, tus propias pruebas y tu perfil, **todos los equipos del dispositivo** (tanto los que creaste como los que recibiste), tus nombres registrados en los equipos, el miembro que eres tú (también los miembros que desvinculaste con [Este miembro no soy yo]), los colores del tema, el orden de los equipos, el orden de las pruebas y el ajuste [Pasos para deshacer]. No incluye el idioma de la pantalla (el dispositivo nuevo sigue su propio idioma). En el dispositivo nuevo **sigues siendo administrador** de los equipos en los que eres administrador (los equipos que creaste se pueden editar incluso en Free).
 
 1. En el dispositivo antiguo, ve a [Ajustes] → [Copia del dispositivo / móvil nuevo] → [Crear y enviar copia]. Introduce dos veces una contraseña (al menos 4 caracteres) y toca [Enviar]; se abre la pantalla de compartir del móvil (el archivo es `copia de <nombre>.tafbackup`). **Envíatelo a ti mismo, por ejemplo por correo** (contiene también los nombres y fechas de nacimiento de los miembros, así que no se lo envíes a nadie más)
 2. En el dispositivo nuevo, introduce primero tu perfil y luego ve a [Ajustes] → [Copia del dispositivo / móvil nuevo] → [Restaurar desde copia], elige el archivo que recibiste e introduce la contraseña
@@ -542,7 +543,7 @@ Toca [＋] abajo a la derecha y elige entre:
 
 <img src="images/62-team-reorder.png" width="260" alt="Reordenar equipos">
 
-«︙» arriba a la derecha → [Reordenar] cambia al modo de reordenar. Arrastra el asa (＝) a la derecha de una fila y el nuevo orden se guarda. Termina con [Hecho] arriba a la derecha.
+«︙» arriba a la derecha → [Reordenar] cambia al modo de reordenar. Arrastra el asa (＝) a la derecha de una fila y el nuevo orden se guarda. Termina con [Hecho] arriba a la derecha. Mientras estás en modo de reordenar, no se muestran el [＋] de abajo a la derecha ni los menús de las filas.
 
 - **Es un ajuste solo de este dispositivo**. Se traslada con la copia del dispositivo
 
@@ -557,6 +558,7 @@ La barra inferior se queda en la pantalla del equipo ([Marcas del equipo] resalt
 
 **Arriba a la derecha solo hay un «︙»**; tócalo para ver:
 
+- [Deshacer] [Rehacer]: deshace o rehace la última acción. Para los administradores solo aparecen en modo de edición ([capítulo 13 «Deshacer y rehacer en un equipo»](#deshacer-y-rehacer-en-un-equipo))
 - [Modo de edición] ([Volver a solo lectura] mientras estás en modo de edición): [capítulo 11 «Modo de edición»](#modo-de-edición)
 - [Ranking]: consulta «Ranking» más abajo
 - [Ajustes del equipo]: consulta «Ajustes del equipo» más abajo

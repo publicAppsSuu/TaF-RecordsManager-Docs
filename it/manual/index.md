@@ -216,7 +216,7 @@ come le discipline standard. **I risultati nelle tue discipline non entrano nei 
 - **Una disciplina non può avere lo stesso nome di una disciplina standard o di un’altra disciplina aggiunta** (compare «Esiste una disciplina con lo stesso nome» e [Aggiungi] non si può toccare)
 - Tocca una riga per modificarla. **Per una disciplina con risultati si possono cambiare solo il nome e i campi del tempo** (cambiare cosa si misura cambierebbe il significato dei risultati; i campi del tempo cambiano solo l’aspetto dei campi di inserimento)
 - Elimina con il pulsante del cestino. **Una disciplina con risultati non può essere eliminata** (elimina prima i risultati)
-- Anche le discipline ricevute da una squadra sono elencate come «discipline della squadra» (non si possono modificare)
+- Anche le discipline ricevute da una squadra sono elencate come «discipline della squadra» (**non si possono modificare**, perché sono della squadra, ma si possono eliminare). Con il pulsante della catena → [Collega a una delle tue discipline] puoi collegarle a una tua disciplina (vedi «Collegare le discipline della squadra» più sotto)
 
 ### Esportare e importare discipline (componenti aggiuntivi)
 {: id="esportare-e-importare-discipline-componenti-aggiuntivi"}
@@ -231,7 +231,8 @@ Usa [Esporta discipline] e [Importa discipline] in «︙» in alto a destra. Sol
   - **Discipline importate in precedenza e aggiornate al nuovo contenuto**: la **stessa disciplina** importata in precedenza (dallo stesso componente aggiuntivo o dalla stessa squadra) di cui l’amministratore ha cambiato il nome o altri dati. Anche la disciplina sul tuo dispositivo prende quel nome. **Una disciplina diversa che ha solo lo stesso nome non è contata qui**
   - **Discipline collegate alle tue discipline con lo stesso nome e la stessa forma**: se una disciplina della squadra arriva **per la prima volta** e una delle tue discipline ha **lo stesso nome e la stessa forma (cosa si misura, dove, formato, numero di frazionisti, vento)**, vengono collegate automaticamente (vedi «Collegare le discipline della squadra» più sotto; la stessa disciplina non compare due volte). Le discipline già presenti sul dispositivo non vengono mai collegate automaticamente, quindi un collegamento rimosso con [Rimuovi collegamento] resta rimosso anche se importi di nuovo
   - **«Stesso nome di un’altra disciplina»**: discipline con lo stesso nome ma **forma diversa**, che non è stato possibile collegare (per esempio, i tuoi «150m» non misurano il vento e i «150m» della squadra sì). Ci sono entrambe: **rinomina la tua disciplina** per distinguerle (le discipline della squadra non si possono rinominare)
-  - Le discipline con risultati e forma diversa non vengono cambiate. Se il file non è un file di discipline, compare che le discipline non si possono importare
+  - Le discipline con risultati e forma diversa non vengono cambiate (compaiono in «Non aggiornate perché hanno risultati e una forma diversa»). Se il file non è un file di discipline, compare che le discipline non si possono importare
+  - Se importi nella schermata di una squadra, le tue discipline contenute nel file non vengono aggiunte alla squadra (compaiono in «Discipline personali, che non vengono aggiunte a una squadra (saltate)»)
 - Lo stesso funziona in «Discipline aggiunte» nella schermata della squadra (solo in modalità modifica). L’amministratore esporta le discipline della squadra e le consegna ai membri
 
 ### Collegare le discipline della squadra
@@ -252,7 +253,7 @@ Si possono collegare solo **le tue discipline e le discipline della squadra** (l
 - Nella riga espansa, [Nome mostrato] ti permette di scegliere il nome mostrato nelle schermate tra il nome della tua disciplina e quelli delle discipline collegate. **La scelta non cambia il nome della tua disciplina** (viene mostrato il nome della tua disciplina; scegli di nuovo il tuo nome per tornare)
 - Per modificarla, usa [Modifica questa disciplina] nella riga espansa. Anche se collegata, si possono cambiare il nome e i campi del tempo
 - Se elimini la tua disciplina, le discipline della squadra collegate vengono scollegate e ricompaiono
-- Di una disciplina collegata si può cambiare solo il nome. Le discipline della squadra non cambiano
+- Il collegamento non cambia la disciplina della squadra in sé (i dati della squadra)
 
 ## 7. Modifica su PC (CSV)
 {: id="7-modifica-su-pc-csv"}
@@ -437,7 +438,7 @@ Ci sono due piani: **Free** e **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Backup / nuovo telefono"> <img src="images/45-personal-import-confirm.png" width="260" alt="Ripristinare dal backup?">
 
-**Quando cambi dispositivo, questa funzione trasferisce tutti i dati di questo dispositivo su quello nuovo.** Comprende i tuoi risultati, le gare, le tue discipline e il profilo, **tutte le squadre sul dispositivo** (sia quelle che hai creato sia quelle ricevute), i tuoi nomi registrati nelle squadre, il membro che sei tu, l’ordine delle discipline e l’impostazione [Passi da annullare]. Sul nuovo dispositivo **resti amministratore** delle squadre in cui lo sei (le squadre che hai creato si possono modificare anche con Free).
+**Quando cambi dispositivo, questa funzione trasferisce tutti i dati di questo dispositivo su quello nuovo.** Comprende i tuoi risultati, le gare, le tue discipline e il profilo, **tutte le squadre sul dispositivo** (sia quelle che hai creato sia quelle ricevute), i tuoi nomi registrati nelle squadre, il membro che sei tu (anche i membri scollegati con [Questo membro non sono io]), i colori del tema, l’ordine delle squadre, l’ordine delle discipline e l’impostazione [Passi da annullare]. La lingua dello schermo non è inclusa (il nuovo dispositivo segue la propria lingua). Sul nuovo dispositivo **resti amministratore** delle squadre in cui lo sei (le squadre che hai creato si possono modificare anche con Free).
 
 1. Sul vecchio dispositivo, vai in [Impostazioni] → [Backup / nuovo telefono] → [Crea e invia backup]. Inserisci due volte una password (almeno 4 caratteri) e tocca [Invia]; si apre la schermata di condivisione del telefono (il file è `backup <nome>.tafbackup`). **Invialo a te stesso, per esempio via e-mail** (contiene anche nomi e date di nascita dei membri, quindi non inviarlo a nessun altro)
 2. Sul nuovo dispositivo, inserisci prima il profilo, poi vai in [Impostazioni] → [Backup / nuovo telefono] → [Ripristina da backup], scegli il file ricevuto e inserisci la password
@@ -542,7 +543,7 @@ Tocca [＋] in basso a destra e scegli tra:
 
 <img src="images/62-team-reorder.png" width="260" alt="Riordinare le squadre">
 
-«︙» in alto a destra → [Riordina] passa alla modalità di riordino. Trascina la maniglia (＝) a destra di una riga e il nuovo ordine viene conservato. Termina con [Fatto] in alto a destra.
+«︙» in alto a destra → [Riordina] passa alla modalità di riordino. Trascina la maniglia (＝) a destra di una riga e il nuovo ordine viene conservato. Termina con [Fatto] in alto a destra. Durante la modalità di riordino, il [＋] in basso a destra e i menu delle righe non compaiono.
 
 - **È un’impostazione solo di questo dispositivo**. Si trasferisce con il backup del dispositivo
 
@@ -557,6 +558,7 @@ La barra in basso resta nella schermata della squadra ([Risultati squadra] è ev
 
 **In alto a destra c’è un solo «︙»**; toccalo per vedere:
 
+- [Annulla] [Ripeti]: annulla o ripete l’ultima azione. Per gli amministratori compaiono solo in modalità modifica ([capitolo 13 «Annulla e ripeti in una squadra»](#annulla-e-ripeti-in-una-squadra))
 - [Modalità modifica] ([Torna alla sola lettura] in modalità modifica): [capitolo 11 «Modalità modifica»](#modalità-modifica)
 - [Classifica]: vedi «Classifica» più sotto
 - [Impostazioni della squadra]: vedi «Impostazioni della squadra» più sotto

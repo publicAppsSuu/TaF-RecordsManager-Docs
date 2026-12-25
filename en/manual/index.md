@@ -216,7 +216,7 @@ just like standard events. **Records in your own custom events do not go into te
 - **An event cannot have the same name as a standard event or another added event** ("An event with the same name exists" appears and [Add] cannot be tapped)
 - Tap a row to edit it. **For an event with records, only the name and time fields can be changed** (changing what is measured would change the meaning of the records; the time fields only change how the entry fields are shown)
 - Delete with the trash button. **An event with records cannot be deleted** (delete the records first)
-- Team events received from a team are also listed as "team events" (they cannot be edited)
+- Team events received from a team are also listed as "team events" (**they cannot be edited**, because they belong to the team, but they can be deleted). With the chain button → [Link to one of your events] you can link one to your own custom event (see "Linking team events" below)
 
 ### Exporting and importing events (add-ons)
 {: id="exporting-and-importing-events-add-ons"}
@@ -231,7 +231,8 @@ Use [Export events] and [Import events] in "︙" at the top right. Only the defi
   - **Events updated to match a newer version of the same event you imported before**: the **same event** you imported before (from the same add-on or the same team) whose name or other details the admin changed. The event on your device takes that name too. **A different event that only has the same name is not counted here**
   - **Events linked to your own custom event with the same name and form**: if a team event arrives **for the first time** and one of your own custom events has **the same name and the same form (what is measured, where, format, number of runners, wind)**, they are linked automatically (see "Linking team events" below; the same event is not listed twice). Events already on the device are never linked automatically, so a link you removed with [Remove link] stays removed even if you import again
   - **"Same name as another event"**: events with the same name but **a different form**, so they could not be linked (for example, your "150m" does not measure wind and the team's "150m" does). Both are there, so **rename your own custom event** to tell them apart (team events cannot be renamed)
-  - Events with records and a different form are not changed. If the file is not an events file, "Cannot import events" appears
+  - Events with records and a different form are not changed (they are listed under "Not updated because they have records and a different shape"). If the file is not an events file, "Cannot import events" appears
+  - When you import on a team screen, your own custom events in the file are not added to the team (they are listed under "Personal events, which are not added to a team (skipped)")
 - The same works under "Custom events" on the team screen (in edit mode only). The admin exports the team events and hands them out to members
 
 ### Linking team events
@@ -245,14 +246,14 @@ Only **your own custom events and team events** can be linked (standard events a
 - Use the chain button on your own custom event's row → [Link a team event] and choose the same event. **Events added by the teams on this device** are listed (with the team name)
   (only events of the same form — what is measured, where, format, number of runners, wind — can be chosen. Others show the reason, such as "The number of runners is different, so they cannot be linked", and cannot be tapped).
   You can link several team events to one of your own custom events
-- **Events can be linked even if their time fields (from seconds / from minutes) differ.** The difference is shown in the suggestions and on the row ("The time fields are different (… records are entered from minutes in your own custom event)")
+- **Events can be linked even if their time fields (from seconds / from minutes) differ.** The difference is shown in the suggestions and on the row (for example "Time fields differ (team: [From seconds]; you enter records with your event's [From minutes])")
 - A linked team event is not shown in record entry, the record list or personal bests, and **its records are gathered as records of your own custom event** (records entered in the team event count towards the same personal best)
 - Once linked, **only your own custom event's row** is shown ("Linked to 2 team events"). **Tap the row to open it** and see the linked events (team name and any difference in time fields).
   Remove a link with the button to the right of the event. [Remove all links] on the chain button removes them all at once
 - Inside the opened row, [Name to show] lets you choose the name shown on screens from your own custom event's name and the names of the linked events. **Choosing one does not change your custom event's name** ("Your custom event's name: …" is shown; choose your own name again to go back)
 - To edit, use [Edit this event] inside the opened row. Even when linked, the name and time fields can be changed
 - If you delete your own custom event, the linked team events are unlinked and come back
-- Only the name of a linked event can be changed. The team's events do not change
+- Linking does not change the team event itself (the team data)
 
 ## 7. Edit on a PC (CSV)
 {: id="7-edit-on-a-pc-csv"}
@@ -437,7 +438,7 @@ There are two plans: **Free** and **Standard**.
 
 <img src="images/44-personal-data.png" width="260" alt="Device backup / new phone"> <img src="images/45-personal-import-confirm.png" width="260" alt="Restore from the backup?">
 
-**When you change devices, this moves all data on this device to the new one.** It includes your records, competitions, your own custom events and profile, **all teams on the device** (both teams you created and teams you received), your registered names in teams, the member who is you, the event order and the [Undo steps] setting. On the new device you **stay an admin** of the teams where you are an admin (teams you created can be edited even on Free).
+**When you change devices, this moves all data on this device to the new one.** It includes your records, competitions, your own custom events and profile, **all teams on the device** (both teams you created and teams you received), your registered names in teams, the member who is you (including members you unlinked with [This member is not me]), theme colors, the order of teams, the event order and the [Undo steps] setting. The display language is not included (the new device follows its own language). On the new device you **stay an admin** of the teams where you are an admin (teams you created can be edited even on Free).
 
 1. On the old device, go to [Settings] → [Device backup / new phone] → [Create and send backup]. Enter a password (at least 4 characters) twice and tap [Send]; the phone's share screen opens (the file is `<name>_backup.tafbackup`). **Send it to yourself, for example by email** (it contains members' names and dates of birth too, so do not send it to anyone else)
 2. On the new device, first enter your profile, then go to [Settings] → [Device backup / new phone] → [Restore from backup], choose the file you received and enter the password
@@ -542,7 +543,7 @@ Tap [＋] at the bottom right and choose from:
 
 <img src="images/62-team-reorder.png" width="260" alt="Reordering teams">
 
-"︙" at the top right → [Reorder] switches to reorder mode. Drag the handle (＝) on the right of a row and the new order is kept. Finish with [Done] at the top right.
+"︙" at the top right → [Reorder] switches to reorder mode. Drag the handle (＝) on the right of a row and the new order is kept. Finish with [Done] at the top right. While in reorder mode, the [＋] at the bottom right and the row menus are not shown.
 
 - **This is a setting for this device only**. It moves with a device backup
 
@@ -557,6 +558,7 @@ The bar at the bottom stays on the team screen ([Team records] is highlighted). 
 
 **There is only one "︙" at the top right**; tap it to show:
 
+- [Undo] [Redo]: cancel or redo the last action. For admins they are shown only in edit mode ([chapter 13 "Undo and redo in a team"](#undo-and-redo-in-a-team))
 - [Edit mode] ([Back to view only] while in edit mode): [chapter 11 "Edit mode"](#edit-mode)
 - [Rankings]: see "Rankings" below
 - [Team settings]: see "Team settings" below
@@ -669,6 +671,7 @@ Tap "︙" at the top right of the team screen → [Edit mode], enter the team ad
 - [Role] is only shown **to people who can act as an admin**
 - Only **registered members** (who have sent you records or a request to join) can be made admins (so that it is clear whose device it is). For other members [Admin] cannot be chosen, and a message says they can be chosen once the member sends you records or a request to join. **Coaches and others with no records can be made admins once they send a request to join**
 - **The last admin cannot be removed or deleted** ([Member] cannot be chosen; without an admin, nobody could manage the team). To remove yourself, first make another member an admin
+- On Free, if you remove yourself as admin of a team you created, edit mode ends right away (on Free you can edit only teams you created and are still an admin of)
 - If you use [Choose another member] in [Receive members' records] to merge records sent by an admin into another member, **the admin role moves to that member too**
 - After choosing, **distribute the team data**. When they import it, they become an admin on their device (or stop being one if you removed them)
 - **If they are on Free, they cannot act as an admin until they get Standard** ([chapter 8 "Plan"](#plan))
