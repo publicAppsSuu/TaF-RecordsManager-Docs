@@ -126,13 +126,18 @@ Jedes Mal, wenn du eine Leistung, einen Wettkampf, eine eigene Disziplin oder de
 Wähle und gib von oben nach unten ein.
 
 1. Wähle den **Wettkampf** (**Pflicht**). Gibt es ihn noch nicht, füge ihn gleich mit [＋] rechts hinzu (Name, Startdatum, Enddatum, Ort, Art). Gibt es noch gar keinen Wettkampf, öffnet auch das Tippen auf das Wettkampffeld den Bildschirm zum Hinzufügen. Den gewählten Wettkampf bearbeitest du mit dem Stift-Knopf
-2. Wähle die **Disziplin**. Bei einer Staffel oder einem Ekiden wählst du auch deine Position oder deinen Abschnitt (die anderen Läufer trägst du nicht ein). **Beim Ekiden steht die Abschnittslänge neben dem Abschnitt** (optional: [km] und [m]; für 8,107 km gibst du `8` und `107` ein)
+2. Wähle die **Disziplin**. Bei einer Staffel oder einem Ekiden wählst du auch deine Position oder deinen Abschnitt (die anderen Läufer trägst du nicht ein). **Beim Ekiden steht die Abschnittslänge neben dem Abschnitt** (optional: [km] und [m]; für 8,107 km gibst du `8` und `107` ein) **Bei einer Staffel gibst du deine eigene [Splitzeit] ein** (siehe unten)
 3. Die **Runde** (Keine, Vorlauf, 2. Runde, 3. Runde, Halbfinale, Finale)
 4. **Ergebnis**: Lass es meist bei [Leistung erzielt]. Wenn du nicht angetreten bist oder keine Leistung zustande kam, wähle DNS (Nicht angetreten), DNF (Aufgegeben), DSQ (Disqualifiziert) oder NM (Ohne gültigen Versuch). Die Felder für Leistung, Wind und Zeitnahme verschwinden, und du kannst so speichern (DNF nur bei Laufdisziplinen, NM nur bei Sprüngen und Würfen). **Ergebnisse ohne Leistung zählen nicht für Bestleistungen**
 5. Der **Platz** (optional). Bei einem Finale heißt das Feld [Platz], sonst [Laufplatz]. Bei einem Ergebnis ohne Leistung erscheint es nicht
 6. Gib die **Leistung** im Feld der jeweiligen Einheit ein (`11` [s] `88` [1/100 s], `6` [m] `12` [cm]). Nutze die Zifferntasten oder die Knöpfe nach oben und unten (Walze) rechts neben einem Feld. Zahlen außerhalb des Bereichs lassen sich nicht eingeben
 7. Wähle bei einer Zeitdisziplin elektronische Zeitnahme oder Handzeit. Bei einer Disziplin mit Windmessung gibst du [＋] / [－] und die Windgeschwindigkeit ein (m/s, in Zehnteln)
-8. [Speichern] oben rechts (auch bei geöffneter Tastatur erreichbar)
+8. **[Offiziell]** (nur bei Leistungen aus offiziellen Wettkämpfen): anfangs an. **In einer Disziplin mit Windmessung ist es aus, solange der Wind leer ist**, und geht an, sobald du den Wind eingibst. Leistungen mit ausgeschaltetem Schalter zählen nicht für Bestleistungen und Team-Bestenliste, und die Liste zeigt „Inoffiziell“. **Ist die Leistung auch ohne Windangabe offiziell, schalte es ein.** Eine Leistung mit zu viel Rückenwind (über +2,0 m/s) ist auch eingeschaltet nicht offiziell
+9. [Speichern] oben rechts (auch bei geöffneter Tastatur erreichbar)
+
+<img src="images/80-record-official.png" width="260" alt="[Offiziell] (aus, weil der Wind leer ist)"> <img src="images/81-record-relay-lap.png" width="260" alt="Splitzeit einer Staffel">
+
+**Splitzeit einer Staffel**: Wählst du eine Staffel, erscheint [Splitzeit] über den Leistungsfeldern, und es gibt nur [s] und [1/100 s]. Gib die Zeit deines Abschnitts **in Sekunden ein, auch über 60 Sekunden** (für 1:02.35 `62` und `35`). Auch die Liste zeigt sie in Sekunden mit „Splitzeit“. Splitzeiten sind immer inoffiziell, und [Offiziell] wird nicht angezeigt (bei den Bestleistungen erscheinen sie nur mit [Inoffizielle einbeziehen])
 
 <img src="images/76-record-ekiden-dnf.png" width="260" alt="Abschnittslänge beim Ekiden, ohne Leistung (DNF) gewählt">
 
@@ -173,8 +178,8 @@ Nutze dies, **um eine weitere Runde derselben Disziplin beim selben Wettkampf ei
 - [Angezeigte Plätze]: wie viele Plätze angezeigt werden (standardmäßig 1)
 - [Inoffizielle einbeziehen] (ein kleiner Knopf, der nach dem Tippen ein Häkchen zeigt): Standardmäßig zählen nur Leistungen aus offiziellen Wettkämpfen. Trainingsleistungen zählen nie
 - Ergebnisse ohne Leistung (DNS usw.) zählen nicht
-- Leistungen mit zu viel Rückenwind (über +2,0 m/s) und Leistungen ohne Windangabe in einer Disziplin mit Windmessung zählen nicht
-  (in der Liste oben sind die 100m mit +2,4 bei den Landesmeisterschaften keine persönliche Bestleistung)
+- Leistungen mit ausgeschaltetem [Offiziell] und Splitzeiten von Staffeln zählen nur mit [Inoffizielle einbeziehen]
+- Leistungen mit zu viel Rückenwind (über +2,0 m/s) zählen nicht (die 100 m mit +2,4 bei den Landesmeisterschaften oben fehlen bei den Bestleistungen; die Liste zeigt sie als „Inoffiziell“). Eine Leistung ohne Windangabe in einer Disziplin mit Windmessung zählt nur, wenn [Offiziell] an ist
 
 ## 5. Die Wettkampfliste
 {: id="5-die-wettkampfliste"}
@@ -188,8 +193,9 @@ Nutze dies, **um eine weitere Runde derselben Disziplin beim selben Wettkampf ei
   - Bei einem eintägigen Wettkampf lässt du das Enddatum unverändert. Ändere [Enddatum] nur bei Wettkämpfen über zwei oder mehr Tage
   - Die Art ist Offiziell, Inoffiziell oder Training (ein offizieller Wettkampf ist Offiziell)
   - **Tippe auf das Ortsfeld, um früher eingegebene Orte als Vorschläge zu sehen** (Orte neuerer Wettkämpfe zuerst; beim Tippen werden sie auf Orte eingegrenzt, die das Eingegebene enthalten). Tippe auf einen, um ihn einzusetzen. Steht der Ort nicht in der Liste, tippe ihn einfach ein. Auf dem Teambildschirm werden die Orte der Wettkämpfe dieses Teams gezeigt
+  - **Auch das Feld für den Namen des Wettkampfs schlägt früher eingegebene Namen vor** (wie beim Ort). Praktisch, um einen jährlichen Wettkampf mit demselben Namen einzutragen
 
-<img src="images/68-competition-place.png" width="260" alt="Ortsvorschläge">
+<img src="images/68-competition-place.png" width="260" alt="Ortsvorschläge"> <img src="images/77-competition-name.png" width="260" alt="Vorschläge für den Wettkampfnamen">
 
 - **Drücke lange auf eine Zeile und wähle [Kopieren und hinzufügen], um einen neuen Wettkampf als Kopie hinzuzufügen** (wie beim langen Drücken einer Leistung). So kopierst du den Wettkampf der letzten Saison und änderst nur die Daten.
   Es öffnet sich ein Bildschirm „Kopieren und hinzufügen“ mit Name, Startdatum, Enddatum, Ort und Art; ändere die Daten (und den Namen) und tippe auf [Hinzufügen]. Der ursprüngliche Wettkampf bleibt unverändert. [Bearbeiten] im Menü beim langen Drücken bewirkt dasselbe wie das Tippen auf die Zeile
@@ -216,7 +222,7 @@ Nutze dies, **um eine weitere Runde derselben Disziplin beim selben Wettkampf ei
 - **Eine Disziplin darf nicht denselben Namen wie eine Standarddisziplin oder eine andere hinzugefügte Disziplin haben** („Eine Disziplin mit demselben Namen existiert“ erscheint und [Hinzufügen] lässt sich nicht antippen)
 - Tippe auf eine Zeile, um sie zu bearbeiten. **Bei einer Disziplin mit Leistungen lassen sich nur Name und Zeitfelder ändern** (eine Änderung dessen, was gemessen wird, würde die Bedeutung der Leistungen ändern; die Zeitfelder ändern nur die Darstellung der Eingabefelder)
 - Lösche mit dem Papierkorb-Knopf. **Eine Disziplin mit Leistungen kann nicht gelöscht werden** (lösche zuerst die Leistungen)
-- Von einem Team erhaltene Team-Disziplinen werden ebenfalls als „Team-Disziplinen“ aufgeführt (sie können nicht bearbeitet werden)
+- Von einem Team erhaltene Team-Disziplinen werden ebenfalls als „Team-Disziplinen“ aufgeführt (**sie können nicht bearbeitet werden**, weil sie dem Team gehören, aber gelöscht werden). Mit dem Kettensymbol → [Mit einer deiner Disziplinen verknüpfen] kannst du sie mit einer eigenen Disziplin verknüpfen (siehe unten „Team-Disziplinen verknüpfen“)
 
 ### Disziplinen exportieren und importieren (Add-ons)
 {: id="disziplinen-exportieren-und-importieren-add-ons"}
@@ -231,7 +237,8 @@ Nutze [Disziplinen exportieren] und [Disziplinen importieren] unter „︙“ ob
   - **Früher importierte und auf den neuen Inhalt aktualisierte Disziplinen**: **dieselbe Disziplin**, die du früher (aus demselben Add-on oder vom selben Team) importiert hast und deren Namen oder andere Angaben der Admin geändert hat. Die Disziplin auf deinem Gerät übernimmt diesen Namen. **Eine andere Disziplin, die nur denselben Namen hat, zählt hier nicht**
   - **Mit deinen Disziplinen gleichen Namens und gleicher Form verknüpfte Disziplinen**: Kommt eine Team-Disziplin **zum ersten Mal** an und hat eine deiner eigenen Disziplinen **denselben Namen und dieselbe Form (was gemessen wird, wo, Form, Anzahl der Läufer, Wind)**, werden sie automatisch verknüpft (siehe unten „Team-Disziplinen verknüpfen“; dieselbe Disziplin wird nicht doppelt aufgeführt). Bereits vorhandene Disziplinen werden nie automatisch verknüpft; eine mit [Verknüpfung lösen] gelöste Verknüpfung bleibt also gelöst, auch wenn du erneut importierst
   - **„Gleicher Name wie eine andere Disziplin“**: Disziplinen mit gleichem Namen, aber **anderer Form**, die nicht verknüpft werden konnten (zum Beispiel misst dein „150m“ keinen Wind, das „150m“ des Teams schon). Beide sind vorhanden; **benenne also deine eigene Disziplin um**, um sie zu unterscheiden (Team-Disziplinen lassen sich nicht umbenennen)
-  - Disziplinen mit Leistungen und anderer Form werden nicht geändert. Ist die Datei keine Disziplinendatei, erscheint, dass die Disziplinen nicht importiert werden können
+  - Disziplinen mit Leistungen und anderer Form werden nicht geändert (sie stehen unter „Nicht aktualisiert, weil sie Leistungen und eine andere Form haben“). Ist die Datei keine Disziplinendatei, erscheint, dass die Disziplinen nicht importiert werden können
+  - Wenn du auf einem Team-Bildschirm importierst, werden deine eigenen Disziplinen aus der Datei nicht dem Team hinzugefügt (sie stehen unter „Eigene Disziplinen, die keinem Team hinzugefügt werden (übersprungen)“)
 - Dasselbe funktioniert unter „Eigene Disziplinen“ auf dem Teambildschirm (nur im Bearbeitungsmodus). Der Admin exportiert die Team-Disziplinen und gibt sie an die Mitglieder weiter
 
 ### Team-Disziplinen verknüpfen
@@ -252,7 +259,7 @@ Verknüpfen lassen sich nur **deine eigenen Disziplinen und Team-Disziplinen** (
 - In der aufgeklappten Zeile kannst du mit [Angezeigter Name] wählen, welcher Name auf den Bildschirmen erscheint: der Name deiner eigenen Disziplin oder der einer verknüpften Disziplin. **Die Auswahl ändert den Namen deiner Disziplin nicht** (der Name deiner Disziplin wird angezeigt; wähle wieder deinen eigenen Namen, um zurückzugehen)
 - Zum Bearbeiten nutzt du [Diese Disziplin bearbeiten] in der aufgeklappten Zeile. Auch verknüpft lassen sich Name und Zeitfelder ändern
 - Löschst du deine eigene Disziplin, werden die verknüpften Team-Disziplinen gelöst und erscheinen wieder
-- Bei einer verknüpften Disziplin lässt sich nur der Name ändern. Die Disziplinen des Teams ändern sich nicht
+- Durch das Verknüpfen ändert sich die Team-Disziplin selbst (die Team-Daten) nicht
 
 ## 7. Am PC bearbeiten (CSV)
 {: id="7-am-pc-bearbeiten-csv"}
@@ -318,21 +325,21 @@ Ein Beispiel für deine eigenen Leistungen:
 
 ```csv
 TaF-RecordsManager-CSV,Persönlich,(deine ID),Name,Anna Muster,Exportiert am,2026-11-16 09:30
-Leistungs-ID,Wettkampf,Startdatum,Enddatum,Ort,Wettkampfart,Disziplin,Disziplincode,Runde,Position,Leistung,Wind,Zeitnahme,Platzierung,Abschnittslänge (km)
-12,Frühjahrssportfest,2026-04-26,,Stadion Musterstadt,Offiziell,100m,100m,Vorlauf,,12.31,+1.2,Elektronisch,2,
-13,Frühjahrssportfest,2026-04-26,,Stadion Musterstadt,Offiziell,Weitsprung,LJ,,,5.02,-0.4,,,
-14,Stadtsportfest,2026-05-16,2026-05-17,,Offiziell,4×100 m Staffel,4x100mR,Finale,3,51.20,,Elektronisch,1,
-15,Stadt-Ekiden,2026-11-03,,,Offiziell,Ekiden (Straßenstaffel),ekiden,,2,0.25.30,,,,8.107
-,Sommersportfest,2026-07-20,,,Inoffiziell,800m,,,,DNS,,,,
+Leistungs-ID,Wettkampf,Startdatum,Enddatum,Ort,Wettkampfart,Disziplin,Disziplincode,Runde,Position,Leistung,Wind,Zeitnahme,Platzierung,Abschnittslänge (km),Offiziell
+12,Frühjahrssportfest,2026-04-26,,Stadion Musterstadt,Offiziell,100m,100m,Vorlauf,,12.31,+1.2,Elektronisch,2,,○
+13,Frühjahrssportfest,2026-04-26,,Stadion Musterstadt,Offiziell,Weitsprung,LJ,,,5.02,-0.4,,,,○
+14,Stadtsportfest,2026-05-16,2026-05-17,,Offiziell,4×100 m Staffel,4x100mR,Finale,3,12.80,,Elektronisch,1,,
+15,Stadt-Ekiden,2026-11-03,,,Offiziell,Ekiden (Straßenstaffel),ekiden,,2,0.25.30,,,,8.107,○
+,Sommersportfest,2026-07-20,,,Inoffiziell,800m,,,,DNS,,,,,
 ```
 
 Ein Beispiel für Team-Leistungen ([Athlet] und [Läufer] statt [Position]; verwende dieselben Namen wie unter [Name] in der Mitglieder-CSV):
 
 ```csv
 TaF-RecordsManager-CSV,Team,(Team-ID),Teamname,LG Musterschule,Exportiert am,2026-11-16 09:30
-Leistungs-ID,Wettkampf,Startdatum,Enddatum,Ort,Wettkampfart,Disziplin,Disziplincode,Runde,Athlet,Läufer,Leistung,Wind,Zeitnahme,Platzierung
-5,Kreismeisterschaften,2026-06-07,,,Offiziell,100m,100m,Finale,Max Muster,,11.85,+0.8,Elektronisch,3
-6,Kreismeisterschaften,2026-06-07,,,Offiziell,4×100 m Staffel,4x100mR,Finale,,Max Muster／Paul Muster／Felix Muster／Jonas Muster,46.10,,Elektronisch,
+Leistungs-ID,Wettkampf,Startdatum,Enddatum,Ort,Wettkampfart,Disziplin,Disziplincode,Runde,Athlet,Läufer,Leistung,Wind,Zeitnahme,Platzierung,Offiziell
+5,Kreismeisterschaften,2026-06-07,,,Offiziell,100m,100m,Finale,Max Muster,,11.85,+0.8,Elektronisch,3,○
+6,Kreismeisterschaften,2026-06-07,,,Offiziell,4×100 m Staffel,4x100mR,Finale,,Max Muster／Paul Muster／Felix Muster／Jonas Muster,46.10,,Elektronisch,,○
 ```
 
 Ein Beispiel für Team-Mitglieder (`<Teamname>_mitglieder.csv`):
@@ -371,13 +378,14 @@ Mitgliedsnummer,Name,Lesung,Geschlecht,Geburtsjahr,Geburtsmonat,Geburtstag,Statu
 | Position (eigene Leistungen) | Die Position oder der Abschnitt, den du in einer Staffel oder einem Ekiden gelaufen bist (`3`). Leer bei einer Einzeldisziplin | Leer bei Einzeldisziplinen |
 | Athlet (Team) | Der Name des Mitglieds bei einer Einzeldisziplin (wie [Name] in der Mitglieder-CSV; liest du die Mitglieder-CSV nicht mit, der auf dem Mitgliederbildschirm gezeigte Name) | Leer bei Staffeln und Ekiden |
 | Läufer (Team) | Die Namen der Mitglieder bei einer Staffel oder einem Ekiden, ab der ersten Position, getrennt durch `／` (ein halbbreites `/` geht auch). Eine Staffel braucht genau ihre Anzahl an Läufern. **Mitglieder, deren Namen `/` oder `／` enthalten, können nicht wieder eingelesen werden**; benenne sie also auf dem Mitgliederbildschirm um | Leer bei Einzeldisziplinen |
-| Leistung | Bei Zeiten **trennst du die Felder mit Punkten**: `Sekunden.Hundertstel` bei 100m und Ähnlichem (`12.31`), `Minuten.Sekunden.Hundertstel` bei 800m und Ähnlichem (`2.21.40`; auch `0.59.80` unter einer Minute), `Stunden.Minuten.Sekunden` auf der Straße (`2.06.12`). Welcher Teil Minuten oder Sekunden sind, hängt von der Anzahl der Punkte und der Disziplin ab (Hundertstel darfst du weglassen; **`58.32` bei 800m bedeutet 58 Minuten 32 Sekunden**). **Handzeiten nur auf Zehntel** (`12.3`). Die Form mit Doppelpunkt (`2:21.40`) wird auch gelesen. **Weiten in Metern mit Nachkommastellen** (`5.02`; `5.2` ist 5m20). Punkte als `5120` **Ein Ergebnis ohne Leistung ist `DNS`, `DNF`, `DSQ` oder `NM`** (Wind und Zeitnahme leer). | Nein |
+| Leistung | Bei Zeiten **trennst du die Felder mit Punkten**: `Sekunden.Hundertstel` bei 100m und Ähnlichem (`12.31`), `Minuten.Sekunden.Hundertstel` bei 800m und Ähnlichem (`2.21.40`; auch `0.59.80` unter einer Minute), `Stunden.Minuten.Sekunden` auf der Straße (`2.06.12`). Welcher Teil Minuten oder Sekunden sind, hängt von der Anzahl der Punkte und der Disziplin ab (Hundertstel darfst du weglassen; **`58.32` bei 800m bedeutet 58 Minuten 32 Sekunden**). **Handzeiten nur auf Zehntel** (`12.3`). Die Form mit Doppelpunkt (`2:21.40`) wird auch gelesen. **Weiten in Metern mit Nachkommastellen** (`5.02`; `5.2` ist 5m20). Punkte als `5120` **Ein Ergebnis ohne Leistung ist `DNS`, `DNF`, `DSQ` oder `NM`** (Wind und Zeitnahme leer). **Eine Splitzeit einer Staffel (deine Leistungen) nur in Sekunden** (`62.35`). | Nein |
 | Wind | `+1.2` oder `-0.4` (`1.2` wird auch gelesen). **Nur bei Disziplinen mit Windmessung**. Leer, wenn nicht gemessen | Ja |
 | Zeitnahme | `Elektronisch` oder `Handzeit`. **Pflicht bei Zeitdisziplinen (außer Straße)**, sonst leer | Nicht bei Zeitdisziplinen |
 | Platzierung | Der Platz als Zahl (`2`). **Beim Team nur in Finalzeilen**. Leer in einer Zeile ohne Leistung (`DNS` usw.) | Ja |
 | Abschnittslänge (km) (deine Leistungen) | Die Länge des Ekiden-Abschnitts in km (`8.107`; bis 3 Nachkommastellen) | Ja |
+| Offiziell | `○` bei einer Leistung aus einem offiziellen Wettkampf mit eingeschaltetem [Offiziell], leer wenn aus. Bei anderen Wettkämpfen, Ergebnissen ohne Leistung und Splitzeiten leer (wird nicht gelesen). Alles außer `○`, `〇`, `o` oder `1` passt nicht | Ja (inoffiziell) |
 
-- Eine CSV ohne die Spalten [Platzierung] und [Abschnittslänge (km)] (früher exportiert) kann ebenfalls gelesen werden. Dann bleiben Platz und Strecke bearbeiteter Leistungen erhalten, und neue Leistungen bekommen keine
+- Eine CSV ohne die Spalten [Platzierung], [Abschnittslänge (km)] und [Offiziell] (früher exportiert) kann ebenfalls gelesen werden. Dann bleiben Platz, Strecke und Offiziell bearbeiteter Leistungen erhalten; neue Leistungen bekommen keinen Platz und keine Strecke, und Offiziell wird wie in der App gesetzt (inoffiziell, wenn in einer Disziplin mit Windmessung der Wind leer ist)
 - **Per CSV können keine Disziplinen hinzugefügt werden.** Eine Zeile mit unbekannter Disziplin passt nicht. Füge sie zuerst in der App hinzu ([Kapitel 6](#6-eigene-disziplinen)). Mitglieder können in der Mitglieder-CSV hinzugefügt werden
 - Zeilen desselben Wettkampfs (gleicher Name und Startdatum) müssen dasselbe Enddatum, denselben Ort und dieselbe Art haben (sonst passen sie nicht). Ändere sie alle zusammen, dann wird der Wettkampf aktualisiert
 - Ein Wettkampf ohne verbleibende Leistungen wird nicht gelöscht (lösche ihn in der Wettkampfliste in [Kapitel 5](#5-die-wettkampfliste))
@@ -430,14 +438,14 @@ Es gibt zwei Tarife: **Free** und **Standard**.
 - Tippst du auf etwas, das Free nicht kann, erscheint, dass du dafür Standard brauchst. **Bei einem von jemand anderem erstellten Team wird abgelehnt, ohne nach dem Team-Admin-Passwort zu fragen**
 - „Ein selbst erstelltes Team“ ist ein Team, das das Du des Profils erstellt hat (es bleibt deins, auch wenn du es per Gerätesicherung auf ein neues Gerät überträgst). Nachdem du Team-Daten verteilt hast, ist es auf den Geräten der Empfänger „ein von jemand anderem erstelltes Team“
 - **Der bezahlte Tarif (Standard) ermöglicht dem Admin, Team-Daten weiterzugeben.** Hat ein Admin im Team Standard, kann das Team verwaltet werden
-- Wie du Standard erhältst (Kauf), wird bereitgestellt, wenn die App im Store veröffentlicht wird
+- **Derzeit können alle die Funktionen von Standard nutzen** (es gibt weder Käufe noch Werbung; [Tarif] in [Einstellungen] zeigt Standard)
 
 ### Gerätesicherung / neues Handy
 {: id="gerätesicherung--neues-handy"}
 
 <img src="images/44-personal-data.png" width="260" alt="Gerätesicherung / neues Handy"> <img src="images/45-personal-import-confirm.png" width="260" alt="Aus der Sicherung wiederherstellen?">
 
-**Beim Gerätewechsel überträgt dies alle Daten dieses Geräts auf das neue.** Enthalten sind deine Leistungen, Wettkämpfe, eigenen Disziplinen und dein Profil, **alle Teams auf dem Gerät** (sowohl selbst erstellte als auch erhaltene), deine registrierten Namen in Teams, das Mitglied, das du bist, die Reihenfolge der Disziplinen und die Einstellung [Rückgängig-Schritte]. Auf dem neuen Gerät **bleibst du Admin** der Teams, in denen du Admin bist (selbst erstellte Teams kannst du auch bei Free bearbeiten).
+**Beim Gerätewechsel überträgt dies alle Daten dieses Geräts auf das neue.** Enthalten sind deine Leistungen, Wettkämpfe, eigenen Disziplinen und dein Profil, **alle Teams auf dem Gerät** (sowohl selbst erstellte als auch erhaltene), deine registrierten Namen in Teams, das Mitglied, das du bist (auch Mitglieder, die du mit [Dieses Mitglied bin nicht ich] gelöst hast), die Designfarben, die Reihenfolge der Teams, die Reihenfolge der Disziplinen und die Einstellung [Rückgängig-Schritte]. Die Sprache der Anzeige ist nicht enthalten (das neue Gerät folgt seiner eigenen Sprache). Auf dem neuen Gerät **bleibst du Admin** der Teams, in denen du Admin bist (selbst erstellte Teams kannst du auch bei Free bearbeiten).
 
 1. Gehe auf dem alten Gerät zu [Einstellungen] → [Gerätesicherung / neues Handy] → [Sicherung erstellen und senden]. Gib zweimal ein Passwort ein (mindestens 4 Zeichen) und tippe auf [Senden]; der Teilen-Bildschirm des Handys öffnet sich (die Datei heißt `Sicherung <Name>.tafbackup`). **Sende sie an dich selbst, zum Beispiel per E-Mail** (sie enthält auch Namen und Geburtsdaten der Mitglieder; sende sie also an niemand anderen)
 2. Gib auf dem neuen Gerät zuerst dein Profil ein, gehe dann zu [Einstellungen] → [Gerätesicherung / neues Handy] → [Aus Sicherung wiederherstellen], wähle die erhaltene Datei und gib das Passwort ein
@@ -447,6 +455,7 @@ Es gibt zwei Tarife: **Free** und **Standard**.
 - Eine Kopie deiner persönlichen Daten von vor dem Import wird aufbewahrt, und du kannst mit [Zu den vorherigen persönlichen Daten zurückkehren] dorthin zurück
 - Eine Datei mit Unlesbarem oder eine von einer neueren App-Version erstellte Datei zeigt „Import nicht möglich“ mit dem Grund, und nichts ändert sich
 - Auch bei Free möglich (du sendest sie an dich selbst; das zählt nicht als Weitergabe eines Teams)
+- **Unter Android kommen die Daten auch über die Google-Sicherung zurück**: Ist die Sicherung in den Geräteeinstellungen eingeschaltet, kommen Leistungen, Teams und Einstellungen automatisch zurück, wenn du die App neu installierst oder ein neues Gerät mit demselben Google-Konto einrichtest (der Verlauf für Rückgängig/Wiederholen und die persönlichen Daten vor einem Import kommen nicht zurück). Wann gesichert wird, bestimmt das Gerät; um sicher umzuziehen, sende die Datei mit den Schritten oben
 
 ---
 
@@ -525,7 +534,7 @@ Bildschirme, die Admins und Mitglieder gleichermaßen nutzen.
 - Der Kreis links in einer Zeile ist die **Designfarbe** des Teams (siehe unten „Designfarbe“)
 - **Teams, in denen du Admin bist, tragen die Markierung „Admin“** ([Kapitel 11 „Admins wählen“](#admins-wählen)). Wurdest du zum Admin gewählt, hast aber Free, wird blass angezeigt, dass Standard nötig ist
 - „Registrierter Name“ unter der Zeile ist **dein Name in diesem Team** ([Kapitel 12 „Registrierter Name“](#registrierter-name)). Hast du keinen festgelegt, ist es dein Profilname
-- Das Menü (︙) rechts in einer Zeile hat nur [Meine Leistungen senden] und [Team-Daten importieren], die Mitglieder oft nutzen (sie sind auch in den Team-Einstellungen). Der Import von hier aus **nimmt nur die Daten dieses Teams an** (eine Datei für ein anderes Team zeigt „Import nicht möglich“). **Bist du in diesem Team noch nicht registriert, steht dort [Beitrittsanfrage] statt [Meine Leistungen senden]** ([Kapitel 12 „Beitrittsanfrage“](#beitrittsanfrage)).
+- Das Menü (︙) rechts in einer Zeile hat nur [Meine Leistungen senden] und [Team-Daten importieren], die Mitglieder oft nutzen (sie sind auch unter [Leistungen senden & empfangen]). Der Import von hier aus **nimmt nur die Daten dieses Teams an** (eine Datei für ein anderes Team zeigt „Import nicht möglich“). **Bist du in diesem Team noch nicht registriert, steht dort [Beitrittsanfrage] statt [Meine Leistungen senden]** ([Kapitel 12 „Beitrittsanfrage“](#beitrittsanfrage)).
 - „︙“ oben rechts enthält [Meine Leistungen senden] und [Neu ordnen]. **Bist du noch in keinem Team registriert, steht dort [Beitrittsanfrage]** (auch ohne erhaltene Team-Daten möglich)
 
 <img src="images/69-teams-more.png" width="260" alt="Das Menü der Teamliste"> <img src="images/61-team-add.png" width="260" alt="Das Menü von [＋]">
@@ -541,7 +550,7 @@ Tippe unten rechts auf [＋] und wähle:
 
 <img src="images/62-team-reorder.png" width="260" alt="Teams neu anordnen">
 
-„︙“ oben rechts → [Neu anordnen] wechselt in den Modus zum Umordnen. Ziehe den Griff (＝) rechts in einer Zeile; die neue Reihenfolge bleibt erhalten. Beende mit [Fertig] oben rechts.
+„︙“ oben rechts → [Neu anordnen] wechselt in den Modus zum Umordnen. Ziehe den Griff (＝) rechts in einer Zeile; die neue Reihenfolge bleibt erhalten. Beende mit [Fertig] oben rechts. Im Modus zum Umordnen werden [＋] unten rechts und die Zeilenmenüs nicht angezeigt.
 
 - **Dies ist eine Einstellung nur für dieses Gerät**. Sie wird mit der Gerätesicherung übertragen
 
@@ -556,11 +565,27 @@ Die Leiste unten bleibt auf dem Teambildschirm ([Team-Leistungen] ist hervorgeho
 
 **Oben rechts gibt es nur ein „︙“**; tippe darauf, um Folgendes zu sehen:
 
+- [Rückgängig] [Wiederholen]: die letzte Aktion rückgängig machen oder wiederholen. Für Admins nur im Bearbeitungsmodus ([Kapitel 13 „Rückgängig und Wiederholen im Team“](#rückgängig-und-wiederholen-im-team))
 - [Bearbeitungsmodus] ([Zurück zur Ansicht] im Bearbeitungsmodus): [Kapitel 11 „Bearbeitungsmodus“](#bearbeitungsmodus)
 - [Bestenliste]: siehe unten „Bestenliste“
+- [Leistungen senden & empfangen]: siehe unten „Leistungen senden & empfangen“
 - [Team-Einstellungen]: siehe unten „Team-Einstellungen“
 
 **Zunächst ist er nur zum Ansehen**: Es gibt kein [＋] zum Hinzufügen von Leistungen, und das Tippen auf eine Zeile öffnet keine Bearbeitung. Auch Mitglieder und Wettkämpfe sind nur zum Ansehen. **Persönliche Bestleistungen gibt es nur auf den persönlichen Bildschirmen** ([Kapitel 4](#4-persönliche-bestleistungen); auf dem Teambildschirm werden sie nicht gezeigt).
+
+### Leistungen senden & empfangen
+{: id="leistungen-senden--empfangen"}
+
+<img src="images/78-record-transfer.png" width="260" alt="Leistungen senden & empfangen"> <img src="images/79-record-transfer-edit.png" width="260" alt="Leistungen senden & empfangen (Bearbeitungsmodus)">
+
+Öffne ihn mit „︙“ oben rechts auf dem Teambildschirm → [Leistungen senden & empfangen]. Hier stehen die Einträge für den Austausch von Dateien mit dem Team.
+
+| Gruppe | Einträge | Sichtbar | Passwort |
+|---|---|---|---|
+| Mitglieder | [Meine Leistungen senden](#meine-leistungen-senden) (bis du registriert bist: [Beitrittsanfrage](#beitrittsanfrage)), [Team-Daten importieren](#team-daten-importieren) | Immer | Nicht nötig |
+| Admin | [Leistungen von Mitgliedern empfangen](#leistungen-von-mitgliedern-empfangen), [Team-Daten verteilen](#team-daten-verteilen) | **Im Bearbeitungsmodus** | Bereits im Bearbeitungsmodus geprüft |
+
+- [Team-Daten importieren] schließt nach der Bestätigung den Teambildschirm und wird in der Teamliste ausgeführt. Währenddessen wird „Wird importiert…“ angezeigt (bis zum Ende ist nichts anderes möglich)
 
 ### Team-Einstellungen
 {: id="team-einstellungen"}
@@ -571,15 +596,15 @@ Die Leiste unten bleibt auf dem Teambildschirm ([Team-Leistungen] ist hervorgeho
 
 | Gruppe | Einträge | Sichtbar | Passwort |
 |---|---|---|---|
-| Allgemein | [Mitglieder](#mitglieder), [Wettkämpfe](#5-die-wettkampfliste), [Eigene Disziplinen](#team-disziplinen), [Designfarbe](#designfarbe) | Immer (Hinzufügen, Bearbeiten und Löschen von Mitgliedern, Wettkämpfen und Disziplinen braucht den Bearbeitungsmodus) | Nicht nötig |
-| Leistungen teilen | [Team-Daten importieren](#team-daten-importieren), [Meine Leistungen senden](#meine-leistungen-senden) (bis du registriert bist: [Beitrittsanfrage](#beitrittsanfrage)), [Registrierter Name](#registrierter-name), [Dieses Mitglied bin nicht ich](#das-mitglied-das-du-bist) (wenn verknüpft; für Admins nicht sichtbar) | Immer | Nicht nötig |
-| Bearbeitungsmodus | [Leistungen von Mitgliedern empfangen](#leistungen-von-mitgliedern-empfangen), [Team-Daten verteilen](#team-daten-verteilen), [Team umbenennen](#team-umbenennen), [Am PC bearbeiten (CSV)](#7-am-pc-bearbeiten-csv) | **Im Bearbeitungsmodus** | Bereits im Bearbeitungsmodus geprüft |
-| Admin | [Team-Admin-Passwort ändern](#team-admin-passwort-ändern) | **Admins** (auch außerhalb des Bearbeitungsmodus) | Das aktuelle Passwort ist nicht nötig |
-| Team-Daten auf diesem Gerät | [Team löschen](#team-löschen) | Immer | **Admins geben das Team-Admin-Passwort ein**. Andere bestätigen nur |
+| Allgemein | Teamname (im Bearbeitungsmodus antippen für [Team umbenennen](#team-umbenennen)), [Registrierter Name](#registrierter-name), [Dieses Mitglied bin nicht ich](#das-mitglied-das-du-bist) (wenn verknüpft; für Admins nicht sichtbar), [Designfarbe](#designfarbe) | Immer | Nicht nötig |
+| Team-Daten | [Mitglieder](#mitglieder), [Wettkämpfe](#5-die-wettkampfliste), [Eigene Disziplinen](#team-disziplinen) | Immer (Hinzufügen, Bearbeiten und Löschen braucht den Bearbeitungsmodus) | Nicht nötig |
+| Team-Daten | [Am PC bearbeiten (CSV)](#7-am-pc-bearbeiten-csv) | **Im Bearbeitungsmodus** | Bereits im Bearbeitungsmodus geprüft |
+| Team-Daten | [Team-Admin-Passwort ändern](#team-admin-passwort-ändern) | **Admins** (auch außerhalb des Bearbeitungsmodus) | Das aktuelle Passwort ist nicht nötig |
+| Team-Daten | [Team löschen](#team-löschen) (wenn du kein Admin bist: [Team verlassen]) | Immer | **Admins geben das Team-Admin-Passwort ein**. Andere bestätigen nur |
 
 - Ein in den Einstellungen geänderter Name oder eine geänderte Designfarbe erscheint sofort auf dem Teambildschirm
-- Wurdest du zum Admin gewählt, hast aber Free, steht im Abschnitt „Admin“, dass du zum Admin gemacht wurdest, bei Free aber nicht als Admin handeln kannst (außer bei selbst erstellten Teams), und dass du dafür Standard brauchst
-- [Team-Daten importieren] und [Team löschen] schließen nach der Bestätigung den Teambildschirm und werden in der Teamliste ausgeführt. Währenddessen wird „Wird importiert…“ oder „Wird gelöscht…“ angezeigt (bis zum Ende ist nichts anderes möglich)
+- Wurdest du zum Admin gewählt, hast aber Free, steht an der Stelle von [Team-Admin-Passwort ändern], dass du zum Admin gemacht wurdest, bei Free aber nicht als Admin handeln kannst (außer bei selbst erstellten Teams), und dass du dafür Standard brauchst
+- [Team löschen] ([Team verlassen]) schließt nach der Bestätigung den Teambildschirm und wird in der Teamliste ausgeführt. Währenddessen wird „Wird gelöscht…“ (beim Verlassen „Wird verlassen…“) angezeigt, am Ende „„Teamname“ gelöscht“ („„Teamname“ verlassen“) (bis zum Ende ist nichts anderes möglich)
 
 ### Designfarbe
 {: id="designfarbe"}
@@ -598,7 +623,7 @@ Mit [Automatisch] werden die Farben in der Reihenfolge vergeben, in der die Team
 <img src="images/24-team-ranking.png" width="260" alt="Bestenliste des Teams"> <img src="images/25-ranking-events.png" width="260" alt="Disziplinen wählen">
 
 „︙“ oben rechts auf dem Teambildschirm → [Bestenliste]. Jeder kann sie öffnen (kein Passwort nötig). Für jede Disziplin und jedes Geschlecht wird **die beste Leistung jedes Mitglieds** aufgeführt, die beste zuerst.
-**Nur Leistungen aus den offiziellen Wettkämpfen des Teams** zählen (Leistungen mit zu viel Rückenwind und ohne Windangabe sind ausgeschlossen; Hand- und elektronische Zeitnahme sind getrennt — wie in [Kapitel 4](#4-persönliche-bestleistungen)).
+**Nur offizielle Leistungen des Teams** zählen (Leistungen mit zu viel Rückenwind und mit ausgeschaltetem [Offiziell] fehlen; Leistungen ohne Windangabe zählen nur, wenn [Offiziell] an ist; Hand- und elektronische Zeitnahme getrennt — wie in [Kapitel 4](#4-persönliche-bestleistungen)).
 
 - [Disziplin]: Tippe darauf, um einen Auswahlbildschirm zu öffnen. **[Alle Disziplinen] ist voreingestellt**; entferne das Häkchen, um **beliebig viele** Disziplinen zu wählen (solange [Alle Disziplinen] angehakt ist, lassen sich keine anderen wählen).
   Entferne oben das Häkchen bei [Lauf], [Technik] oder [Mehrkampf], um Disziplinen dieser Gruppe in der Liste auszublenden (gewählte Disziplinen bleiben gewählt)
@@ -700,11 +725,11 @@ Tippe im Bearbeitungsmodus unten rechts auf [＋] (oder auf [＋] in einer Wettk
 
 <img src="images/40-merge-member.png" width="260" alt="Absender und Mitglied"> <img src="images/41-merge-records.png" width="260" alt="Leistungen prüfen">
 
-Im Bearbeitungsmodus [Leistungen von Mitgliedern empfangen] in den Team-Einstellungen. Wähle die von einem Mitglied gesendete Datei (`.tafrec`; [Kapitel 12 „Meine Leistungen senden“](#meine-leistungen-senden)), und es öffnet sich ein Bildschirm, um **die Leistungen einzeln zu prüfen**, bevor sie den Team-Leistungen hinzugefügt werden.
+Im Bearbeitungsmodus [Leistungen von Mitgliedern empfangen] unter [Leistungen senden & empfangen]. Wähle die von einem Mitglied gesendete Datei (`.tafrec`; [Kapitel 12 „Meine Leistungen senden“](#meine-leistungen-senden)), und es öffnet sich ein Bildschirm, um **die Leistungen einzeln zu prüfen**, bevor sie den Team-Leistungen hinzugefügt werden.
 
 <img src="images/71-merge-join-request.png" width="260" alt="Beitrittsanfrage">
 
-Ist die Datei eine **Beitrittsanfrage**, steht oben „Beitrittsanfrage“. Lege fest, welches Mitglied es ist („Absender“ unten), und tippe **ohne Leistungen zu markieren auf [Als Mitglied registrieren]**, um es als Mitglied zu registrieren (mitgeschickte Leistungen kannst du markieren und gleich hinzufügen). Verteile danach die Team-Daten ([Team-Daten verteilen](#team-daten-verteilen)).
+Ist die Datei eine **Beitrittsanfrage**, steht oben „Beitrittsanfrage“. Lege fest, welches Mitglied es ist („Absender“ unten), und tippe auf **[Als Mitglied registrieren]**, um es als Mitglied zu registrieren. Mitgeschickte Leistungen sind **von Anfang an angehakt und werden mit aufgenommen** (nur registrieren: Haken entfernen und [Als Mitglied registrieren] tippen). Verteile danach die Team-Daten ([Team-Daten verteilen](#team-daten-verteilen)).
 
 - **Absender**: Name, Geschlecht und Geburtsdatum. Entscheide, **wessen Leistungen das sind**
   - Bei einem Mitglied, dessen Leistungen du schon einmal übernommen hast (oder das deine weitergegebenen Team-Daten erhalten hat), **wird es automatisch entschieden** (über die Mitglieds-ID zugeordnet; dieselbe Person, auch wenn sich der Name geändert hat)
@@ -716,9 +741,11 @@ Ist die Datei eine **Beitrittsanfrage**, steht oben „Beitrittsanfrage“. Lege
   - Weicht der Name des gewählten Mitglieds vom gesendeten Namen ab, wähle **den in den Team-Leistungen gezeigten Namen**: den registrierten oder den gesendeten Namen
   - Passt niemand, nutze [Als Mitglied hinzufügen] (wird mit gesendetem Namen, Geschlecht und Geburtsdatum hinzugefügt)
 - **Wettkämpfe**: werden mit dem Team-Wettkampf gleichen Namens und gleicher Daten zusammengeführt oder, falls keiner existiert, als offizieller Wettkampf hinzugefügt. **Überschneidet sich ein Wettkampf auch nur um einen Tag** (auch mit anderem Namen oder anderen Daten), kannst du wählen, sie dort zusammenzuführen
-- **Leistungen**: Hake die Leistungen an, die dem Team hinzugefügt werden (zu Beginn ist keine angehakt; es gibt auch [Alle auswählen])
+- **Leistungen**: Hake die Leistungen an, die dem Team hinzugefügt werden (**zu Beginn sind alle aufnehmbaren Leistungen angehakt**; es gibt auch [Alle abwählen] und [Alle auswählen])
+  - Wurden Leistungen gesendet, aber keine ist angehakt, erscheint ein Hinweis (auch bei der Bestätigung von [Als Mitglied registrieren])
   - **Leistungen, die schon im Team sind** (gleiches Mitglied, Disziplin, Wettkampf, Runde, Leistung, Wind und Zeitnahme), und **Leistungen in Disziplinen, die das Team nicht hat**, zeigen den Grund und lassen sich nicht wählen
   - Gibt es einen **Nachweis**, öffnet [Quelle öffnen (Ziel)] den Browser (**du siehst vor dem Tippen, wohin es geht**; geöffnet werden nur http und https), und das Tippen auf ein Foto zeigt es groß. **Nachweise werden nicht in den Team-Leistungen aufbewahrt**
+- **[Ins Team aufnehmen] lässt sich erst tippen, wenn du bis unten gescrollt und die Leistungen geprüft hast** (auf der Schaltfläche steht „Bis unten prüfen“). Passt alles auf den Bildschirm, geht es sofort
 - Mit [Ins Team aufnehmen] prüfst du die hinzuzufügenden Mitglieder, die zu ändernden Namen, die hinzuzufügenden Wettkämpfe und die Anzahl der Leistungen, bevor sie hinzugefügt werden
 - Eine Datei für ein anderes Team, eine Datei, die keine Mitgliederleistungen enthält, oder **eine manipulierte Datei** (eine Quelle, die nicht http oder https ist, mehr als 5 Fotos oder Fotos über 10 MB) zeigt „Import nicht möglich“ mit dem Grund
 - Konnte nicht hinzugefügt werden (etwa weil ein Mitglied gelöscht wurde, während der Bildschirm offen war), meldet eine Nachricht, dass es nicht dem Team hinzugefügt werden konnte. Das Team ändert sich nicht
@@ -731,7 +758,7 @@ Ist die Datei eine **Beitrittsanfrage**, steht oben „Beitrittsanfrage“. Lege
 
 Gibt die gesammelten Team-Daten (Mitglieder, Wettkämpfe, Leistungen und Team-Disziplinen) an die Mitglieder weiter.
 
-- Im Bearbeitungsmodus [Team-Daten verteilen] in den Team-Einstellungen (**nur Standard**; [Kapitel 8 „Tarif“](#tarif)). Gib zweimal ein **Verteilungspasswort** ein (das Passwort, mit dem Mitglieder die Datei öffnen; mindestens 4 Zeichen) und tippe auf [Verteilen]; der Teilen-Bildschirm des Handys öffnet sich (die Datei heißt `<Teamname>.tafteam`)
+- Im Bearbeitungsmodus [Team-Daten verteilen] unter [Leistungen senden & empfangen] (**nur Standard**; [Kapitel 8 „Tarif“](#tarif)). Gib zweimal ein **Verteilungspasswort** ein (das Passwort, mit dem Mitglieder die Datei öffnen; mindestens 4 Zeichen) und tippe auf [Verteilen]; der Teilen-Bildschirm des Handys öffnet sich (die Datei heißt `<Teamname>.tafteam`)
 - Die Datei ist mit dem Verteilungspasswort verschlüsselt; wer es nicht kennt, kann sie nicht lesen
 - Das Verteilungspasswort ist **für Mitglieder**. Wähle es anders als das Team-Admin-Passwort (wären sie gleich, könnten Mitglieder den Bearbeitungsmodus starten). **Teile es auf anderem Weg als die Datei mit (zum Beispiel persönlich)**
 - **Sie enthält Namen und Geburtsdaten der Mitglieder; sende sie also nur innerhalb des Teams**
@@ -742,7 +769,7 @@ Gibt die gesammelten Team-Daten (Mitglieder, Wettkämpfe, Leistungen und Team-Di
 
 <img src="images/14-team-rename.png" width="260" alt="Team umbenennen">
 
-Im Bearbeitungsmodus [Team umbenennen] in den Team-Einstellungen. Gib den neuen Teamnamen ein und tippe auf [Ändern] (das Passwort wurde beim Starten des Bearbeitungsmodus geprüft und wird nicht erneut abgefragt).
+Tippe im Bearbeitungsmodus oben in den Team-Einstellungen auf den Teamnamen (beim reinen Ansehen wird der Name nur angezeigt und lässt sich nicht antippen). Gib den neuen Teamnamen ein und tippe auf [Ändern] (das Passwort wurde beim Starten des Bearbeitungsmodus geprüft und wird nicht erneut abgefragt).
 
 ### Team-Admin-Passwort ändern
 {: id="team-admin-passwort-ändern"}
@@ -765,7 +792,7 @@ In der Reihenfolge, in der ein Mitglied sie nutzt: von der Beitrittsanfrage übe
 
 **Um einem Team beizutreten, sende zuerst eine [Beitrittsanfrage].** Name, Geschlecht und Geburtsdatum gehen an den Admin, der dich als Mitglied registriert ([Kapitel 11 „Leistungen von Mitgliedern empfangen“](#leistungen-von-mitgliedern-empfangen)). **Das geht auch ganz ohne Leistungen**, sodass auch Trainer und andere ohne Leistungen so Mitglied werden können.
 
-- Öffne sie über [Beitrittsanfrage] in „︙“ oben rechts in der Teamliste (hast du die Team-Daten schon, auch über das Menü einer Zeile oder die Team-Einstellungen). Wähle [An Team senden] (**hast du die Team-Daten noch nicht erhalten**, „Ein Team, dessen Daten du noch nicht erhalten hast“)
+- Öffne sie über [Beitrittsanfrage] in „︙“ oben rechts in der Teamliste (hast du die Team-Daten schon, auch über das Menü einer Zeile oder [Leistungen senden & empfangen]). Wähle [An Team senden] (**hast du die Team-Daten noch nicht erhalten**, „Ein Team, dessen Daten du noch nicht erhalten hast“)
 - Hast du Leistungen zu senden, kannst du sie wie bei [Meine Leistungen senden](#meine-leistungen-senden) auswählen und mitschicken. Sonst sende sie ohne Markierung
 - [Anfrage senden] öffnet den Teilen-Bildschirm des Handys. Sende sie an den Admin
 - **Wenn du die Team-Daten importierst, in denen dich der Admin registriert und die er verteilt hat, wirst du mit diesem Mitglied verknüpft ([Das Mitglied, das du bist](#das-mitglied-das-du-bist)) und aus [Beitrittsanfrage] wird [Meine Leistungen senden].** Bis dahin bleibt es [Beitrittsanfrage] (du darfst sie erneut senden)
@@ -775,7 +802,7 @@ In der Reihenfolge, in der ein Mitglied sie nutzt: von der Beitrittsanfrage übe
 
 <img src="images/36-team-open.png" width="260" alt="Verteilungspasswort"> <img src="images/34-team-import.png" width="260" alt="Dieses Team auf dem Gerät überschreiben?">
 
-Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (auch über das Menü einer Zeile oder die Team-Einstellungen) die Datei vom Admin (`.tafteam`) und gib das **Verteilungspasswort** ein (ist es falsch, meldet eine Nachricht das).
+Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (auch über das Menü einer Zeile oder [Leistungen senden & empfangen]) die Datei vom Admin (`.tafteam`) und gib das **Verteilungspasswort** ein (ist es falsch, meldet eine Nachricht das).
 
 - Bei einem Team, das noch nicht auf dem Gerät ist, erscheint „Dieses Team importieren?“. [Importieren] fügt es der Liste hinzu
 - **Ist dasselbe Team schon vorhanden, erscheint „Dieses Team auf dem Gerät überschreiben?“ mit der Anzahl der Mitglieder und Leistungen jetzt und in den erhaltenen Daten.** [Überschreiben] ersetzt das Team auf dem Gerät durch die erhaltenen Daten (zum vorherigen Stand kommst du im Teambildschirm über „︙“ → [Rückgängig] zurück, [Kapitel 13](#rückgängig-und-wiederholen-im-team); deine eigenen Leistungen ändern sich nicht). Prüfe die Zahlen, damit du nicht mit älteren Daten überschreibst
@@ -792,8 +819,8 @@ Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (a
 **Enthalten die Team-Daten Leistungen von dir, die nicht in deinen persönlichen Leistungen sind, erscheint nach dem Import „Deine Leistungen importieren?“.** Es zeigt auch, wessen Leistungen es sind (Name, Geschlecht, Geburtsdatum). Entferne das Häkchen bei Leistungen, die du nicht willst, und tippe auf [N Leistungen importieren] (zu Beginn sind alle angehakt). Gibt es keine, erscheint nichts.
 
 - **Ist dieses Mitglied nicht du, tippe auf [Dieses Mitglied bin nicht ich]** (siehe unten „Das Mitglied, das du bist“)
-- Deine Leistungen sind die Leistungen **des Mitglieds, das du bist**, sowie Staffel- und Ekiden-Leistungen, bei denen dieses Mitglied gelaufen ist (als deine Position oder dein Abschnitt zu deinen persönlichen Leistungen hinzugefügt)
-- Ergebnisse ohne Leistung (DNS usw.) werden nicht gezeigt. Der Platz in einem Finale wird mit übernommen
+- Deine Leistungen sind die Leistungen **des Mitglieds, das du bist**, und die Ekiden-Leistungen, bei denen dieses Mitglied gelaufen ist (in deinen persönlichen Leistungen als dein Abschnitt). **Staffel-Leistungen werden nicht gezeigt** (deine persönlichen Staffel-Leistungen sind deine Splitzeiten und unterscheiden sich von den Staffel-Leistungen des Teams)
+- Ergebnisse ohne Leistung (DNS usw.) werden nicht gezeigt. Der Platz in einem Finale wird mit übernommen [Offiziell] wird auch übernommen.
 - Leistungen, die du schon hast, werden nicht gezeigt. Ob es dieselbe Leistung ist, wird über **Wettkampfdatum, Disziplin und Leistung** entschieden (überschneiden sich die Wettkampfzeiträume auch nur um einen Tag und sind Disziplin und Leistung gleich, ist es dieselbe Leistung; die Wettkampfnamen dürfen sich unterscheiden)
 - Wohin sie kommen: Haben deine persönlichen Leistungen einen **offiziellen** Wettkampf mit sich überschneidendem Zeitraum (nicht Training oder inoffizielle, damit die Leistungen nicht aus deinen persönlichen Bestleistungen fallen), kommen sie in **diesen Wettkampf (mit deinem eigenen Namen dafür)**. Sonst wird deinen persönlichen Leistungen ein Wettkampf mit Namen und Daten des Team-Wettkampfs hinzugefügt
 - Werden deine persönlichen Leistungen gerade am PC bearbeitet ([Kapitel 7](#wird-am-pc-bearbeitet)), werden sie nicht importiert (lies die CSV wieder ein und importiere dann die Team-Daten erneut, um es zu sehen)
@@ -807,7 +834,7 @@ Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (a
 - Hast du noch weder eine Beitrittsanfrage noch Leistungen gesendet, wirst du nicht verknüpft (importieren kannst du trotzdem)
 - **Hat der Admin dich mit jemand anderem verknüpft (etwa einem Mitglied gleichen Namens)**:
   - Bemerkt es der Admin, wählt er mit [Anderes Mitglied wählen] neu und gibt die Team-Daten erneut weiter; **beim Import wirst du automatisch mit dem richtigen Mitglied neu verknüpft** (du musst nichts tun)
-  - Bemerkst du es, tippe auf [Dieses Mitglied bin nicht ich]. Es befindet sich unter „Leistungen teilen“ in den Team-Einstellungen (neben Name, Geschlecht und Geburtsdatum des verknüpften Mitglieds) und in „Deine Leistungen importieren?“ oben. Die Verknüpfung wird gelöst, und beim nächsten Import wirst du nicht mit diesem Mitglied verknüpft. **Sag dem Team-Admin Bescheid**, damit er deine Leistungen erneut übernimmt
+  - Bemerkst du es, tippe auf [Dieses Mitglied bin nicht ich]. Es befindet sich unter „Allgemein“ in den Team-Einstellungen (neben Name, Geschlecht und Geburtsdatum des verknüpften Mitglieds) und in „Deine Leistungen importieren?“ oben. Die Verknüpfung wird gelöst, und beim nächsten Import wirst du nicht mit diesem Mitglied verknüpft. **Sag dem Team-Admin Bescheid**, damit er deine Leistungen erneut übernimmt
   - Beim Tippen wirst du gebeten, das Lösen der Verknüpfung mit diesem Mitglied zu bestätigen (versehentlich getippt, lässt es sich nicht rückgängig machen). Um sie nach dem Lösen wiederherzustellen, lösche das Team und importiere es erneut
   - [Dieses Mitglied bin nicht ich] ist **für Admins nicht sichtbar** (sie entscheiden über die Verknüpfungen)
 
@@ -826,13 +853,13 @@ Lass das Feld leer und tippe auf [Übernehmen], um zu deinem Profilnamen zurück
 
 Sendet deine Leistungen an den Team-Admin. Der Admin prüft sie und fügt sie den Team-Leistungen hinzu ([Kapitel 11 „Leistungen von Mitgliedern empfangen“](#leistungen-von-mitgliedern-empfangen)). **Bis du als Mitglied registriert bist, steht hier [Beitrittsanfrage]** ([Beitrittsanfrage](#beitrittsanfrage)).
 
-- Öffne es mit [Meine Leistungen senden] unter „︙“ oben rechts in der Teamliste, im Menü einer Zeile oder in den Team-Einstellungen. Wähle [An Team senden] (**hast du die Team-Daten noch nicht erhalten**, „Ein Team, dessen Daten du noch nicht erhalten hast“)
+- Öffne es mit [Meine Leistungen senden] unter „︙“ oben rechts in der Teamliste, im Menü einer Zeile oder unter [Leistungen senden & empfangen]. Wähle [An Team senden] (**hast du die Team-Daten noch nicht erhalten**, „Ein Team, dessen Daten du noch nicht erhalten hast“)
 - **Der gesendete Name** ist dein registrierter Name in diesem Team (oder dein Profilname, wenn du keinen festgelegt hast). Geschlecht und Geburtsdatum werden mitgesendet
   - **Bist du mit dem Mitglied, das du bist, verknüpft, werden Name, Geschlecht und Geburtsdatum nicht gesendet** („Senden mit deiner Mitglieds-ID“ wird angezeigt)
 - Wähle **[Von] – [Bis]** (Monate), und die Leistungen der Wettkämpfe, die in diesem Zeitraum beginnen, werden **nach Wettkampf** aufgeführt. Zu Beginn ist es **die aktuelle Saison** (April bis zu diesem Monat)
 - **Nur sendbare Leistungen werden aufgeführt, und zu Beginn sind alle angehakt**. Entferne das Häkchen bei Leistungen, die du nicht senden willst. Das Häkchen in einer Wettkampfüberschrift hakt alle Leistungen dieses Wettkampfs ab oder an
   - **Leistungen, die schon im Team sind, werden nicht aufgeführt** (wenn die erhaltenen Team-Daten schon dieselbe Leistung wie deine haben; die Anzahl steht unten unter „Nicht gesendete Leistungen“)
-  - Gesendet werden nur **Leistungen in Einzeldisziplinen bei offiziellen Wettkämpfen** (Team-Leistungen sind nur offiziell)
+  - Gesendet werden nur **Leistungen in Einzeldisziplinen bei offiziellen Wettkämpfen** (Team-Leistungen sind nur offiziell) **Leistungen mit ausgeschaltetem [Offiziell] werden auch nicht gesendet** (eine Leistung ohne Wind mit eingeschaltetem [Offiziell] ist auch im Team offiziell).
   - **Staffel- und Ekiden-Leistungen werden nicht gesendet** (Staffeln und Ekiden des Teams trägt der Admin ein)
   - **Ergebnisse ohne Leistung (DNS usw.) werden nicht gesendet**. Von den Platzierungen wird **nur der Platz im Finale** mitgesendet
   - **Leistungen in Disziplinen, die das Team nicht hat, werden nicht gesendet**. Leistungen in deiner eigenen Disziplin werden als Team-Disziplin gesendet, wenn du sie verknüpft hast ([Kapitel 6](#team-disziplinen-verknüpfen))
@@ -866,7 +893,7 @@ Wenn du ein Team löschst, wird der Stand vor dem Löschen auf diesem Gerät auf
 
 <img src="images/15-team-delete.png" width="260" alt="Team löschen">
 
-[Team löschen] in den Team-Einstellungen. **Alle Mitglieder und Leistungen des Teams auf diesem Gerät werden gelöscht** (der Stand vor dem Löschen wird aufbewahrt und lässt sich mit [Gelöschtes Team wiederherstellen](#gelöschtes-team-wiederherstellen) zurückholen).
+[Team löschen] in den Team-Einstellungen ([Team verlassen], wenn du kein Admin bist). **Alle Mitglieder und Leistungen des Teams auf diesem Gerät werden gelöscht** (der Stand vor dem Löschen wird aufbewahrt und lässt sich mit [Gelöschtes Team wiederherstellen](#gelöschtes-team-wiederherstellen) zurückholen).
 
 - **Admins geben das Team-Admin-Passwort ein und tippen auf [Löschen]** (um Fehler zu vermeiden)
-- Andere (Mitglieder und Helfer) können es nach einer einfachen Bestätigungsmeldung löschen. Gibt der Admin die Team-Daten erneut weiter, kannst du es wieder importieren
+- Bei anderen (Mitgliedern und Helfern) steht [Team verlassen]; nach der Bestätigung „Dieses Team verlassen?“ tippen sie auf [Verlassen]. Gibt der Admin die Team-Daten erneut weiter, kannst du es wieder importieren

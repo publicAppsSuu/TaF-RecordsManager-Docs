@@ -126,13 +126,18 @@ Chaque fois que vous ajoutez, modifiez ou supprimez une performance, une compét
 Choisissez et saisissez de haut en bas.
 
 1. Choisissez la **compétition** (**obligatoire**). Si elle n’existe pas, ajoutez-la sur place avec [＋] à droite (nom, date de début, date de fin, lieu, type). S’il n’y a encore aucune compétition, toucher le champ de la compétition ouvre aussi l’écran d’ajout. Modifiez la compétition choisie avec le bouton crayon
-2. Choisissez l’**épreuve**. Pour un relais ou un ekiden, choisissez aussi votre position ou votre tronçon (vous ne saisissez pas les autres relayeurs). **Pour un ekiden, la distance du tronçon se place à côté du tronçon** (facultatif : [km] et [m] ; pour 8,107 km, saisissez `8` et `107`)
+2. Choisissez l’**épreuve**. Pour un relais ou un ekiden, choisissez aussi votre position ou votre tronçon (vous ne saisissez pas les autres relayeurs). **Pour un ekiden, la distance du tronçon se place à côté du tronçon** (facultatif : [km] et [m] ; pour 8,107 km, saisissez `8` et `107`) **Pour un relais, saisissez votre [Temps intermédiaire]** (ci-dessous)
 3. Le **tour** (Aucun, Série, 2e tour, 3e tour, Demi-finale, Finale)
 4. **Résultat** : laissez généralement [Performance réalisée]. Si vous n’avez pas pris le départ ou qu’aucune performance n’a été obtenue, choisissez DNS (Non partant), DNF (Abandon), DSQ (Disqualifié) ou NM (Aucune marque). Les champs de performance, de vent et de chronométrage disparaissent et vous pouvez enregistrer tel quel (DNF seulement pour les courses, NM seulement pour les sauts et les lancers). **Les résultats sans performance ne comptent pas pour les records personnels**
 5. La **place** (facultatif). C’est [Classement] quand le tour est une finale, et [Place dans la série] sinon. Il n’apparaît pas pour un résultat sans performance
 6. Saisissez la **performance** dans le champ de chaque unité (`11` [s] `88` [1/100 s], `6` [m] `12` [cm]). Utilisez les touches numériques ou les boutons haut et bas (molette) à droite d’un champ. Les nombres hors limites ne peuvent pas être saisis
 7. Pour une épreuve chronométrée, choisissez le chronométrage électrique ou manuel. Pour une épreuve où le vent est mesuré, saisissez [＋] / [－] et la vitesse du vent (m/s, au dixième)
-8. [Enregistrer] en haut à droite (accessible même clavier ouvert)
+8. **[Officielle]** (seulement pour les performances des compétitions officielles) : activé au départ. **Dans une épreuve où le vent est mesuré, il est désactivé tant que le vent est vide**, et s’active quand vous saisissez le vent. Les performances avec l’interrupteur désactivé ne comptent ni pour les records personnels ni pour le classement de l’équipe, et la liste affiche « Non officielle ». **Si la performance est officielle même sans mesure de vent, activez-le.** Une performance avec un vent favorable trop fort (plus de +2,0 m/s) n’est pas officielle même activé
+9. [Enregistrer] en haut à droite (accessible même clavier ouvert)
+
+<img src="images/80-record-official.png" width="260" alt="[Officielle] (désactivé car le vent est vide)"> <img src="images/81-record-relay-lap.png" width="260" alt="Temps intermédiaire d’un relais">
+
+**Temps intermédiaire d’un relais** : quand vous choisissez un relais, [Temps intermédiaire] apparaît au-dessus des champs de performance, et il n’y a que [s] et [1/100 s]. Saisissez le temps de votre tronçon **en secondes, même au-delà de 60 secondes** (pour 1:02.35, `62` et `35`). La liste l’affiche aussi en secondes avec « Temps intermédiaire ». Les temps intermédiaires sont toujours non officiels et [Officielle] n’est pas affiché (ils apparaissent dans les records personnels seulement avec [Inclure les non officielles])
 
 <img src="images/76-record-ekiden-dnf.png" width="260" alt="Distance du tronçon d’un ekiden, avec sans performance (DNF) choisi">
 
@@ -173,8 +178,8 @@ Ouvrez-les depuis « ︙ » en haut à droite de la liste des performances → [
 - [Rangs affichés] : le nombre de rangs à afficher (1 par défaut)
 - [Inclure les non officielles] (un petit bouton qui affiche une coche quand on le touche) : par défaut, seules les performances des compétitions officielles comptent. Les performances d’entraînement ne comptent jamais
 - Les résultats sans performance (DNS, etc.) ne comptent pas
-- Les performances avec un vent favorable trop fort (plus de +2,0 m/s) et les performances sans mesure de vent dans une épreuve où le vent est mesuré ne comptent pas
-  (dans la liste ci-dessus, le 100m à +2,4 aux championnats départementaux n’est pas un record personnel)
+- Les performances avec [Officielle] désactivé et les temps intermédiaires de relais ne comptent qu’avec [Inclure les non officielles]
+- Les performances avec un vent favorable trop fort (plus de +2,0 m/s) ne comptent pas (le 100 m à +2,4 aux championnats départementaux de la liste ci-dessus ne figure pas dans les records personnels ; la liste l’affiche « Non officielle »). Une performance sans mesure de vent dans une épreuve où le vent est mesuré ne compte que si [Officielle] est activé
 
 ## 5. La liste des compétitions
 {: id="5-la-liste-des-compétitions"}
@@ -188,8 +193,9 @@ Ouvrez-la depuis « ︙ » en haut à droite de la liste des performances → [C
   - Pour une compétition d’un jour, laissez la date de fin telle quelle. Ne changez [Date de fin] que pour les compétitions de deux jours ou plus
   - Le type est Officielle, Non officielle ou Entraînement (une compétition officielle est Officielle)
   - **Touchez le champ du lieu pour voir en suggestions les lieux que vous avez déjà saisis** (d’abord les lieux des compétitions les plus récentes ; la saisie les réduit aux lieux contenant ce que vous tapez). Touchez-en un pour le remplir. Si le lieu n’est pas dans la liste, tapez-le simplement. Sur l’écran de l’équipe, ce sont les lieux des compétitions de cette équipe qui sont proposés
+  - **Le champ du nom de la compétition suggère aussi les noms déjà saisis** (même utilisation que le lieu). Pratique pour saisir une compétition annuelle sous le même nom
 
-<img src="images/68-competition-place.png" width="260" alt="Suggestions de lieu">
+<img src="images/68-competition-place.png" width="260" alt="Suggestions de lieu"> <img src="images/77-competition-name.png" width="260" alt="Suggestions de nom de compétition">
 
 - **Appuyez longuement sur une ligne et choisissez [Copier et ajouter] pour ajouter une nouvelle compétition copiée** (comme pour l’appui long sur une performance). Utilisez-le pour copier la compétition de la saison précédente et ne changer que les dates.
   Un écran « Copier et ajouter » s’ouvre avec le nom, la date de début, la date de fin, le lieu et le type remplis ; changez les dates (et le nom) et touchez [Ajouter]. La compétition d’origine ne change pas. [Modifier] dans le menu de l’appui long fait la même chose que toucher la ligne
@@ -216,7 +222,7 @@ comme les épreuves standard. **Les performances de vos propres épreuves n’en
 - **Une épreuve ne peut pas avoir le même nom qu’une épreuve standard ou qu’une autre épreuve ajoutée** (« Une épreuve du même nom existe » apparaît et [Ajouter] ne peut pas être touché)
 - Touchez une ligne pour la modifier. **Pour une épreuve qui a des performances, seuls le nom et les champs de temps peuvent être changés** (changer ce qui est mesuré changerait le sens des performances ; les champs de temps ne changent que l’affichage des champs de saisie)
 - Supprimez avec le bouton corbeille. **Une épreuve qui a des performances ne peut pas être supprimée** (supprimez d’abord les performances)
-- Les épreuves reçues d’une équipe sont aussi listées comme « épreuves de l’équipe » (elles ne peuvent pas être modifiées)
+- Les épreuves reçues d’une équipe sont aussi listées comme « épreuves de l’équipe » (**elles ne peuvent pas être modifiées**, car elles appartiennent à l’équipe, mais elles peuvent être supprimées). Avec le bouton chaîne → [Lier à l’une de vos épreuves], vous pouvez les lier à une épreuve personnelle (voir « Lier des épreuves de l’équipe » plus bas)
 
 ### Exporter et importer des épreuves (modules)
 {: id="exporter-et-importer-des-épreuves-modules"}
@@ -231,7 +237,8 @@ Utilisez [Exporter les épreuves] et [Importer des épreuves] dans « ︙ » en 
   - **Épreuves importées auparavant et mises à jour avec le nouveau contenu** : la **même épreuve**, importée auparavant (depuis le même module ou la même équipe), dont l’administrateur a changé le nom ou d’autres informations. L’épreuve de votre appareil prend aussi ce nom. **Une autre épreuve qui a seulement le même nom n’est pas comptée ici**
   - **Épreuves liées à vos épreuves de même nom et de même forme** : si une épreuve d’équipe arrive **pour la première fois** et qu’une de vos propres épreuves a **le même nom et la même forme (ce qui est mesuré, où, format, nombre de relayeurs, vent)**, elles sont liées automatiquement (voir « Lier des épreuves de l’équipe » ci-dessous ; la même épreuve n’est pas listée deux fois). Les épreuves déjà sur l’appareil ne sont jamais liées automatiquement : un lien retiré avec [Supprimer le lien] reste retiré même si vous importez à nouveau
   - **« Même nom qu’une autre épreuve »** : épreuves de même nom mais **de forme différente**, qui n’ont pas pu être liées (par exemple, votre « 150m » ne mesure pas le vent et le « 150m » de l’équipe le mesure). Les deux sont présentes : **renommez votre propre épreuve** pour les distinguer (les épreuves de l’équipe ne peuvent pas être renommées)
-  - Les épreuves qui ont des performances et une forme différente ne sont pas modifiées. Si le fichier n’est pas un fichier d’épreuves, un message indique que les épreuves ne peuvent pas être importées
+  - Les épreuves qui ont des performances et une forme différente ne sont pas modifiées (elles apparaissent sous « Non mises à jour car elles ont des performances et une forme différente »). Si le fichier n’est pas un fichier d’épreuves, un message indique que les épreuves ne peuvent pas être importées
+  - Si vous importez sur un écran d’équipe, vos propres épreuves contenues dans le fichier ne sont pas ajoutées à l’équipe (elles apparaissent sous « Épreuves personnelles, qui ne sont pas ajoutées à une équipe (ignorées) »)
 - La même chose fonctionne dans « Épreuves ajoutées » de l’écran de l’équipe (en mode édition uniquement). L’administrateur exporte les épreuves de l’équipe et les transmet aux membres
 
 ### Lier des épreuves de l’équipe
@@ -252,7 +259,7 @@ Seules **vos propres épreuves et les épreuves de l’équipe** peuvent être l
 - Dans la ligne dépliée, [Nom affiché] vous permet de choisir le nom affiché à l’écran entre le nom de votre propre épreuve et ceux des épreuves liées. **Ce choix ne change pas le nom de votre épreuve** (le nom de votre épreuve est indiqué ; choisissez à nouveau votre propre nom pour revenir)
 - Pour modifier, utilisez [Modifier cette épreuve] dans la ligne dépliée. Même liée, son nom et ses champs de temps peuvent être changés
 - Si vous supprimez votre propre épreuve, les épreuves de l’équipe liées sont déliées et réapparaissent
-- Pour une épreuve liée, seul le nom peut être changé. Les épreuves de l’équipe ne changent pas
+- La liaison ne modifie pas l’épreuve de l’équipe elle-même (les données de l’équipe)
 
 ## 7. Modifier sur un PC (CSV)
 {: id="7-modifier-sur-un-pc-csv"}
@@ -318,21 +325,21 @@ Un exemple de vos propres performances :
 
 ```csv
 CSV de TaF-RecordsManager,Personnel,(votre ID),Nom,Claire Fictive,Exporté le,2026-11-16 09:30
-ID de performance,Compétition,Date de début,Date de fin,Lieu,Type de compétition,Épreuve,Code de l’épreuve,Tour,Position,Performance,Vent,Chronométrage,Classement,Distance du tronçon (km)
-12,Meeting de printemps,2026-04-26,,Stade de Villefictive,Officielle,100m,100m,Série,,12.31,+1.2,Électrique,2,
-13,Meeting de printemps,2026-04-26,,Stade de Villefictive,Officielle,Saut en longueur,LJ,,,5.02,-0.4,,,
-14,Jeux municipaux,2026-05-16,2026-05-17,,Officielle,Relais 4×100 m,4x100mR,Finale,3,51.20,,Électrique,1,
-15,Ekiden municipal,2026-11-03,,,Officielle,Ekiden (relais sur route),ekiden,,2,0.25.30,,,,8.107
-,Meeting d’été,2026-07-20,,,Non officielle,800m,,,,DNS,,,,
+ID de performance,Compétition,Date de début,Date de fin,Lieu,Type de compétition,Épreuve,Code de l’épreuve,Tour,Position,Performance,Vent,Chronométrage,Classement,Distance du tronçon (km),Officiel
+12,Meeting de printemps,2026-04-26,,Stade de Villefictive,Officielle,100m,100m,Série,,12.31,+1.2,Électrique,2,,○
+13,Meeting de printemps,2026-04-26,,Stade de Villefictive,Officielle,Saut en longueur,LJ,,,5.02,-0.4,,,,○
+14,Jeux municipaux,2026-05-16,2026-05-17,,Officielle,Relais 4×100 m,4x100mR,Finale,3,12.80,,Électrique,1,,
+15,Ekiden municipal,2026-11-03,,,Officielle,Ekiden (relais sur route),ekiden,,2,0.25.30,,,,8.107,○
+,Meeting d’été,2026-07-20,,,Non officielle,800m,,,,DNS,,,,,
 ```
 
 Un exemple de performances d’équipe ([Athlète] et [Relayeurs] au lieu de [Position] ; utilisez les mêmes noms que dans [Nom] du CSV des membres) :
 
 ```csv
 CSV de TaF-RecordsManager,Équipe,(ID de l’équipe),Nom de l’équipe,Club d’athlétisme du collège fictif,Exporté le,2026-11-16 09:30
-ID de performance,Compétition,Date de début,Date de fin,Lieu,Type de compétition,Épreuve,Code de l’épreuve,Tour,Athlète,Relayeurs,Performance,Vent,Chronométrage,Classement
-5,Championnats régionaux,2026-06-07,,,Officielle,100m,100m,Finale,Louis Fictif,,11.85,+0.8,Électrique,3
-6,Championnats régionaux,2026-06-07,,,Officielle,Relais 4×100 m,4x100mR,Finale,,Louis Fictif／Paul Fictif／Hugo Fictif／Jules Fictif,46.10,,Électrique,
+ID de performance,Compétition,Date de début,Date de fin,Lieu,Type de compétition,Épreuve,Code de l’épreuve,Tour,Athlète,Relayeurs,Performance,Vent,Chronométrage,Classement,Officiel
+5,Championnats régionaux,2026-06-07,,,Officielle,100m,100m,Finale,Louis Fictif,,11.85,+0.8,Électrique,3,○
+6,Championnats régionaux,2026-06-07,,,Officielle,Relais 4×100 m,4x100mR,Finale,,Louis Fictif／Paul Fictif／Hugo Fictif／Jules Fictif,46.10,,Électrique,,○
 ```
 
 Un exemple de membres de l’équipe (`<nom de l’équipe>_membres.csv`) :
@@ -371,13 +378,14 @@ Numéro de membre,Nom,Lecture,Sexe,Année de naissance,Mois de naissance,Jour de
 | Position (vos performances) | La position ou le tronçon que vous avez couru dans un relais ou un ekiden (`3`). Vide pour une épreuve individuelle | Vide pour les épreuves individuelles |
 | Athlète (équipe) | Le nom du membre pour une épreuve individuelle (le même que [Nom] du CSV des membres ; si vous ne lisez pas le CSV des membres en même temps, le nom affiché sur l’écran des membres) | Vide pour les relais et l’ekiden |
 | Relayeurs (équipe) | Les noms des membres pour un relais ou un ekiden, à partir du premier relayeur, séparés par `／` (un `/` demi-chasse convient aussi). Un relais exige exactement son nombre de relayeurs. **Les membres dont le nom contient `/` ou `／` ne peuvent pas être relus** : renommez-les sur l’écran des membres | Vide pour les épreuves individuelles |
-| Performance | Pour les temps, **séparez les champs par des points** : `secondes.centièmes` pour le 100m et similaires (`12.31`), `minutes.secondes.centièmes` pour le 800m et similaires (`2.21.40` ; aussi `0.59.80` sous la minute), `heures.minutes.secondes` sur route (`2.06.12`). Quelle partie correspond aux minutes ou aux secondes dépend du nombre de points et de l’épreuve (vous pouvez omettre les centièmes ; **`58.32` au 800m signifie 58 minutes 32 secondes**). **Les temps manuels au dixième seulement** (`12.3`). La forme avec deux-points (`2:21.40`) est aussi lue. **Les longueurs en mètres avec décimales** (`5.02` ; `5.2` vaut 5m20). Les points sous la forme `5120` **Un résultat sans performance s’écrit `DNS`, `DNF`, `DSQ` ou `NM`** (vent et chronométrage vides). | Non |
+| Performance | Pour les temps, **séparez les champs par des points** : `secondes.centièmes` pour le 100m et similaires (`12.31`), `minutes.secondes.centièmes` pour le 800m et similaires (`2.21.40` ; aussi `0.59.80` sous la minute), `heures.minutes.secondes` sur route (`2.06.12`). Quelle partie correspond aux minutes ou aux secondes dépend du nombre de points et de l’épreuve (vous pouvez omettre les centièmes ; **`58.32` au 800m signifie 58 minutes 32 secondes**). **Les temps manuels au dixième seulement** (`12.3`). La forme avec deux-points (`2:21.40`) est aussi lue. **Les longueurs en mètres avec décimales** (`5.02` ; `5.2` vaut 5m20). Les points sous la forme `5120` **Un résultat sans performance s’écrit `DNS`, `DNF`, `DSQ` ou `NM`** (vent et chronométrage vides). **Le temps intermédiaire d’un relais (vos performances) seulement en secondes** (`62.35`). | Non |
 | Vent | `+1.2` ou `-0.4` (`1.2` est aussi lu). **Uniquement pour les épreuves où le vent est mesuré**. Vide s’il n’a pas été mesuré | Oui |
 | Chronométrage | `Électrique` ou `Manuel`. **Obligatoire pour les épreuves chronométrées (sauf sur route)**, vide sinon | Non pour les épreuves chronométrées |
 | Classement | La place en nombre (`2`). **Pour une équipe, seulement sur les lignes de finale**. Vide sur une ligne sans performance (`DNS`, etc.) | Oui |
 | Distance du tronçon (km) (vos performances) | La distance du tronçon d’ekiden en km (`8.107` ; jusqu’à 3 décimales) | Oui |
+| Officiel | `○` pour une performance d’une compétition officielle avec [Officielle] activé, vide s’il est désactivé. Vide (non lu) pour les autres compétitions, les résultats sans performance et les temps intermédiaires. Toute autre valeur que `○`, `〇`, `o` ou `1` rend la ligne non conforme | Oui (non officielle) |
 
-- Un CSV sans les colonnes [Classement] et [Distance du tronçon (km)] (exporté auparavant) peut aussi être lu. La place et la distance des performances modifiées restent alors inchangées, et les performances ajoutées n’en ont pas
+- Un CSV sans les colonnes [Classement], [Distance du tronçon (km)] et [Officiel] (exporté auparavant) peut aussi être lu. La place, la distance et la marque officielle des performances modifiées restent alors inchangées ; les performances ajoutées n’ont ni place ni distance, et la marque officielle est définie comme dans l’app (non officielle si le vent est vide dans une épreuve où il est mesuré)
 - **On ne peut pas ajouter d’épreuves par CSV.** Une ligne avec une épreuve inconnue ne convient pas. Ajoutez-la d’abord dans l’application ([chapitre 6](#6-épreuves-ajoutées)). Les membres peuvent être ajoutés dans le CSV des membres
 - Les lignes d’une même compétition (même nom et même date de début) doivent avoir la même date de fin, le même lieu et le même type (sinon elles ne conviennent pas). Changez-les toutes ensemble et la compétition est mise à jour
 - Une compétition restée sans performance n’est pas supprimée (supprimez-la dans la liste des compétitions du [chapitre 5](#5-la-liste-des-compétitions))
@@ -430,14 +438,14 @@ Il existe deux formules : **Free** et **Standard**.
 - Toucher une fonction que Free ne permet pas affiche qu’il faut Standard. **Pour une équipe créée par quelqu’un d’autre, c’est refusé sans demander le mot de passe d’administration**
 - « Une équipe que vous avez créée » est une équipe créée par le vous du profil (elle reste la vôtre même si vous la transférez sur un nouvel appareil avec une sauvegarde). Après la distribution des données d’équipe, c’est « une équipe créée par quelqu’un d’autre » sur les appareils de ceux qui les ont reçues
 - **Ce qu’apporte la formule payante (Standard), c’est que l’administrateur peut transmettre les données de l’équipe.** Si un administrateur de l’équipe a Standard, l’équipe peut être gérée
-- La façon d’obtenir Standard (achat) sera fournie lors de la publication de l’application dans la boutique
+- **Pour l’instant, tout le monde peut utiliser les fonctions de Standard** (il n’y a ni achat ni publicité ; [Formule] dans [Réglages] affiche Standard)
 
 ### Sauvegarde / nouveau téléphone
 {: id="sauvegarde--nouveau-téléphone"}
 
 <img src="images/44-personal-data.png" width="260" alt="Sauvegarde / nouveau téléphone"> <img src="images/45-personal-import-confirm.png" width="260" alt="Restaurer depuis la sauvegarde ?">
 
-**Quand vous changez d’appareil, cette fonction transfère toutes les données de cet appareil vers le nouveau.** Elle comprend vos performances, compétitions, vos propres épreuves et votre profil, **toutes les équipes de l’appareil** (celles que vous avez créées comme celles que vous avez reçues), vos noms enregistrés dans les équipes, le membre qui est vous, l’ordre des épreuves et le réglage [Étapes d’annulation]. Sur le nouvel appareil, vous **restez administrateur** des équipes où vous l’êtes (les équipes que vous avez créées peuvent être modifiées même avec Free).
+**Quand vous changez d’appareil, cette fonction transfère toutes les données de cet appareil vers le nouveau.** Elle comprend vos performances, compétitions, vos propres épreuves et votre profil, **toutes les équipes de l’appareil** (celles que vous avez créées comme celles que vous avez reçues), vos noms enregistrés dans les équipes, le membre qui est vous (y compris les membres déliés avec [Ce membre n’est pas moi]), les couleurs du thème, l’ordre des équipes, l’ordre des épreuves et le réglage [Étapes d’annulation]. La langue de l’affichage n’est pas incluse (le nouvel appareil suit sa propre langue). Sur le nouvel appareil, vous **restez administrateur** des équipes où vous l’êtes (les équipes que vous avez créées peuvent être modifiées même avec Free).
 
 1. Sur l’ancien appareil, allez dans [Réglages] → [Sauvegarde / nouveau téléphone] → [Créer et envoyer une sauvegarde]. Saisissez deux fois un mot de passe (au moins 4 caractères) et touchez [Envoyer] ; l’écran de partage du téléphone s’ouvre (le fichier est `sauvegarde <nom>.tafbackup`). **Envoyez-le-vous à vous-même, par exemple par e-mail** (il contient aussi les noms et dates de naissance des membres : ne l’envoyez à personne d’autre)
 2. Sur le nouvel appareil, saisissez d’abord votre profil, puis allez dans [Réglages] → [Sauvegarde / nouveau téléphone] → [Restaurer une sauvegarde], choisissez le fichier reçu et saisissez le mot de passe
@@ -447,6 +455,7 @@ Il existe deux formules : **Free** et **Standard**.
 - Une copie de vos données personnelles d’avant l’importation est conservée, et vous pouvez y revenir avec [Revenir aux données personnelles précédentes]
 - Un fichier contenant quelque chose d’illisible, ou créé par une version plus récente de l’application, affiche « Import impossible » avec la raison, et rien ne change
 - Possible aussi avec Free (vous vous l’envoyez à vous-même : cela ne compte pas comme transmettre une équipe)
+- **Sur Android, la sauvegarde Google peut aussi restaurer les données** : si la sauvegarde est activée dans les réglages de l’appareil, vos performances, équipes et réglages reviennent automatiquement quand vous réinstallez l’application ou configurez un nouvel appareil avec le même compte Google (l’historique annuler/rétablir et les données personnelles d’avant une importation ne reviennent pas). Le moment de la sauvegarde dépend de l’appareil ; pour transférer à coup sûr, envoyez le fichier avec les étapes ci-dessus
 
 ---
 
@@ -525,7 +534,7 @@ Ouvrez-la avec [Équipes] dans la barre du bas. Les équipes de l’appareil son
 - Le cercle à gauche d’une ligne est la **couleur du thème** de l’équipe (voir « Couleur du thème » ci-dessous)
 - **Les équipes dont vous êtes administrateur portent la mention « Administrateur »** ([chapitre 11 « Choisir les administrateurs »](#choisir-les-administrateurs)). Si vous avez été choisi comme administrateur mais êtes en Free, il est indiqué en grisé que Standard est nécessaire
 - « Nom enregistré » sous la ligne est **votre nom dans cette équipe** ([chapitre 12 « Nom enregistré »](#nom-enregistré)). Si vous n’en avez pas défini, c’est le nom de votre profil
-- Le menu (︙) à droite d’une ligne ne contient que [Envoyer mes performances] et [Importer les données d’équipe], souvent utilisés par les membres (ils sont aussi dans les réglages de l’équipe). L’importation depuis ici **n’accepte que les données de cette équipe** (un fichier d’une autre équipe affiche « Import impossible »). **Si vous n’êtes pas encore inscrit dans cette équipe, [Demande d’adhésion] remplace [Envoyer mes performances]** ([chapitre 12 « Demande d’adhésion »](#demande-dadhésion)).
+- Le menu (︙) à droite d’une ligne ne contient que [Envoyer mes performances] et [Importer les données d’équipe], souvent utilisés par les membres (ils sont aussi dans [Envoyer et recevoir des performances]). L’importation depuis ici **n’accepte que les données de cette équipe** (un fichier d’une autre équipe affiche « Import impossible »). **Si vous n’êtes pas encore inscrit dans cette équipe, [Demande d’adhésion] remplace [Envoyer mes performances]** ([chapitre 12 « Demande d’adhésion »](#demande-dadhésion)).
 - « ︙ » en haut à droite contient [Envoyer mes performances] et [Réorganiser]. **Si vous n’êtes encore inscrit dans aucune équipe, il affiche [Demande d’adhésion]** (possible même avant de recevoir les données d’équipe)
 
 <img src="images/69-teams-more.png" width="260" alt="Le menu de la liste des équipes"> <img src="images/61-team-add.png" width="260" alt="Le menu de [＋]">
@@ -541,7 +550,7 @@ Touchez [＋] en bas à droite et choisissez :
 
 <img src="images/62-team-reorder.png" width="260" alt="Réorganiser les équipes">
 
-« ︙ » en haut à droite → [Réorganiser] passe en mode de réorganisation. Faites glisser la poignée (＝) à droite d’une ligne et le nouvel ordre est conservé. Terminez avec [Terminé] en haut à droite.
+« ︙ » en haut à droite → [Réorganiser] passe en mode de réorganisation. Faites glisser la poignée (＝) à droite d’une ligne et le nouvel ordre est conservé. Terminez avec [Terminé] en haut à droite. En mode de réorganisation, le [＋] en bas à droite et les menus des lignes ne s’affichent pas.
 
 - **C’est un réglage propre à cet appareil**. Il est transféré avec la sauvegarde de l’appareil
 
@@ -556,11 +565,27 @@ La barre du bas reste affichée sur l’écran de l’équipe ([Équipes] est mi
 
 **Il n’y a qu’un seul « ︙ » en haut à droite** ; touchez-le pour afficher :
 
+- [Annuler] [Rétablir] : annuler ou rétablir la dernière action. Pour les administrateurs, uniquement en mode édition ([chapitre 13 « Annuler et rétablir dans une équipe »](#annuler-et-rétablir-dans-une-équipe))
 - [Mode édition] ([Revenir en lecture seule] en mode édition) : [chapitre 11 « Mode édition »](#mode-édition)
 - [Classement] : voir « Classement » ci-dessous
+- [Envoyer et recevoir des performances] : voir « Envoyer et recevoir des performances » ci-dessous
 - [Réglages de l’équipe] : voir « Réglages de l’équipe » ci-dessous
 
 **Au départ, l’écran est en lecture seule** : il n’y a pas de [＋] pour ajouter des performances, et toucher une ligne n’ouvre pas la modification. Les membres et les compétitions sont aussi en lecture seule. **Les records personnels ne figurent que sur les écrans personnels** ([chapitre 4](#4-records-personnels) ; ils ne s’affichent pas sur l’écran de l’équipe).
+
+### Envoyer et recevoir des performances
+{: id="envoyer-et-recevoir-des-performances"}
+
+<img src="images/78-record-transfer.png" width="260" alt="Envoyer et recevoir des performances"> <img src="images/79-record-transfer-edit.png" width="260" alt="Envoyer et recevoir des performances (mode édition)">
+
+Ouvrez-le avec « ︙ » en haut à droite de l’écran de l’équipe → [Envoyer et recevoir des performances]. Il regroupe les éléments pour échanger des fichiers avec l’équipe.
+
+| Groupe | Éléments | Affiché | Mot de passe |
+|---|---|---|---|
+| Membres | [Envoyer mes performances](#envoyer-mes-performances) (tant que vous n’êtes pas inscrit, [Demande d’adhésion](#demande-dadhésion)), [Importer les données d’équipe](#importer-les-données-déquipe) | Toujours | Non nécessaire |
+| Administrateur | [Recevoir les performances des membres](#recevoir-les-performances-des-membres), [Distribuer les données d’équipe](#distribuer-les-données-déquipe) | **En mode édition** | Déjà vérifié par le mode édition |
+
+- [Importer les données d’équipe] ferme l’écran de l’équipe après confirmation et s’effectue dans la liste des équipes. Pendant ce temps, « Import en cours… » s’affiche (rien d’autre n’est possible avant la fin)
 
 ### Réglages de l’équipe
 {: id="réglages-de-léquipe"}
@@ -571,15 +596,15 @@ Ouvrez-les avec « ︙ » en haut à droite de l’écran de l’équipe → [R�
 
 | Groupe | Éléments | Affiché | Mot de passe |
 |---|---|---|---|
-| Général | [Membres](#membres), [Compétitions](#5-la-liste-des-compétitions), [Épreuves ajoutées](#épreuves-de-léquipe), [Couleur du thème](#couleur-du-thème) | Toujours (ajouter, modifier et supprimer des membres, compétitions et épreuves nécessite le mode édition) | Non nécessaire |
-| Partage des performances | [Importer les données d’équipe](#importer-les-données-déquipe), [Envoyer mes performances](#envoyer-mes-performances) (tant que vous n’êtes pas inscrit, [Demande d’adhésion](#demande-dadhésion)), [Nom enregistré](#nom-enregistré), [Ce membre n’est pas moi](#le-membre-qui-est-vous) (quand un lien existe ; non affiché pour les administrateurs) | Toujours | Non nécessaire |
-| Mode édition | [Recevoir les performances des membres](#recevoir-les-performances-des-membres), [Distribuer les données d’équipe](#distribuer-les-données-déquipe), [Renommer l’équipe](#renommer-léquipe), [Modifier sur un PC (CSV)](#7-modifier-sur-un-pc-csv) | **En mode édition** | Déjà vérifié par le mode édition |
-| Administrateur | [Changer le mot de passe d’administration](#changer-le-mot-de-passe-dadministration) | **Administrateurs** (même hors mode édition) | Le mot de passe actuel n’est pas nécessaire |
-| Données de l’équipe sur cet appareil | [Supprimer l’équipe](#supprimer-léquipe) | Toujours | **Les administrateurs saisissent le mot de passe d’administration**. Les autres confirment seulement |
+| Général | Nom de l’équipe (en mode édition, touchez-le pour [Renommer l’équipe](#renommer-léquipe)), [Nom enregistré](#nom-enregistré), [Ce membre n’est pas moi](#le-membre-qui-est-vous) (quand un lien existe ; non affiché pour les administrateurs), [Couleur du thème](#couleur-du-thème) | Toujours | Non nécessaire |
+| Données de l’équipe | [Membres](#membres), [Compétitions](#5-la-liste-des-compétitions), [Épreuves ajoutées](#épreuves-de-léquipe) | Toujours (ajouter, modifier et supprimer nécessite le mode édition) | Non nécessaire |
+| Données de l’équipe | [Modifier sur un PC (CSV)](#7-modifier-sur-un-pc-csv) | **En mode édition** | Déjà vérifié par le mode édition |
+| Données de l’équipe | [Changer le mot de passe d’administration](#changer-le-mot-de-passe-dadministration) | **Administrateurs** (même hors mode édition) | Le mot de passe actuel n’est pas nécessaire |
+| Données de l’équipe | [Supprimer l’équipe](#supprimer-léquipe) (si vous n’êtes pas administrateur, [Quitter l’équipe]) | Toujours | **Les administrateurs saisissent le mot de passe d’administration**. Les autres confirment seulement |
 
 - Un nom ou une couleur du thème changés dans les réglages apparaissent aussitôt sur l’écran de l’équipe
-- Si vous avez été choisi comme administrateur mais êtes en Free, la section « Administrateur » indique que vous avez été nommé administrateur mais ne pouvez pas agir comme tel avec Free (sauf pour les équipes que vous avez créées), et qu’il faut Standard pour agir en administrateur
-- [Importer les données d’équipe] et [Supprimer l’équipe] ferment l’écran de l’équipe après confirmation et s’effectuent dans la liste des équipes. Pendant ce temps, « Import en cours… » ou « Suppression… » s’affiche (rien d’autre n’est possible avant la fin)
+- Si vous avez été choisi comme administrateur mais êtes en Free, à la place de [Changer le mot de passe d’administration], un message indique que vous avez été nommé administrateur mais ne pouvez pas agir comme tel avec Free (sauf pour les équipes que vous avez créées), et qu’il faut Standard pour agir en administrateur
+- [Supprimer l’équipe] ([Quitter l’équipe]) ferme l’écran de l’équipe après confirmation et s’effectue dans la liste des équipes. Pendant ce temps, « Suppression… » (« Départ en cours… » pour un départ) s’affiche, puis à la fin un message confirme la suppression (ou le départ) (rien d’autre n’est possible avant la fin)
 
 ### Couleur du thème
 {: id="couleur-du-thème"}
@@ -598,7 +623,7 @@ Avec [Automatique], les couleurs sont attribuées dans l’ordre de création ou
 <img src="images/24-team-ranking.png" width="260" alt="Classement de l’équipe"> <img src="images/25-ranking-events.png" width="260" alt="Choisir des épreuves">
 
 « ︙ » en haut à droite de l’écran de l’équipe → [Classement]. Tout le monde peut l’ouvrir (aucun mot de passe nécessaire). Pour chaque épreuve et chaque sexe, **la meilleure performance de chaque membre** est listée, de la meilleure à la moins bonne.
-**Seules les performances des compétitions officielles de l’équipe** comptent (les performances avec un vent favorable trop fort ou sans mesure de vent sont exclues ; le chronométrage manuel et l’électrique sont séparés — comme au [chapitre 4](#4-records-personnels)).
+**Seules les performances officielles de l’équipe** comptent (les performances avec un vent favorable trop fort et celles avec [Officielle] désactivé sont exclues ; celles sans mesure de vent ne comptent que si [Officielle] est activé ; chronométrage manuel et électrique séparés — comme au [chapitre 4](#4-records-personnels)).
 
 - [Épreuve] : touchez pour ouvrir un écran de sélection. **[Toutes les épreuves] est le réglage par défaut** ; décochez-le pour choisir **autant d’épreuves que voulu** (tant que [Toutes les épreuves] est coché, on ne peut pas en choisir d’autres).
   Décochez [Courses], [Concours] ou [Épreuves combinées] en haut pour masquer les épreuves de ce groupe dans la liste (les épreuves choisies le restent)
@@ -700,11 +725,11 @@ En mode édition, touchez [＋] en bas à droite (ou le [＋] de l’en-tête d�
 
 <img src="images/40-merge-member.png" width="260" alt="Expéditeur et membre"> <img src="images/41-merge-records.png" width="260" alt="Vérifier les performances">
 
-En mode édition, [Recevoir les performances des membres] dans les réglages de l’équipe. Choisissez le fichier envoyé par un membre (`.tafrec` ; [chapitre 12 « Envoyer mes performances »](#envoyer-mes-performances)) et un écran s’ouvre pour **vérifier les performances une par une** avant de les ajouter aux performances de l’équipe.
+En mode édition, [Recevoir les performances des membres] dans [Envoyer et recevoir des performances]. Choisissez le fichier envoyé par un membre (`.tafrec` ; [chapitre 12 « Envoyer mes performances »](#envoyer-mes-performances)) et un écran s’ouvre pour **vérifier les performances une par une** avant de les ajouter aux performances de l’équipe.
 
 <img src="images/71-merge-join-request.png" width="260" alt="Demande d’adhésion">
 
-Si le fichier est une **demande d’adhésion**, « Demande d’adhésion » s’affiche en haut. Déterminez de quel membre il s’agit (« Expéditeur » ci-dessous) et touchez **[Inscrire comme membre] sans cocher de performance** pour l’inscrire comme membre (si des performances sont jointes, vous pouvez les cocher et les ajouter aussi). Après l’inscription, distribuez les données d’équipe ([Distribuer les données d’équipe](#distribuer-les-données-déquipe)).
+Si le fichier est une **demande d’adhésion**, « Demande d’adhésion » s’affiche en haut. Déterminez de quel membre il s’agit (« Expéditeur » ci-dessous) et touchez **[Inscrire comme membre]** pour l’inscrire comme membre. Si des performances sont jointes, **elles sont cochées dès le départ et ajoutées aussi** (pour seulement inscrire, décochez-les et touchez [Inscrire comme membre]). Après l’inscription, distribuez les données d’équipe ([Distribuer les données d’équipe](#distribuer-les-données-déquipe)).
 
 - **Expéditeur** : nom, sexe et date de naissance. Décidez **à qui sont ces performances**
   - Pour un membre dont vous avez déjà intégré les performances (ou qui a reçu les données d’équipe que vous avez transmises), **c’est décidé automatiquement** (identifié par l’identifiant de membre ; même personne même si le nom a changé)
@@ -716,9 +741,11 @@ Si le fichier est une **demande d’adhésion**, « Demande d’adhésion » s�
   - Si le nom du membre choisi diffère du nom envoyé, choisissez **le nom affiché dans les performances de l’équipe** : le nom enregistré ou le nom envoyé
   - Si personne ne correspond, utilisez [Ajouter comme membre] (ajouté avec le nom, le sexe et la date de naissance envoyés)
 - **Compétitions** : intégrées dans la compétition de l’équipe de même nom et de mêmes dates, ou ajoutées comme compétition officielle s’il n’y en a pas. Si une compétition **se chevauche même d’un seul jour** (même avec un autre nom ou d’autres dates), vous pouvez choisir de les y intégrer
-- **Performances** : cochez les performances à ajouter à l’équipe (aucune n’est cochée au départ ; il existe aussi [Tout cocher])
+- **Performances** : cochez les performances à ajouter à l’équipe (**au départ, toutes celles qui peuvent être ajoutées sont cochées** ; il existe aussi [Tout décocher] et [Tout cocher])
+  - Si des performances ont été envoyées mais qu’aucune n’est cochée, un avertissement s’affiche (aussi lors de la confirmation de [Inscrire comme membre])
   - **Les performances déjà dans l’équipe** (même membre, épreuve, compétition, tour, performance, vent et chronométrage) et **les performances d’épreuves que l’équipe n’a pas** affichent la raison et ne peuvent pas être choisies
   - S’il y a un **justificatif**, [Ouvrir la source (destination)] ouvre le navigateur (**vous voyez où il mène avant de toucher** ; seuls http et https sont ouverts), et toucher une photo l’affiche en grand. **Les justificatifs ne sont pas conservés dans les performances de l’équipe**
+- **[Ajouter à l’équipe] ne peut être touché qu’après avoir fait défiler jusqu’en bas et vérifié les performances** (le bouton indique « Faites défiler jusqu’en bas pour vérifier »). Si tout tient à l’écran, on peut le toucher tout de suite
 - Avec [Ajouter à l’équipe], vous vérifiez les membres à ajouter, les noms à changer, les compétitions à ajouter et le nombre de performances avant l’ajout
 - Un fichier d’une autre équipe, un fichier qui n’est pas un fichier de performances de membres, ou **un fichier altéré** (une source qui n’est ni http ni https, plus de 5 photos ou des photos de plus de 10 Mo) affiche « Import impossible » avec la raison
 - Si l’ajout n’a pas pu se faire (par exemple, un membre a été supprimé pendant que l’écran était ouvert), un message indique que l’ajout à l’équipe a échoué. L’équipe ne change pas
@@ -731,7 +758,7 @@ Si le fichier est une **demande d’adhésion**, « Demande d’adhésion » s�
 
 Transmet aux membres les données de l’équipe réunies (membres, compétitions, performances et épreuves de l’équipe).
 
-- En mode édition, [Distribuer les données d’équipe] dans les réglages de l’équipe (**Standard uniquement** ; [chapitre 8 « Formule »](#formule)). Saisissez deux fois un **mot de passe de distribution** (le mot de passe que les membres utilisent pour ouvrir le fichier ; au moins 4 caractères) et touchez [Distribuer] ; l’écran de partage du téléphone s’ouvre (le fichier est `<nom de l’équipe>.tafteam`)
+- En mode édition, [Distribuer les données d’équipe] dans [Envoyer et recevoir des performances] (**Standard uniquement** ; [chapitre 8 « Formule »](#formule)). Saisissez deux fois un **mot de passe de distribution** (le mot de passe que les membres utilisent pour ouvrir le fichier ; au moins 4 caractères) et touchez [Distribuer] ; l’écran de partage du téléphone s’ouvre (le fichier est `<nom de l’équipe>.tafteam`)
 - Le fichier est chiffré avec le mot de passe de distribution : ceux qui ne le connaissent pas ne peuvent pas le lire
 - Le mot de passe de distribution est **destiné aux membres**. Choisissez-le différent du mot de passe d’administration (s’ils étaient identiques, les membres pourraient passer en mode édition). **Communiquez-le par un autre moyen que le fichier (en personne, par exemple)**
 - **Il contient les noms et dates de naissance des membres : envoyez-le uniquement au sein de l’équipe**
@@ -742,7 +769,7 @@ Transmet aux membres les données de l’équipe réunies (membres, compétition
 
 <img src="images/14-team-rename.png" width="260" alt="Renommer l’équipe">
 
-En mode édition, [Renommer l’équipe] dans les réglages de l’équipe. Saisissez le nouveau nom de l’équipe et touchez [Changer] (le mot de passe a été vérifié à l’entrée en mode édition : il n’est pas redemandé).
+En mode édition, touchez le nom de l’équipe en haut des réglages de l’équipe (en lecture seule, le nom est seulement affiché et ne peut pas être touché). Saisissez le nouveau nom de l’équipe et touchez [Changer] (le mot de passe a été vérifié à l’entrée en mode édition : il n’est pas redemandé).
 
 ### Changer le mot de passe d’administration
 {: id="changer-le-mot-de-passe-dadministration"}
@@ -765,7 +792,7 @@ Dans l’ordre où un membre les utilise : de l’envoi de la demande d’adhés
 
 **Pour rejoindre une équipe, envoyez d’abord une [Demande d’adhésion].** Votre nom, votre sexe et votre date de naissance parviennent à l’administrateur, qui vous inscrit comme membre ([chapitre 11 « Recevoir les performances des membres »](#recevoir-les-performances-des-membres)). **Vous pouvez l’envoyer même sans aucune performance** : les entraîneurs et autres personnes sans performances peuvent ainsi devenir membres.
 
-- Ouvrez-la avec [Demande d’adhésion] dans « ︙ » en haut à droite de la liste des équipes (si vous avez déjà les données d’équipe, aussi depuis le menu d’une ligne ou les réglages de l’équipe). Choisissez [Envoyer à l’équipe] (**si vous n’avez pas encore reçu les données d’équipe**, « Une équipe dont vous n’avez pas encore reçu les données »)
+- Ouvrez-la avec [Demande d’adhésion] dans « ︙ » en haut à droite de la liste des équipes (si vous avez déjà les données d’équipe, aussi depuis le menu d’une ligne ou [Envoyer et recevoir des performances]). Choisissez [Envoyer à l’équipe] (**si vous n’avez pas encore reçu les données d’équipe**, « Une équipe dont vous n’avez pas encore reçu les données »)
 - Si vous avez des performances à envoyer, vous pouvez les choisir et les joindre, comme dans [Envoyer mes performances](#envoyer-mes-performances). Sinon, envoyez-la sans rien cocher
 - [Envoyer la demande] ouvre l’écran de partage du téléphone. Envoyez-la à l’administrateur
 - **Quand vous importez les données d’équipe dans lesquelles l’administrateur vous a inscrit, vous êtes lié à ce membre ([Le membre qui est vous](#le-membre-qui-est-vous)) et [Demande d’adhésion] devient [Envoyer mes performances].** D’ici là, cela reste [Demande d’adhésion] (vous pouvez la renvoyer)
@@ -775,7 +802,7 @@ Dans l’ordre où un membre les utilise : de l’envoi de la demande d’adhés
 
 <img src="images/36-team-open.png" width="260" alt="Mot de passe de distribution"> <img src="images/34-team-import.png" width="260" alt="Écraser cette équipe sur l’appareil ?">
 
-Depuis [＋] en bas à droite de la liste des équipes → [Importer les données d’équipe] (aussi depuis le menu d’une ligne ou les réglages de l’équipe), choisissez le fichier de l’administrateur (`.tafteam`) et saisissez le **mot de passe de distribution** (s’il est erroné, un message l’indique).
+Depuis [＋] en bas à droite de la liste des équipes → [Importer les données d’équipe] (aussi depuis le menu d’une ligne ou [Envoyer et recevoir des performances]), choisissez le fichier de l’administrateur (`.tafteam`) et saisissez le **mot de passe de distribution** (s’il est erroné, un message l’indique).
 
 - Pour une équipe qui n’est pas encore sur l’appareil, « Importer cette équipe ? » apparaît. [Importer] l’ajoute à la liste
 - **Si la même équipe est déjà présente, « Écraser cette équipe sur l’appareil ? » apparaît avec le nombre de membres et de performances actuels et dans les données reçues.** [Écraser] remplace l’équipe de l’appareil par les données reçues (vous pouvez revenir à l’équipe d’avant avec « ︙ » → [Annuler] dans l’écran de l’équipe, [chapitre 13](#annuler-et-rétablir-dans-une-équipe) ; vos propres performances ne changent pas). Vérifiez les nombres pour ne pas écraser avec des données plus anciennes
@@ -792,8 +819,8 @@ Depuis [＋] en bas à droite de la liste des équipes → [Importer les donnée
 **Si les données de l’équipe contiennent des performances à vous absentes de vos performances personnelles, « Importer vos performances ? » apparaît après l’importation.** On y voit aussi à qui sont les performances (nom, sexe, date de naissance). Décochez les performances que vous ne voulez pas et touchez [Importer N performances] (toutes sont cochées au départ). S’il n’y en a aucune, rien n’apparaît.
 
 - **Si ce membre n’est pas vous, touchez [Ce membre n’est pas moi]** (voir « Le membre qui est vous » ci-dessous)
-- Vos performances sont celles **du membre qui est vous**, plus les performances de relais et d’ekiden auxquelles ce membre a participé (ajoutées à vos performances personnelles comme votre position ou tronçon)
-- Les résultats sans performance (DNS, etc.) ne sont pas affichés. Le classement en finale est repris
+- Vos performances sont celles du **membre qui est vous**, plus les performances d’ekiden auxquelles ce membre a participé (ajoutées à vos performances personnelles comme votre tronçon). **Les performances de relais ne sont pas affichées** (vos performances personnelles de relais sont vos temps intermédiaires, différents des performances de relais de l’équipe)
+- Les résultats sans performance (DNS, etc.) ne sont pas affichés. Le classement en finale est repris [Officielle] est repris aussi.
 - Les performances que vous avez déjà ne sont pas affichées. Il s’agit de la même performance d’après **la date de la compétition, l’épreuve et la performance** (si les périodes des compétitions se chevauchent même d’un jour et que l’épreuve et la performance sont identiques, c’est la même performance ; les noms des compétitions peuvent différer)
 - Où elles vont : si vos performances personnelles comptent une compétition **officielle** dont la période se chevauche (pas d’entraînement ni non officielle, pour que les performances ne sortent pas de vos records personnels), elles vont dans **cette compétition (avec le nom que vous lui avez donné)**. Sinon, une compétition est ajoutée à vos performances personnelles avec le nom et les dates de la compétition de l’équipe
 - Si vos performances personnelles sont en cours de modification sur un PC ([chapitre 7](#en-cours-de-modification-sur-un-pc)), elles ne sont pas importées (relisez le CSV, puis importez à nouveau les données de l’équipe pour le voir)
@@ -807,7 +834,7 @@ Depuis [＋] en bas à droite de la liste des équipes → [Importer les donnée
 - Si vous n’avez encore envoyé ni demande d’adhésion ni performances, vous n’êtes pas lié (vous pouvez quand même importer)
 - **Si l’administrateur vous a lié à quelqu’un d’autre (un membre du même nom, par exemple)** :
   - Si l’administrateur s’en aperçoit, choisit à nouveau avec [Choisir un autre membre] et transmet à nouveau les données, **vous êtes relié automatiquement au bon membre lors de l’importation** (vous n’avez rien à faire)
-  - Si vous vous en apercevez, touchez [Ce membre n’est pas moi]. Il se trouve dans « Partage des performances » des réglages de l’équipe (à côté du nom, du sexe et de la date de naissance du membre lié) et dans « Importer vos performances ? » ci-dessus. Le lien est retiré, et vous ne serez pas lié à ce membre lors de la prochaine importation. **Prévenez l’administrateur de l’équipe** pour qu’il intègre à nouveau vos performances
+  - Si vous vous en apercevez, touchez [Ce membre n’est pas moi]. Il se trouve dans « Général » des réglages de l’équipe (à côté du nom, du sexe et de la date de naissance du membre lié) et dans « Importer vos performances ? » ci-dessus. Le lien est retiré, et vous ne serez pas lié à ce membre lors de la prochaine importation. **Prévenez l’administrateur de l’équipe** pour qu’il intègre à nouveau vos performances
   - Le toucher demande de confirmer le retrait du lien avec ce membre (on ne peut pas revenir en arrière en cas d’erreur). Pour le rétablir après l’avoir retiré, supprimez l’équipe et importez-la à nouveau
   - [Ce membre n’est pas moi] **n’est pas affiché pour les administrateurs** (ce sont eux qui décident des liens)
 
@@ -826,13 +853,13 @@ Laissez-le vide et touchez [Valider] pour revenir au nom de votre profil. **Le n
 
 Envoie vos performances à l’administrateur de l’équipe. L’administrateur les vérifie et les ajoute aux performances de l’équipe ([chapitre 11 « Recevoir les performances des membres »](#recevoir-les-performances-des-membres)). **Tant que vous n’êtes pas inscrit comme membre, ceci est [Demande d’adhésion]** ([Demande d’adhésion](#demande-dadhésion)).
 
-- Ouvrez-le avec [Envoyer mes performances] dans « ︙ » en haut à droite de la liste des équipes, dans le menu d’une ligne ou dans les réglages de l’équipe. Choisissez [Envoyer à l’équipe] (**si vous n’avez pas encore reçu les données de l’équipe**, « Une équipe dont vous n’avez pas encore reçu les données »)
+- Ouvrez-le avec [Envoyer mes performances] dans « ︙ » en haut à droite de la liste des équipes, dans le menu d’une ligne ou dans [Envoyer et recevoir des performances]. Choisissez [Envoyer à l’équipe] (**si vous n’avez pas encore reçu les données de l’équipe**, « Une équipe dont vous n’avez pas encore reçu les données »)
 - **Le nom envoyé** est votre nom enregistré dans cette équipe (ou le nom de votre profil si vous n’en avez pas défini). Votre sexe et votre date de naissance sont envoyés avec
   - **Si vous êtes lié au membre qui est vous, votre nom, votre sexe et votre date de naissance ne sont pas envoyés** (« Envoi avec votre identifiant de membre » s’affiche)
 - Choisissez **[Du] – [Au]** (mois) et les performances des compétitions commençant dans cet intervalle sont listées **par compétition**. Au départ, c’est **la saison en cours** (d’avril à ce mois-ci)
 - **Seules les performances envoyables sont listées, et toutes sont cochées au départ**. Décochez celles que vous ne voulez pas envoyer. La coche de l’en-tête d’une compétition décoche ou coche toutes les performances de cette compétition
   - **Les performances déjà dans l’équipe ne sont pas listées** (quand les données d’équipe reçues contiennent déjà la même performance que la vôtre ; leur nombre s’affiche dans « Performances non envoyées » ci-dessous)
-  - Seules **les performances d’épreuves individuelles en compétition officielle** sont envoyées (les performances de l’équipe sont uniquement officielles)
+  - Seules **les performances d’épreuves individuelles en compétition officielle** sont envoyées (les performances de l’équipe sont uniquement officielles) **Les performances avec [Officielle] désactivé ne sont pas envoyées non plus** (une performance sans vent avec [Officielle] activé est officielle aussi dans l’équipe).
   - **Les performances de relais et d’ekiden ne sont pas envoyées** (l’administrateur saisit les relais et l’ekiden de l’équipe)
   - **Les résultats sans performance (DNS, etc.) ne sont pas envoyés**. Parmi les places, **seul le classement en finale** est envoyé avec
   - **Les performances d’épreuves que l’équipe n’a pas ne sont pas envoyées**. Les performances de votre propre épreuve sont envoyées comme l’épreuve de l’équipe si vous les avez liées ([chapitre 6](#lier-des-épreuves-de-léquipe))
@@ -866,7 +893,7 @@ Quand vous supprimez une équipe, la version d’avant la suppression est conser
 
 <img src="images/15-team-delete.png" width="260" alt="Supprimer l’équipe">
 
-[Supprimer l’équipe] dans les réglages de l’équipe. **Tous les membres et toutes les performances de l’équipe sur cet appareil sont supprimés** (la version d’avant la suppression est conservée et peut être récupérée avec [Restaurer une équipe supprimée](#restaurer-une-équipe-supprimée)).
+[Supprimer l’équipe] dans les réglages de l’équipe ([Quitter l’équipe] si vous n’êtes pas administrateur). **Tous les membres et toutes les performances de l’équipe sur cet appareil sont supprimés** (la version d’avant la suppression est conservée et peut être récupérée avec [Restaurer une équipe supprimée](#restaurer-une-équipe-supprimée)).
 
 - **Les administrateurs saisissent le mot de passe d’administration et touchent [Supprimer]** (pour éviter les erreurs)
-- Les autres (membres et assistants) peuvent la supprimer après un simple message de confirmation. Si l’administrateur transmet à nouveau les données de l’équipe, vous pouvez l’importer de nouveau
+- Pour les autres (membres et assistants), [Quitter l’équipe] s’affiche ; après la confirmation « Quitter cette équipe ? », ils touchent [Quitter]. Si l’administrateur transmet à nouveau les données de l’équipe, vous pouvez l’importer de nouveau

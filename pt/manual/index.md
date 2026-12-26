@@ -126,13 +126,18 @@ Cada vez que você adiciona, altera ou exclui uma marca, uma competição, uma p
 Escolha e preencha de cima para baixo.
 
 1. Escolha a **competição** (**obrigatória**). Se ela não existir, adicione-a na hora com [＋] à direita (nome, data de início, data de término, local, tipo). Quando ainda não há nenhuma competição, tocar no campo da competição também abre a tela para adicioná-la. Edite a competição escolhida com o botão de lápis
-2. Escolha a **prova**. Em um revezamento ou ekiden, escolha também o seu percurso ou trecho (os outros corredores você não informa). **No ekiden, a distância do trecho fica ao lado do trecho** (opcional: [km] e [m]; para 8,107 km informe `8` e `107`)
+2. Escolha a **prova**. Em um revezamento ou ekiden, escolha também o seu percurso ou trecho (os outros corredores você não informa). **No ekiden, a distância do trecho fica ao lado do trecho** (opcional: [km] e [m]; para 8,107 km informe `8` e `107`) **Em um revezamento, digite o seu [Tempo parcial]** (abaixo)
 3. A **fase** (Nenhuma, Eliminatória, 2ª fase, 3ª fase, Semifinal, Final)
 4. **Resultado**: normalmente deixe em [Com marca]. Se você não largou ou não ficou marca, escolha DNS (Não largou), DNF (Não completou), DSQ (Desclassificado) ou NM (Sem marca). Os campos de marca, vento e cronometragem somem e você pode salvar assim (DNF só em corridas, NM só em saltos e lançamentos). **Resultados sem marca não contam para os recordes pessoais**
 5. A **colocação** (opcional). É [Colocação] quando a fase é uma final, e [Posição na bateria] nos demais casos. Não aparece em um resultado sem marca
 6. Informe a **marca** no campo de cada unidade (`11` [s] `88` [1/100 s], `6` [m] `12` [cm]). Use as teclas numéricas ou os botões para cima e para baixo (roda) à direita de um campo. Números fora do intervalo não podem ser digitados
 7. Em uma prova de tempo, escolha cronometragem eletrônica ou manual. Em uma prova em que o vento é medido, informe [＋] / [－] e a velocidade do vento (m/s, em décimos)
-8. [Salvar] no canto superior direito (dá para tocar com o teclado aberto)
+8. **[Oficial]** (só em marcas de competições oficiais): ligado no início. **Em uma prova em que o vento é medido, fica desligado enquanto o vento estiver vazio**, e liga quando você digita o vento. Marcas com ele desligado não contam para recordes pessoais nem para o ranking da equipe, e a lista mostra “Não oficial”. **Se a marca for oficial mesmo sem medição de vento, ligue-o.** Uma marca com vento a favor acima do limite (mais de +2,0 m/s) não é oficial mesmo ligado
+9. [Salvar] no canto superior direito (dá para tocar com o teclado aberto)
+
+<img src="images/80-record-official.png" width="260" alt="[Oficial] (desligado porque o vento está vazio)"> <img src="images/81-record-relay-lap.png" width="260" alt="Tempo parcial de um revezamento">
+
+**Tempo parcial de um revezamento**: ao escolher um revezamento, aparece [Tempo parcial] acima dos campos da marca, e só há [s] e [1/100 s]. Digite o tempo do seu percurso **em segundos, mesmo acima de 60 segundos** (para 1:02.35, `62` e `35`). A lista também mostra em segundos com “Tempo parcial”. Tempos parciais são sempre não oficiais e [Oficial] não aparece (aparecem nos recordes pessoais só com [Incluir não oficiais])
 
 <img src="images/76-record-ekiden-dnf.png" width="260" alt="Distância do trecho de um ekiden com sem marca (DNF) escolhido">
 
@@ -173,8 +178,8 @@ Abra em “︙” no canto superior direito da lista de marcas → [Recordes pes
 - [Posições exibidas]: quantas posições mostrar (1 por padrão)
 - [Incluir não oficiais] (um botão pequeno que mostra um visto quando tocado): por padrão, só contam as marcas de competições oficiais. Marcas de treino nunca contam
 - Resultados sem marca (DNS etc.) não contam
-- Marcas com vento a favor acima do limite (mais de +2,0 m/s) e marcas sem medição de vento em uma prova em que o vento é medido não contam
-  (na lista acima, os 100m com +2,4 no Campeonato Estadual não são um recorde pessoal)
+- Marcas com [Oficial] desligado e tempos parciais de revezamentos só contam com [Incluir não oficiais]
+- Marcas com vento a favor acima do limite (mais de +2,0 m/s) não contam (os 100 m com +2,4 no Campeonato Estadual da lista acima não estão entre os recordes pessoais; a lista mostra como “Não oficial”). Uma marca sem medição de vento em uma prova em que o vento é medido só conta se [Oficial] estiver ligado
 
 ## 5. A lista de competições
 {: id="5-a-lista-de-competições"}
@@ -188,8 +193,9 @@ Abra em “︙” no canto superior direito da lista de marcas → [Competiçõe
   - Em uma competição de um dia, deixe a data de término como está. Mude [Data de término] só em competições de dois dias ou mais
   - O tipo é Oficial, Não oficial ou Treino (uma competição oficial é Oficial)
   - **Toque no campo do local para ver como sugestões os locais que você já informou** (primeiro os locais das competições mais recentes; ao digitar, ficam só os locais que contêm o que você digitou). Toque em um para preenchê-lo. Se o local não estiver na lista, basta digitá-lo. Na tela da equipe, aparecem os locais das competições daquela equipe
+  - **O campo do nome da competição também sugere os nomes que você já informou** (usa-se como o local). Útil para informar uma competição anual com o mesmo nome
 
-<img src="images/68-competition-place.png" width="260" alt="Sugestões de local">
+<img src="images/68-competition-place.png" width="260" alt="Sugestões de local"> <img src="images/77-competition-name.png" width="260" alt="Sugestões de nome da competição">
 
 - **Toque e segure uma linha e escolha [Copiar e adicionar] para adicionar uma nova competição copiada dela** (como no toque longo em uma marca). Use para copiar a competição da temporada passada e mudar só as datas.
   Abre-se uma tela “Copiar e adicionar” com o nome, a data de início, a data de término, o local e o tipo preenchidos; mude as datas (e o nome) e toque em [Adicionar]. A competição original não muda. [Editar] no menu do toque longo faz o mesmo que tocar na linha
@@ -216,7 +222,7 @@ como as provas padrão. **As marcas das suas próprias provas não entram nas ma
 - **Uma prova não pode ter o mesmo nome de uma prova padrão ou de outra prova adicionada** (aparece “Já existe uma prova com o mesmo nome” e não é possível tocar em [Adicionar])
 - Toque em uma linha para editá-la. **Em uma prova com marcas, só o nome e os campos de tempo podem ser mudados** (mudar o que é medido mudaria o sentido das marcas; os campos de tempo só mudam a aparência dos campos de entrada)
 - Exclua com o botão de lixeira. **Uma prova com marcas não pode ser excluída** (exclua primeiro as marcas)
-- As provas recebidas de uma equipe também aparecem como “provas da equipe” (não podem ser editadas)
+- As provas recebidas de uma equipe também aparecem como “provas da equipe” (**não podem ser editadas**, porque são da equipe, mas podem ser excluídas). Com o botão da corrente → [Vincular a uma das suas provas] você pode vinculá-las a uma prova própria (veja “Vincular provas da equipe” abaixo)
 
 ### Exportar e importar provas (complementos)
 {: id="exportar-e-importar-provas-complementos"}
@@ -231,7 +237,8 @@ Use [Exportar provas] e [Importar provas] em “︙” no canto superior direito
   - **Provas importadas antes e atualizadas para o novo conteúdo**: a **mesma prova** importada antes (do mesmo complemento ou da mesma equipe) cujo nome ou outros dados o administrador mudou. A prova no seu aparelho também passa a ter esse nome. **Uma prova diferente que só tem o mesmo nome não entra aqui**
   - **Provas vinculadas às suas provas de mesmo nome e mesma forma**: se uma prova da equipe chegar **pela primeira vez** e uma das suas próprias provas tiver **o mesmo nome e a mesma forma (o que é medido, onde, formato, número de corredores, vento)**, elas são vinculadas automaticamente (veja “Vincular provas da equipe” abaixo; a mesma prova não aparece duas vezes). Provas que já estão no aparelho nunca são vinculadas automaticamente, então um vínculo removido com [Remover vínculo] continua removido mesmo se você importar de novo
   - **“Mesmo nome de outra prova”**: provas com o mesmo nome, mas **forma diferente**, que não puderam ser vinculadas (por exemplo, os seus “150m” não medem vento e os “150m” da equipe medem). As duas ficam; **renomeie a sua própria prova** para diferenciá-las (provas da equipe não podem ser renomeadas)
-  - Provas com marcas e forma diferente não são alteradas. Se o arquivo não for um arquivo de provas, aparece que as provas não podem ser importadas
+  - Provas com marcas e forma diferente não são alteradas (aparecem em “Não atualizadas porque têm marcas e uma forma diferente”). Se o arquivo não for um arquivo de provas, aparece que as provas não podem ser importadas
+  - Ao importar na tela de uma equipe, as suas provas próprias do arquivo não são adicionadas à equipe (aparecem em “Provas pessoais, que não são adicionadas a uma equipe (ignoradas)”)
 - O mesmo funciona em “Provas adicionadas” na tela da equipe (só no modo de edição). O administrador exporta as provas da equipe e as entrega aos membros
 
 ### Vincular provas da equipe
@@ -252,7 +259,7 @@ Só **as suas próprias provas e as provas da equipe** podem ser vinculadas (as 
 - Dentro da linha expandida, [Nome exibido] permite escolher o nome que aparece nas telas entre o nome da sua própria prova e os das provas vinculadas. **Escolher não muda o nome da sua prova** (o nome da sua prova é mostrado; escolha de novo o seu nome para voltar)
 - Para editar, use [Editar esta prova] dentro da linha expandida. Mesmo vinculada, o nome e os campos de tempo podem ser mudados
 - Se você excluir a sua própria prova, as provas da equipe vinculadas são desvinculadas e voltam a aparecer
-- De uma prova vinculada só o nome pode ser mudado. As provas da equipe não mudam
+- Vincular não muda a prova da equipe em si (os dados da equipe)
 
 ## 7. Editar no PC (CSV)
 {: id="7-editar-no-pc-csv"}
@@ -318,21 +325,21 @@ Um exemplo das suas próprias marcas:
 
 ```csv
 CSV do TaF-RecordsManager,Pessoal,(seu ID),Nome,Ana Fictícia,Exportado em,2026-11-16 09:30
-ID da marca,Competição,Data de início,Data de término,Local,Tipo de competição,Prova,Código da prova,Fase,Percurso,Marca,Vento,Cronometragem,Colocação,Distância do trecho (km)
-12,Torneio de primavera,2026-04-26,,Estádio de Cidade Fictícia,Oficial,100m,100m,Eliminatória,,12.31,+1.2,Eletrônica,2,
-13,Torneio de primavera,2026-04-26,,Estádio de Cidade Fictícia,Oficial,Salto em distância,LJ,,,5.02,-0.4,,,
-14,Jogos Municipais,2026-05-16,2026-05-17,,Oficial,Revezamento 4×100 m,4x100mR,Final,3,51.20,,Eletrônica,1,
-15,Ekiden municipal,2026-11-03,,,Oficial,Ekiden (revezamento de rua),ekiden,,2,0.25.30,,,,8.107
-,Torneio de verão,2026-07-20,,,Não oficial,800m,,,,DNS,,,,
+ID da marca,Competição,Data de início,Data de término,Local,Tipo de competição,Prova,Código da prova,Fase,Percurso,Marca,Vento,Cronometragem,Colocação,Distância do trecho (km),Oficial
+12,Torneio de primavera,2026-04-26,,Estádio de Cidade Fictícia,Oficial,100m,100m,Eliminatória,,12.31,+1.2,Eletrônica,2,,○
+13,Torneio de primavera,2026-04-26,,Estádio de Cidade Fictícia,Oficial,Salto em distância,LJ,,,5.02,-0.4,,,,○
+14,Jogos Municipais,2026-05-16,2026-05-17,,Oficial,Revezamento 4×100 m,4x100mR,Final,3,12.80,,Eletrônica,1,,
+15,Ekiden municipal,2026-11-03,,,Oficial,Ekiden (revezamento de rua),ekiden,,2,0.25.30,,,,8.107,○
+,Torneio de verão,2026-07-20,,,Não oficial,800m,,,,DNS,,,,,
 ```
 
 Um exemplo de marcas da equipe ([Atleta] e [Corredores] em vez de [Percurso]; use os mesmos nomes de [Nome] no CSV de membros):
 
 ```csv
 CSV do TaF-RecordsManager,Equipe,(ID da equipe),Nome da equipe,Equipe de Atletismo da Escola Fictícia,Exportado em,2026-11-16 09:30
-ID da marca,Competição,Data de início,Data de término,Local,Tipo de competição,Prova,Código da prova,Fase,Atleta,Corredores,Marca,Vento,Cronometragem,Colocação
-5,Campeonato Regional,2026-06-07,,,Oficial,100m,100m,Final,Pedro Fictício,,11.85,+0.8,Eletrônica,3
-6,Campeonato Regional,2026-06-07,,,Oficial,Revezamento 4×100 m,4x100mR,Final,,Pedro Fictício／João Fictício／Lucas Fictício／Rafael Fictício,46.10,,Eletrônica,
+ID da marca,Competição,Data de início,Data de término,Local,Tipo de competição,Prova,Código da prova,Fase,Atleta,Corredores,Marca,Vento,Cronometragem,Colocação,Oficial
+5,Campeonato Regional,2026-06-07,,,Oficial,100m,100m,Final,Pedro Fictício,,11.85,+0.8,Eletrônica,3,○
+6,Campeonato Regional,2026-06-07,,,Oficial,Revezamento 4×100 m,4x100mR,Final,,Pedro Fictício／João Fictício／Lucas Fictício／Rafael Fictício,46.10,,Eletrônica,,○
 ```
 
 Um exemplo de membros da equipe (`<nome da equipe>_membros.csv`):
@@ -371,13 +378,14 @@ Número do membro,Nome,Leitura,Sexo,Ano de nascimento,Mês de nascimento,Dia de 
 | Percurso (suas marcas) | O percurso ou trecho que você correu em um revezamento ou ekiden (`3`). Vazio em uma prova individual | Vazio em provas individuais |
 | Atleta (equipe) | O nome do membro em uma prova individual (o mesmo de [Nome] no CSV de membros; se você não ler o CSV de membros junto, o nome mostrado na tela de membros) | Vazio em revezamentos e ekiden |
 | Corredores (equipe) | Os nomes dos membros em um revezamento ou ekiden, a partir do primeiro percurso, separados por `／` (uma `/` de meia largura também serve). Um revezamento precisa exatamente do seu número de corredores. **Membros cujo nome contém `/` ou `／` não podem ser lidos de volta**; renomeie-os na tela de membros | Vazio em provas individuais |
-| Marca | Para tempos, **separe os campos com pontos**: `segundos.centésimos` nos 100m e semelhantes (`12.31`), `minutos.segundos.centésimos` nos 800m e semelhantes (`2.21.40`; também `0.59.80` abaixo de um minuto), `horas.minutos.segundos` na rua (`2.06.12`). Qual parte é minuto ou segundo depende do número de pontos e da prova (você pode omitir os centésimos; **`58.32` nos 800m significa 58 minutos e 32 segundos**). **Tempos manuais só até os décimos** (`12.3`). A forma com dois-pontos (`2:21.40`) também é lida. **Distâncias em metros com casas decimais** (`5.02`; `5.2` é 5m20). Pontos como `5120` **Um resultado sem marca é `DNS`, `DNF`, `DSQ` ou `NM`** (vento e cronometragem vazios). | Não |
+| Marca | Para tempos, **separe os campos com pontos**: `segundos.centésimos` nos 100m e semelhantes (`12.31`), `minutos.segundos.centésimos` nos 800m e semelhantes (`2.21.40`; também `0.59.80` abaixo de um minuto), `horas.minutos.segundos` na rua (`2.06.12`). Qual parte é minuto ou segundo depende do número de pontos e da prova (você pode omitir os centésimos; **`58.32` nos 800m significa 58 minutos e 32 segundos**). **Tempos manuais só até os décimos** (`12.3`). A forma com dois-pontos (`2:21.40`) também é lida. **Distâncias em metros com casas decimais** (`5.02`; `5.2` é 5m20). Pontos como `5120` **Um resultado sem marca é `DNS`, `DNF`, `DSQ` ou `NM`** (vento e cronometragem vazios). **O tempo parcial de um revezamento (suas marcas) só em segundos** (`62.35`). | Não |
 | Vento | `+1.2` ou `-0.4` (`1.2` também é lido). **Só em provas em que o vento é medido**. Vazio se não foi medido | Sim |
 | Cronometragem | `Eletrônica` ou `Manual`. **Obrigatória em provas de tempo (exceto na rua)**, vazia nas demais | Não em provas de tempo |
 | Colocação | A colocação como número (`2`). **Na equipe, só nas linhas de final**. Vazio em uma linha sem marca (`DNS` etc.) | Sim |
 | Distância do trecho (km) (suas marcas) | A distância do trecho de ekiden em km (`8.107`; até 3 casas decimais) | Sim |
+| Oficial | `○` em uma marca de competição oficial com [Oficial] ligado, vazio se desligado. Vazio (não é lido) em outras competições, resultados sem marca e tempos parciais. Qualquer valor diferente de `○`, `〇`, `o` ou `1` faz a linha não servir | Sim (não oficial) |
 
-- Também é possível ler um CSV sem as colunas [Colocação] e [Distância do trecho (km)] (exportado antes). Nesse caso, a colocação e a distância das marcas editadas continuam como estão, e as marcas adicionadas ficam sem elas
+- Também é possível ler um CSV sem as colunas [Colocação], [Distância do trecho (km)] e [Oficial] (exportado antes). Nesse caso, a colocação, a distância e o sinal de oficial das marcas editadas continuam como estão; as marcas adicionadas ficam sem colocação e distância, e o sinal de oficial fica como no app (não oficial se o vento estiver vazio em uma prova em que é medido)
 - **Não é possível adicionar provas por CSV.** Uma linha com uma prova desconhecida não serve. Adicione-a primeiro no app ([capítulo 6](#6-provas-adicionadas)). Membros podem ser adicionados no CSV de membros
 - Linhas da mesma competição (mesmo nome e data de início) precisam ter a mesma data de término, o mesmo local e o mesmo tipo (senão não servem). Mude todas juntas e a competição é atualizada
 - Uma competição que ficou sem marcas não é excluída (exclua-a na lista de competições do [capítulo 5](#5-a-lista-de-competições))
@@ -430,14 +438,14 @@ Há dois planos: **Free** e **Standard**.
 - Ao tocar em algo que o Free não pode fazer, aparece que é preciso Standard. **Em uma equipe criada por outra pessoa, é recusado sem pedir a senha de administração da equipe**
 - “Uma equipe que você criou” é uma equipe criada pelo você do perfil (continua sua mesmo se você a levar para um aparelho novo com um backup do aparelho). Depois que você distribui os dados da equipe, nos aparelhos de quem os recebeu ela é “uma equipe criada por outra pessoa”
 - **O que o plano pago (Standard) acrescenta é que o administrador pode entregar os dados da equipe.** Se um administrador da equipe tiver Standard, a equipe pode ser gerenciada
-- A forma de obter o Standard (compra) será oferecida quando o app for publicado na loja
+- **Por enquanto, todos podem usar as funções do Standard** (não há compras nem anúncios; [Plano] em [Configurações] mostra Standard)
 
 ### Backup do aparelho / celular novo
 {: id="backup-do-aparelho--celular-novo"}
 
 <img src="images/44-personal-data.png" width="260" alt="Backup do aparelho / celular novo"> <img src="images/45-personal-import-confirm.png" width="260" alt="Restaurar a partir do backup?">
 
-**Quando você troca de aparelho, isto leva todos os dados deste aparelho para o novo.** Inclui as suas marcas, competições, suas próprias provas e o perfil, **todas as equipes do aparelho** (tanto as que você criou quanto as que recebeu), os seus nomes registrados nas equipes, o membro que é você, a ordem das provas e a configuração [Passos para desfazer]. No aparelho novo você **continua administrador** das equipes em que é administrador (as equipes que você criou podem ser editadas mesmo no Free).
+**Quando você troca de aparelho, isto leva todos os dados deste aparelho para o novo.** Inclui as suas marcas, competições, suas próprias provas e o perfil, **todas as equipes do aparelho** (tanto as que você criou quanto as que recebeu), os seus nomes registrados nas equipes, o membro que é você (inclusive membros desvinculados com [Este membro não sou eu]), as cores do tema, a ordem das equipes, a ordem das provas e a configuração [Passos para desfazer]. O idioma da tela não é incluído (o aparelho novo segue o próprio idioma). No aparelho novo você **continua administrador** das equipes em que é administrador (as equipes que você criou podem ser editadas mesmo no Free).
 
 1. No aparelho antigo, vá em [Configurações] → [Backup do aparelho / celular novo] → [Criar e enviar backup]. Digite duas vezes uma senha (pelo menos 4 caracteres) e toque em [Enviar]; a tela de compartilhamento do celular abre (o arquivo é `backup de <nome>.tafbackup`). **Envie para você mesmo, por exemplo por e-mail** (ele também contém nomes e datas de nascimento dos membros, então não envie para mais ninguém)
 2. No aparelho novo, informe primeiro o seu perfil e depois vá em [Configurações] → [Backup do aparelho / celular novo] → [Restaurar do backup], escolha o arquivo recebido e digite a senha
@@ -447,6 +455,7 @@ Há dois planos: **Free** e **Standard**.
 - Uma cópia dos seus dados pessoais de antes da importação é mantida, e você pode voltar a ela com [Voltar aos dados pessoais anteriores]
 - Um arquivo com algo ilegível, ou feito por uma versão mais nova do app, mostra “Não é possível importar” com o motivo, e nada muda
 - Também é possível no Free (você envia para você mesmo, então não conta como entregar uma equipe)
+- **No Android, o backup do Google também traz os dados de volta**: se o backup estiver ativado nas configurações do aparelho, suas marcas, equipes e configurações voltam sozinhas ao reinstalar o app ou configurar um aparelho novo com a mesma conta Google (o histórico de desfazer/refazer e os dados pessoais de antes de uma importação não voltam). Quando o backup acontece depende do aparelho; para transferir com certeza, envie o arquivo com os passos acima
 
 ---
 
@@ -525,7 +534,7 @@ Abra com [Marcas da equipe] na barra de baixo. As equipes do aparelho aparecem *
 - O círculo à esquerda de uma linha é a **cor do tema** da equipe (veja “Cor do tema” abaixo)
 - **As equipes em que você é administrador mostram a marca “Administrador”** ([capítulo 11 “Escolher administradores”](#escolher-administradores)). Se você foi escolhido como administrador mas está no Free, aparece em cinza que é preciso Standard
 - “Nome registrado” abaixo da linha é **o seu nome nesta equipe** ([capítulo 12 “Nome registrado”](#nome-registrado)). Se você não definiu, é o nome do perfil
-- O menu (︙) à direita de uma linha só tem [Enviar minhas marcas] e [Importar dados da equipe], que os membros usam com frequência (também estão nas configurações da equipe). Importar daqui **só aceita os dados dessa equipe** (um arquivo de outra equipe mostra “Não é possível importar”). **Se você ainda não está registrado nessa equipe, aparece [Pedido de adesão] em vez de [Enviar minhas marcas]** ([capítulo 12 "Pedido de adesão"](#pedido-de-adesão)).
+- O menu (︙) à direita de uma linha só tem [Enviar minhas marcas] e [Importar dados da equipe], que os membros usam com frequência (também estão em [Enviar e receber marcas]). Importar daqui **só aceita os dados dessa equipe** (um arquivo de outra equipe mostra “Não é possível importar”). **Se você ainda não está registrado nessa equipe, aparece [Pedido de adesão] em vez de [Enviar minhas marcas]** ([capítulo 12 "Pedido de adesão"](#pedido-de-adesão)).
 - "︙" no canto superior direito tem [Enviar minhas marcas] e [Reordenar]. **Se você ainda não está registrado em nenhuma equipe, aparece [Pedido de adesão]** (dá para enviar mesmo antes de receber os dados da equipe)
 
 <img src="images/69-teams-more.png" width="260" alt="O menu da lista de equipes"> <img src="images/61-team-add.png" width="260" alt="O menu de [＋]">
@@ -541,7 +550,7 @@ Toque em [＋] no canto inferior direito e escolha entre:
 
 <img src="images/62-team-reorder.png" width="260" alt="Reordenar equipes">
 
-“︙” no canto superior direito → [Reordenar] passa para o modo de reordenação. Arraste a alça (＝) à direita de uma linha e a nova ordem é mantida. Termine com [Concluído] no canto superior direito.
+“︙” no canto superior direito → [Reordenar] passa para o modo de reordenação. Arraste a alça (＝) à direita de uma linha e a nova ordem é mantida. Termine com [Concluído] no canto superior direito. No modo de reordenação, o [＋] no canto inferior direito e os menus das linhas não aparecem.
 
 - **É uma configuração só deste aparelho**. Ela vai junto no backup do aparelho
 
@@ -556,11 +565,27 @@ A barra de baixo continua na tela da equipe ([Marcas da equipe] fica destacado).
 
 **No canto superior direito há só um “︙”**; toque nele para ver:
 
+- [Desfazer] [Refazer]: desfaz ou refaz a última ação. Para administradores, aparecem só no modo de edição ([capítulo 13 “Desfazer e refazer em uma equipe”](#desfazer-e-refazer-em-uma-equipe))
 - [Modo de edição] ([Voltar a só visualização] no modo de edição): [capítulo 11 “Modo de edição”](#modo-de-edição)
 - [Ranking]: veja “Ranking” abaixo
+- [Enviar e receber marcas]: veja “Enviar e receber marcas” abaixo
 - [Configurações da equipe]: veja “Configurações da equipe” abaixo
 
 **No começo é só visualização**: não há [＋] para adicionar marcas, e tocar em uma linha não abre a edição. Membros e competições também são só visualização. **Os recordes pessoais ficam só nas telas pessoais** ([capítulo 4](#4-recordes-pessoais); não aparecem na tela da equipe).
+
+### Enviar e receber marcas
+{: id="enviar-e-receber-marcas"}
+
+<img src="images/78-record-transfer.png" width="260" alt="Enviar e receber marcas"> <img src="images/79-record-transfer-edit.png" width="260" alt="Enviar e receber marcas (modo de edição)">
+
+Abra com “︙” no canto superior direito da tela da equipe → [Enviar e receber marcas]. Reúne os itens para trocar arquivos com a equipe.
+
+| Grupo | Itens | Aparece | Senha |
+|---|---|---|---|
+| Membros | [Enviar minhas marcas](#enviar-minhas-marcas) (até você ser registrado, [Pedido de adesão](#pedido-de-adesão)), [Importar dados da equipe](#importar-dados-da-equipe) | Sempre | Não é preciso |
+| Administrador | [Receber marcas dos membros](#receber-marcas-dos-membros), [Distribuir dados da equipe](#distribuir-dados-da-equipe) | **No modo de edição** | Já conferida no modo de edição |
+
+- [Importar dados da equipe] fecha a tela da equipe após a confirmação e é feito na lista de equipes. Enquanto isso aparece “Importando…” (nada mais pode ser feito até terminar)
 
 ### Configurações da equipe
 {: id="configurações-da-equipe"}
@@ -571,15 +596,15 @@ Abra com “︙” no canto superior direito da tela da equipe → [Configuraç�
 
 | Grupo | Itens | Aparece | Senha |
 |---|---|---|---|
-| Geral | [Membros](#membros), [Competições](#5-a-lista-de-competições), [Provas adicionadas](#provas-da-equipe), [Cor do tema](#cor-do-tema) | Sempre (adicionar, editar e excluir membros, competições e provas exige o modo de edição) | Não é preciso |
-| Compartilhar marcas | [Importar dados da equipe](#importar-dados-da-equipe), [Enviar minhas marcas](#enviar-minhas-marcas) (até você ser registrado, [Pedido de adesão](#pedido-de-adesão)), [Nome registrado](#nome-registrado), [Este membro não sou eu](#o-membro-que-é-você) (quando há vínculo; não aparece para administradores) | Sempre | Não é preciso |
-| Modo de edição | [Receber marcas dos membros](#receber-marcas-dos-membros), [Distribuir dados da equipe](#distribuir-dados-da-equipe), [Renomear equipe](#renomear-equipe), [Editar no PC (CSV)](#7-editar-no-pc-csv) | **No modo de edição** | Já conferida no modo de edição |
-| Administrador | [Mudar a senha de administração da equipe](#mudar-a-senha-de-administração-da-equipe) | **Administradores** (mesmo fora do modo de edição) | Não é preciso a senha atual |
-| Dados da equipe neste aparelho | [Excluir equipe](#excluir-equipe) | Sempre | **Administradores digitam a senha de administração da equipe**. Os demais só confirmam |
+| Geral | Nome da equipe (no modo de edição, toque nele para [Renomear equipe](#renomear-equipe)), [Nome registrado](#nome-registrado), [Este membro não sou eu](#o-membro-que-é-você) (quando há vínculo; não aparece para administradores), [Cor do tema](#cor-do-tema) | Sempre | Não é preciso |
+| Dados da equipe | [Membros](#membros), [Competições](#5-a-lista-de-competições), [Provas adicionadas](#provas-da-equipe) | Sempre (adicionar, editar e excluir exige o modo de edição) | Não é preciso |
+| Dados da equipe | [Editar no PC (CSV)](#7-editar-no-pc-csv) | **No modo de edição** | Já conferida no modo de edição |
+| Dados da equipe | [Mudar a senha de administração da equipe](#mudar-a-senha-de-administração-da-equipe) | **Administradores** (mesmo fora do modo de edição) | Não é preciso a senha atual |
+| Dados da equipe | [Excluir equipe](#excluir-equipe) (se você não é administrador, [Sair da equipe]) | Sempre | **Administradores digitam a senha de administração da equipe**. Os demais só confirmam |
 
 - Um nome ou uma cor do tema mudados nas configurações aparecem na hora na tela da equipe
-- Se você foi escolhido como administrador mas está no Free, a seção “Administrador” diz que você foi nomeado administrador, mas no Free não pode agir como tal (exceto nas equipes que você criou), e que é preciso Standard para agir como administrador
-- [Importar dados da equipe] e [Excluir equipe] fecham a tela da equipe após a confirmação e são feitos na lista de equipes. Enquanto isso aparece “Importando…” ou “Excluindo…” (nada mais pode ser feito até terminar)
+- Se você foi escolhido como administrador mas está no Free, no lugar de [Mudar a senha de administração da equipe] aparece um aviso de que você foi nomeado administrador, mas no Free não pode agir como tal (exceto nas equipes que você criou), e que é preciso Standard para agir como administrador
+- [Excluir equipe] ([Sair da equipe]) fecha a tela da equipe após a confirmação e é feito na lista de equipes. Enquanto isso aparece “Excluindo…” (“Saindo…” ao sair) e no fim um aviso confirma a exclusão (ou a saída) (nada mais pode ser feito até terminar)
 
 ### Cor do tema
 {: id="cor-do-tema"}
@@ -598,7 +623,7 @@ Com [Automático], as cores são atribuídas na ordem em que as equipes foram cr
 <img src="images/24-team-ranking.png" width="260" alt="Ranking da equipe"> <img src="images/25-ranking-events.png" width="260" alt="Escolher provas">
 
 “︙” no canto superior direito da tela da equipe → [Ranking]. Qualquer pessoa pode abrir (não é preciso senha). Para cada prova e sexo, aparece **a melhor marca de cada membro**, da melhor para a pior.
-**Só contam as marcas das competições oficiais da equipe** (marcas com vento a favor acima do limite e sem medição de vento ficam de fora; a cronometragem manual e a eletrônica são separadas — como no [capítulo 4](#4-recordes-pessoais)).
+**Só contam as marcas oficiais da equipe** (ficam de fora marcas com vento a favor acima do limite e com [Oficial] desligado; marcas sem medição de vento só contam se [Oficial] estiver ligado; cronometragem manual e eletrônica separadas, como no [capítulo 4](#4-recordes-pessoais)).
 
 - [Prova]: toque para abrir uma tela de escolha. **[Todas as provas] é o padrão**; desmarque para escolher **quantas provas quiser** (enquanto [Todas as provas] estiver marcado, não é possível escolher outras).
   Desmarque [Pista], [Campo] ou [Provas combinadas] no alto para ocultar da lista as provas desse grupo (as provas escolhidas continuam escolhidas)
@@ -700,11 +725,11 @@ No modo de edição, toque em [＋] no canto inferior direito (ou no [＋] do ca
 
 <img src="images/40-merge-member.png" width="260" alt="Remetente e membro"> <img src="images/41-merge-records.png" width="260" alt="Conferir as marcas">
 
-No modo de edição, [Receber marcas dos membros] nas configurações da equipe. Escolha o arquivo enviado por um membro (`.tafrec`; [capítulo 12 “Enviar minhas marcas”](#enviar-minhas-marcas)) e abre-se uma tela para **conferir as marcas uma a uma** antes de adicioná-las às marcas da equipe.
+No modo de edição, [Receber marcas dos membros] em [Enviar e receber marcas]. Escolha o arquivo enviado por um membro (`.tafrec`; [capítulo 12 “Enviar minhas marcas”](#enviar-minhas-marcas)) e abre-se uma tela para **conferir as marcas uma a uma** antes de adicioná-las às marcas da equipe.
 
 <img src="images/71-merge-join-request.png" width="260" alt="Pedido de adesão">
 
-Se o arquivo for um **pedido de adesão**, aparece "Pedido de adesão" no topo. Defina qual membro é ("Remetente" abaixo) e toque em **[Registrar como membro] sem marcar nenhuma marca** para registrá-lo como membro (se vieram marcas, você pode marcá-las e adicioná-las também). Depois de registrar, distribua os dados da equipe ([Distribuir dados da equipe](#distribuir-dados-da-equipe)).
+Se o arquivo for um **pedido de adesão**, aparece "Pedido de adesão" no topo. Defina qual membro é ("Remetente" abaixo) e toque em **[Registrar como membro]** para registrá-lo como membro. Se vieram marcas, **elas já vêm marcadas e são adicionadas também** (para só registrar, desmarque-as e toque em [Registrar como membro]). Depois de registrar, distribua os dados da equipe ([Distribuir dados da equipe](#distribuir-dados-da-equipe)).
 
 - **Remetente**: nome, sexo e data de nascimento. Decida **de quem são essas marcas**
   - Para um membro cujas marcas você já juntou antes (ou que recebeu os dados da equipe que você entregou), **é decidido automaticamente** (identificado pelo ID de membro; é a mesma pessoa mesmo que o nome tenha mudado)
@@ -716,9 +741,11 @@ Se o arquivo for um **pedido de adesão**, aparece "Pedido de adesão" no topo. 
   - Se o nome do membro escolhido for diferente do nome enviado, escolha **o nome que aparece nas marcas da equipe**: o nome registrado ou o nome enviado
   - Se ninguém corresponder, use [Adicionar como membro] (adicionado com o nome, o sexo e a data de nascimento enviados)
 - **Competições**: juntadas na competição da equipe com o mesmo nome e as mesmas datas, ou adicionadas como competição oficial se não houver. Se uma competição **se sobrepuser em pelo menos um dia** (mesmo com outro nome ou outras datas), você pode escolher juntá-las nela
-- **Marcas**: marque as marcas a adicionar à equipe (no começo nenhuma está marcada; há também [Marcar tudo])
+- **Marcas**: marque as marcas a adicionar à equipe (**no começo, todas as que podem ser adicionadas estão marcadas**; há também [Desmarcar tudo] e [Marcar tudo])
+  - Se foram enviadas marcas mas nenhuma está marcada, aparece um aviso (também na confirmação de [Registrar como membro])
   - **Marcas que já estão na equipe** (mesmo membro, prova, competição, fase, marca, vento e cronometragem) e **marcas de provas que a equipe não tem** mostram o motivo e não podem ser escolhidas
   - Se houver **comprovante**, [Abrir a fonte (destino)] abre o navegador (**você vê para onde vai antes de tocar**; só http e https são abertos), e tocar em uma foto mostra-a em tamanho grande. **Os comprovantes não ficam guardados nas marcas da equipe**
+- **[Adicionar à equipe] só pode ser tocado depois de rolar até o fim e conferir as marcas** (o botão diz "Role até o fim para conferir"). Se tudo couber na tela, dá para tocar na hora
 - Com [Adicionar à equipe], você confere os membros a adicionar, os nomes a mudar, as competições a adicionar e o número de marcas antes de adicioná-las
 - Um arquivo de outra equipe, um arquivo que não é de marcas de membros ou **um arquivo adulterado** (uma fonte que não é http nem https, mais de 5 fotos ou fotos com mais de 10 MB) mostra “Não é possível importar” com o motivo
 - Se não foi possível adicionar (por exemplo, um membro foi excluído enquanto a tela estava aberta), uma mensagem avisa que não foi possível adicionar à equipe. A equipe não muda
@@ -731,7 +758,7 @@ Se o arquivo for um **pedido de adesão**, aparece "Pedido de adesão" no topo. 
 
 Entrega aos membros os dados da equipe reunidos (membros, competições, marcas e provas da equipe).
 
-- No modo de edição, [Distribuir dados da equipe] nas configurações da equipe (**só Standard**; [capítulo 8 “Plano”](#plano)). Digite duas vezes uma **senha de distribuição** (a senha que os membros usam para abrir o arquivo; pelo menos 4 caracteres) e toque em [Distribuir]; a tela de compartilhamento do celular abre (o arquivo é `<nome da equipe>.tafteam`)
+- No modo de edição, [Distribuir dados da equipe] em [Enviar e receber marcas] (**só Standard**; [capítulo 8 “Plano”](#plano)). Digite duas vezes uma **senha de distribuição** (a senha que os membros usam para abrir o arquivo; pelo menos 4 caracteres) e toque em [Distribuir]; a tela de compartilhamento do celular abre (o arquivo é `<nome da equipe>.tafteam`)
 - O arquivo é criptografado com a senha de distribuição, então quem não a conhece não consegue lê-lo
 - A senha de distribuição é **para os membros**. Faça-a diferente da senha de administração da equipe (se fossem iguais, os membros poderiam entrar no modo de edição). **Conte-a por um meio diferente do arquivo (pessoalmente, por exemplo)**
 - **Ele contém nomes e datas de nascimento dos membros, então envie só dentro da equipe**
@@ -742,7 +769,7 @@ Entrega aos membros os dados da equipe reunidos (membros, competições, marcas 
 
 <img src="images/14-team-rename.png" width="260" alt="Renomear equipe">
 
-No modo de edição, [Renomear equipe] nas configurações da equipe. Digite o novo nome da equipe e toque em [Mudar] (a senha foi conferida ao entrar no modo de edição, então não é pedida de novo).
+No modo de edição, toque no nome da equipe no topo das configurações da equipe (só visualizando, o nome apenas aparece e não pode ser tocado). Digite o novo nome da equipe e toque em [Mudar] (a senha foi conferida ao entrar no modo de edição, então não é pedida de novo).
 
 ### Mudar a senha de administração da equipe
 {: id="mudar-a-senha-de-administração-da-equipe"}
@@ -765,7 +792,7 @@ Na ordem em que um membro os usa: do envio do pedido de adesão ao recebimento d
 
 **Para entrar em uma equipe, primeiro envie um [Pedido de adesão].** Seu nome, sexo e data de nascimento chegam ao administrador, que registra você como membro ([capítulo 11 "Receber marcas dos membros"](#receber-marcas-dos-membros)). **Dá para enviar mesmo sem marcas**, então técnicos e outras pessoas sem marcas também podem virar membros por aqui.
 
-- Abra com [Pedido de adesão] em "︙" no canto superior direito da lista de equipes (se você já tem os dados da equipe, também pelo menu de uma linha ou pelas configurações da equipe). Escolha [Enviar para a equipe] (**se ainda não recebeu os dados da equipe**, "Uma equipe cujos dados você ainda não recebeu")
+- Abra com [Pedido de adesão] em "︙" no canto superior direito da lista de equipes (se você já tem os dados da equipe, também pelo menu de uma linha ou por [Enviar e receber marcas]). Escolha [Enviar para a equipe] (**se ainda não recebeu os dados da equipe**, "Uma equipe cujos dados você ainda não recebeu")
 - Se tiver marcas para enviar, você pode escolhê-las e enviá-las junto, como em [Enviar minhas marcas](#enviar-minhas-marcas). Senão, envie sem marcar nada
 - [Enviar pedido] abre a tela de compartilhamento do celular. Envie ao administrador
 - **Quando você importar os dados da equipe em que o administrador registrou você, fica vinculado a esse membro ([O membro que é você](#o-membro-que-é-você)) e [Pedido de adesão] passa a ser [Enviar minhas marcas].** Até lá continua [Pedido de adesão] (você pode enviar de novo)
@@ -775,7 +802,7 @@ Na ordem em que um membro os usa: do envio do pedido de adesão ao recebimento d
 
 <img src="images/36-team-open.png" width="260" alt="Senha de distribuição"> <img src="images/34-team-import.png" width="260" alt="Sobrescrever esta equipe no aparelho?">
 
-Em [＋] no canto inferior direito da lista de equipes → [Importar dados da equipe] (também pelo menu de uma linha ou pelas configurações da equipe), escolha o arquivo do administrador (`.tafteam`) e digite a **senha de distribuição** (se estiver errada, uma mensagem avisa).
+Em [＋] no canto inferior direito da lista de equipes → [Importar dados da equipe] (também pelo menu de uma linha ou por [Enviar e receber marcas]), escolha o arquivo do administrador (`.tafteam`) e digite a **senha de distribuição** (se estiver errada, uma mensagem avisa).
 
 - Para uma equipe que ainda não está no aparelho, aparece “Importar esta equipe?”. [Importar] a adiciona à lista
 - **Se a mesma equipe já estiver lá, aparece “Sobrescrever esta equipe no aparelho?” com o número de membros e de marcas atuais e dos dados recebidos.** [Sobrescrever] substitui a equipe no aparelho pelos dados recebidos (você pode voltar à equipe de antes com “︙” → [Desfazer] na tela da equipe, [capítulo 13](#desfazer-e-refazer-em-uma-equipe); as suas próprias marcas não mudam). Confira os números para não sobrescrever com dados mais antigos
@@ -792,8 +819,8 @@ Em [＋] no canto inferior direito da lista de equipes → [Importar dados da eq
 **Se os dados da equipe tiverem marcas suas que não estão nas suas marcas pessoais, depois de importar aparece “Importar suas marcas?”.** Também mostra de quem são as marcas (nome, sexo, data de nascimento). Desmarque as marcas que você não quer e toque em [Importar N marcas] (no começo todas estão marcadas). Se não houver nenhuma, nada aparece.
 
 - **Se esse membro não for você, toque em [Este membro não sou eu]** (veja “O membro que é você” abaixo)
-- As suas marcas são as marcas **do membro que é você**, mais as marcas de revezamento e ekiden em que esse membro correu (adicionadas às suas marcas pessoais como o seu percurso ou trecho)
-- Resultados sem marca (DNS etc.) não aparecem. A colocação na final vem junto
+- Suas marcas são as do **membro que é você**, mais as marcas de ekiden em que esse membro correu (entram nas suas marcas pessoais como seu trecho). **Marcas de revezamento não aparecem** (suas marcas pessoais de revezamento são seus tempos parciais, diferentes das marcas de revezamento da equipe)
+- Resultados sem marca (DNS etc.) não aparecem. A colocação na final vem junto [Oficial] vem junto também.
 - As marcas que você já tem não aparecem. Se é a mesma marca é decidido pela **data da competição, prova e marca** (se os períodos das competições se sobrepuserem em pelo menos um dia e a prova e a marca forem iguais, é a mesma marca; os nomes das competições podem ser diferentes)
 - Para onde vão: se as suas marcas pessoais tiverem uma competição **oficial** cujo período se sobrepõe (não de treino nem não oficial, para que as marcas não saiam dos seus recordes pessoais), elas vão para **essa competição (com o nome que você deu a ela)**. Senão, é adicionada às suas marcas pessoais uma competição com o nome e as datas da competição da equipe
 - Se as suas marcas pessoais estiverem sendo editadas no PC ([capítulo 7](#sendo-editado-no-pc)), elas não são importadas (leia o CSV de volta e depois importe de novo os dados da equipe para ver)
@@ -807,7 +834,7 @@ Em [＋] no canto inferior direito da lista de equipes → [Importar dados da eq
 - Se ainda não enviou nem um pedido de adesão nem marcas, você não fica vinculado (mesmo assim pode importar)
 - **Se o administrador vinculou você a outra pessoa (um membro com o mesmo nome, por exemplo)**:
   - Se o administrador perceber, escolher de novo com [Escolher outro membro] e entregar de novo os dados da equipe, **você é vinculado de novo automaticamente ao membro certo ao importá-los** (você não precisa fazer nada)
-  - Se você perceber, toque em [Este membro não sou eu]. Ele fica em “Compartilhar marcas” nas configurações da equipe (ao lado do nome, do sexo e da data de nascimento do membro vinculado) e em “Importar suas marcas?” acima. O vínculo é removido, e na próxima importação você não será vinculado a esse membro. **Avise o administrador da equipe** para que ele junte de novo as suas marcas
+  - Se você perceber, toque em [Este membro não sou eu]. Ele fica em “Geral” nas configurações da equipe (ao lado do nome, do sexo e da data de nascimento do membro vinculado) e em “Importar suas marcas?” acima. O vínculo é removido, e na próxima importação você não será vinculado a esse membro. **Avise o administrador da equipe** para que ele junte de novo as suas marcas
   - Ao tocar, é pedido que você confirme a remoção do vínculo com esse membro (não dá para desfazer se tocar por engano). Para recuperá-lo depois de remover, exclua a equipe e importe-a de novo
   - [Este membro não sou eu] **não aparece para administradores** (são eles que decidem os vínculos)
 
@@ -826,13 +853,13 @@ Deixe vazio e toque em [Definir] para voltar ao nome do perfil. **O nome digitad
 
 Envia as suas marcas ao administrador da equipe. O administrador as confere e as adiciona às marcas da equipe ([capítulo 11 “Receber marcas dos membros”](#receber-marcas-dos-membros)). **Até você ser registrado como membro, aqui aparece [Pedido de adesão]** ([Pedido de adesão](#pedido-de-adesão)).
 
-- Abra com [Enviar minhas marcas] em “︙” no canto superior direito da lista de equipes, no menu de uma linha ou nas configurações da equipe. Escolha [Enviar para a equipe] (**se você ainda não recebeu os dados da equipe**, “Uma equipe cujos dados você ainda não recebeu”)
+- Abra com [Enviar minhas marcas] em “︙” no canto superior direito da lista de equipes, no menu de uma linha ou em [Enviar e receber marcas]. Escolha [Enviar para a equipe] (**se você ainda não recebeu os dados da equipe**, “Uma equipe cujos dados você ainda não recebeu”)
 - **O nome enviado** é o seu nome registrado nesta equipe (ou o nome do perfil, se você não definiu). O seu sexo e a sua data de nascimento vão junto
   - **Se você estiver vinculado ao membro que é você, o nome, o sexo e a data de nascimento não são enviados** (aparece “Envio com seu ID de membro”)
 - Escolha **[De] – [Até]** (meses) e as marcas das competições que começam nesse intervalo aparecem **por competição**. No começo é **a temporada atual** (de abril até este mês)
 - **Só as marcas que podem ser enviadas aparecem, e no começo todas estão marcadas**. Desmarque as que você não quer enviar. A marcação no cabeçalho de uma competição desmarca ou marca todas as marcas dessa competição
   - **Marcas que já estão na equipe não aparecem** (quando os dados da equipe recebidos já têm a mesma marca que a sua; o número aparece abaixo em “Marcas não enviadas”)
-  - Só são enviadas **marcas de provas individuais em competições oficiais** (as marcas da equipe são só oficiais)
+  - Só são enviadas **marcas de provas individuais em competições oficiais** (as marcas da equipe são só oficiais) **Marcas com [Oficial] desligado também não são enviadas** (uma marca sem vento com [Oficial] ligado é oficial também na equipe).
   - **Marcas de revezamento e ekiden não são enviadas** (os revezamentos e o ekiden da equipe são registrados pelo administrador)
   - **Resultados sem marca (DNS etc.) não são enviados**. Das colocações, **só a colocação na final** é enviada junto
   - **Marcas de provas que a equipe não tem não são enviadas**. As marcas da sua própria prova são enviadas como a prova da equipe se você as vinculou ([capítulo 6](#vincular-provas-da-equipe))
@@ -866,7 +893,7 @@ Ao excluir uma equipe, a versão de antes da exclusão fica guardada neste apare
 
 <img src="images/15-team-delete.png" width="260" alt="Excluir equipe">
 
-[Excluir equipe] nas configurações da equipe. **Todos os membros e marcas da equipe neste aparelho são excluídos** (a versão de antes da exclusão fica guardada e pode ser recuperada com [Restaurar uma equipe excluída](#restaurar-uma-equipe-excluída)).
+[Excluir equipe] nas configurações da equipe ([Sair da equipe] se você não é administrador). **Todos os membros e marcas da equipe neste aparelho são excluídos** (a versão de antes da exclusão fica guardada e pode ser recuperada com [Restaurar uma equipe excluída](#restaurar-uma-equipe-excluída)).
 
 - **Administradores digitam a senha de administração da equipe e tocam em [Excluir]** (para evitar erros)
-- Os demais (membros e ajudantes) podem excluí-la após uma simples mensagem de confirmação. Se o administrador entregar de novo os dados da equipe, você pode importá-la de novo
+- Para os demais (membros e ajudantes) aparece [Sair da equipe]; após a confirmação “Sair desta equipe?”, tocam em [Sair]. Se o administrador entregar de novo os dados da equipe, você pode importá-la de novo

@@ -126,13 +126,18 @@ Ogni volta che aggiungi, cambi o elimini un risultato, una gara, una disciplina 
 Scegli e inserisci dall’alto in basso.
 
 1. Scegli la **gara** (**obbligatoria**). Se non c’è, aggiungila subito con [＋] a destra (nome, data di inizio, data di fine, luogo, tipo). Se non c’è ancora nessuna gara, anche toccando il campo della gara si apre la schermata per aggiungerla. Modifica la gara scelta con il pulsante della matita
-2. Scegli la **disciplina**. Per una staffetta o un ekiden, scegli anche la tua frazione o il tuo tratto (gli altri frazionisti non li inserisci). **Per un ekiden, la distanza del tratto va accanto al tratto** (facoltativa: [km] e [m]; per 8,107 km inserisci `8` e `107`)
+2. Scegli la **disciplina**. Per una staffetta o un ekiden, scegli anche la tua frazione o il tuo tratto (gli altri frazionisti non li inserisci). **Per un ekiden, la distanza del tratto va accanto al tratto** (facoltativa: [km] e [m]; per 8,107 km inserisci `8` e `107`) **Per una staffetta inserisci il tuo [Tempo parziale]** (sotto)
 3. Il **turno** (Nessuno, Batteria, 2º turno, 3º turno, Semifinale, Finale)
 4. **Esito**: di solito lascia [Con risultato]. Se non sei partito o non c’è un risultato, scegli DNS (Non partito), DNF (Ritirato), DSQ (Squalificato) o NM (Nessuna misura). I campi di risultato, vento e cronometraggio spariscono e puoi salvare così (DNF solo per le corse, NM solo per salti e lanci). **Gli esiti senza risultato non contano per i primati personali**
 5. La **posizione** (facoltativa). È [Piazzamento] quando il turno è una finale, altrimenti [Posizione in batteria]. Non compare per un esito senza risultato
 6. Inserisci il **risultato** nel campo di ciascuna unità (`11` [s] `88` [1/100 s], `6` [m] `12` [cm]). Usa i tasti numerici o i pulsanti su e giù (rotella) a destra di un campo. I numeri fuori intervallo non si possono digitare
 7. Per una disciplina a tempo, scegli cronometraggio elettrico o manuale. Per una disciplina in cui si misura il vento, inserisci [＋] / [－] e la velocità del vento (m/s, in decimi)
-8. [Salva] in alto a destra (si può toccare anche con la tastiera aperta)
+8. **[Ufficiale]** (solo per i risultati di gare ufficiali): attivo all’inizio. **In una disciplina in cui si misura il vento è disattivato finché il vento è vuoto**, e si attiva quando inserisci il vento. I risultati con l’interruttore disattivato non contano per i primati personali né per la classifica della squadra, e l’elenco mostra «Non ufficiale». **Se il risultato è ufficiale anche senza misura del vento, attivalo.** Un risultato con vento a favore oltre il limite (più di +2,0 m/s) non è ufficiale anche se attivo
+9. [Salva] in alto a destra (si può toccare anche con la tastiera aperta)
+
+<img src="images/80-record-official.png" width="260" alt="[Ufficiale] (disattivato perché il vento è vuoto)"> <img src="images/81-record-relay-lap.png" width="260" alt="Tempo parziale di una staffetta">
+
+**Tempo parziale di una staffetta**: scegliendo una staffetta, sopra i campi del risultato appare [Tempo parziale] e ci sono solo [s] e [1/100 s]. Inserisci il tempo della tua frazione **in secondi, anche oltre i 60 secondi** (per 1:02.35, `62` e `35`). Anche l’elenco lo mostra in secondi con «Tempo parziale». I tempi parziali sono sempre non ufficiali e [Ufficiale] non appare (compaiono nei primati personali solo con [Includi non ufficiali])
 
 <img src="images/76-record-ekiden-dnf.png" width="260" alt="Distanza del tratto di un ekiden con esito senza risultato (DNF) scelto">
 
@@ -173,8 +178,8 @@ Aprili da «︙» in alto a destra nell’elenco dei risultati → [Primati pers
 - [Posizioni mostrate]: quante posizioni mostrare (1 per impostazione predefinita)
 - [Includi non ufficiali] (un piccolo pulsante che mostra una spunta quando lo tocchi): per impostazione predefinita contano solo i risultati delle gare ufficiali. I risultati di allenamento non contano mai
 - Gli esiti senza risultato (DNS e simili) non contano
-- I risultati con vento a favore oltre il limite (più di +2,0 m/s) e quelli senza misura del vento in una disciplina in cui il vento si misura non contano
-  (nell’elenco sopra, i 100m con +2,4 ai campionati provinciali non sono un primato personale)
+- I risultati con [Ufficiale] disattivato e i tempi parziali delle staffette contano solo con [Includi non ufficiali]
+- I risultati con vento a favore oltre il limite (più di +2,0 m/s) non contano (i 100 m con +2,4 ai campionati provinciali dell’elenco sopra non sono tra i primati personali; l’elenco li mostra come «Non ufficiale»). Un risultato senza misura del vento in una disciplina in cui si misura il vento conta solo se [Ufficiale] è attivo
 
 ## 5. L’elenco delle gare
 {: id="5-lelenco-delle-gare"}
@@ -188,8 +193,9 @@ Aprilo da «︙» in alto a destra nell’elenco dei risultati → [Gare] (nella
   - Per una gara di un giorno, lascia la data di fine com’è. Cambia [Data di fine] solo per gare di due o più giorni
   - Il tipo è Ufficiale, Non ufficiale o Allenamento (una gara ufficiale è Ufficiale)
   - **Tocca il campo del luogo per vedere come suggerimenti i luoghi inseriti in precedenza** (prima quelli delle gare più recenti; digitando si restringono ai luoghi che contengono il testo). Toccane uno per inserirlo. Se il luogo non è nell’elenco, digitalo. Nella schermata della squadra sono mostrati i luoghi delle gare di quella squadra
+  - **Anche il campo del nome della gara suggerisce i nomi inseriti in precedenza** (si usa come il luogo). Utile per inserire una gara annuale con lo stesso nome
 
-<img src="images/68-competition-place.png" width="260" alt="Suggerimenti per il luogo">
+<img src="images/68-competition-place.png" width="260" alt="Suggerimenti per il luogo"> <img src="images/77-competition-name.png" width="260" alt="Suggerimenti per il nome della gara">
 
 - **Tieni premuta una riga e scegli [Copia e aggiungi] per aggiungere una nuova gara copiata da essa** (come con la pressione prolungata su un risultato). Usalo per copiare la gara della stagione scorsa e cambiare solo le date.
   Si apre una schermata «Copia e aggiungi» con nome, data di inizio, data di fine, luogo e tipo compilati; cambia le date (e il nome) e tocca [Aggiungi]. La gara originale non cambia. [Modifica] nel menu della pressione prolungata fa lo stesso che toccare la riga
@@ -216,7 +222,7 @@ come le discipline standard. **I risultati nelle tue discipline non entrano nei 
 - **Una disciplina non può avere lo stesso nome di una disciplina standard o di un’altra disciplina aggiunta** (compare «Esiste una disciplina con lo stesso nome» e [Aggiungi] non si può toccare)
 - Tocca una riga per modificarla. **Per una disciplina con risultati si possono cambiare solo il nome e i campi del tempo** (cambiare cosa si misura cambierebbe il significato dei risultati; i campi del tempo cambiano solo l’aspetto dei campi di inserimento)
 - Elimina con il pulsante del cestino. **Una disciplina con risultati non può essere eliminata** (elimina prima i risultati)
-- Anche le discipline ricevute da una squadra sono elencate come «discipline della squadra» (non si possono modificare)
+- Anche le discipline ricevute da una squadra sono elencate come «discipline della squadra» (**non si possono modificare**, perché sono della squadra, ma si possono eliminare). Con il pulsante della catena → [Collega a una delle tue discipline] puoi collegarle a una tua disciplina (vedi «Collegare le discipline della squadra» più sotto)
 
 ### Esportare e importare discipline (componenti aggiuntivi)
 {: id="esportare-e-importare-discipline-componenti-aggiuntivi"}
@@ -231,7 +237,8 @@ Usa [Esporta discipline] e [Importa discipline] in «︙» in alto a destra. Sol
   - **Discipline importate in precedenza e aggiornate al nuovo contenuto**: la **stessa disciplina** importata in precedenza (dallo stesso componente aggiuntivo o dalla stessa squadra) di cui l’amministratore ha cambiato il nome o altri dati. Anche la disciplina sul tuo dispositivo prende quel nome. **Una disciplina diversa che ha solo lo stesso nome non è contata qui**
   - **Discipline collegate alle tue discipline con lo stesso nome e la stessa forma**: se una disciplina della squadra arriva **per la prima volta** e una delle tue discipline ha **lo stesso nome e la stessa forma (cosa si misura, dove, formato, numero di frazionisti, vento)**, vengono collegate automaticamente (vedi «Collegare le discipline della squadra» più sotto; la stessa disciplina non compare due volte). Le discipline già presenti sul dispositivo non vengono mai collegate automaticamente, quindi un collegamento rimosso con [Rimuovi collegamento] resta rimosso anche se importi di nuovo
   - **«Stesso nome di un’altra disciplina»**: discipline con lo stesso nome ma **forma diversa**, che non è stato possibile collegare (per esempio, i tuoi «150m» non misurano il vento e i «150m» della squadra sì). Ci sono entrambe: **rinomina la tua disciplina** per distinguerle (le discipline della squadra non si possono rinominare)
-  - Le discipline con risultati e forma diversa non vengono cambiate. Se il file non è un file di discipline, compare che le discipline non si possono importare
+  - Le discipline con risultati e forma diversa non vengono cambiate (compaiono in «Non aggiornate perché hanno risultati e una forma diversa»). Se il file non è un file di discipline, compare che le discipline non si possono importare
+  - Se importi nella schermata di una squadra, le tue discipline contenute nel file non vengono aggiunte alla squadra (compaiono in «Discipline personali, che non vengono aggiunte a una squadra (saltate)»)
 - Lo stesso funziona in «Discipline aggiunte» nella schermata della squadra (solo in modalità modifica). L’amministratore esporta le discipline della squadra e le consegna ai membri
 
 ### Collegare le discipline della squadra
@@ -252,7 +259,7 @@ Si possono collegare solo **le tue discipline e le discipline della squadra** (l
 - Nella riga espansa, [Nome mostrato] ti permette di scegliere il nome mostrato nelle schermate tra il nome della tua disciplina e quelli delle discipline collegate. **La scelta non cambia il nome della tua disciplina** (viene mostrato il nome della tua disciplina; scegli di nuovo il tuo nome per tornare)
 - Per modificarla, usa [Modifica questa disciplina] nella riga espansa. Anche se collegata, si possono cambiare il nome e i campi del tempo
 - Se elimini la tua disciplina, le discipline della squadra collegate vengono scollegate e ricompaiono
-- Di una disciplina collegata si può cambiare solo il nome. Le discipline della squadra non cambiano
+- Il collegamento non cambia la disciplina della squadra in sé (i dati della squadra)
 
 ## 7. Modifica su PC (CSV)
 {: id="7-modifica-su-pc-csv"}
@@ -318,21 +325,21 @@ Un esempio dei tuoi risultati:
 
 ```csv
 CSV di TaF-RecordsManager,Personale,(il tuo ID),Nome,Giulia Fittizia,Esportato il,2026-11-16 09:30
-ID risultato,Gara,Data di inizio,Data di fine,Luogo,Tipo di gara,Disciplina,Codice disciplina,Turno,Frazione,Risultato,Vento,Cronometraggio,Piazzamento,Distanza del tratto (km)
-12,Meeting di primavera,2026-04-26,,Stadio di Città Fittizia,Ufficiale,100m,100m,Batteria,,12.31,+1.2,Elettrico,2,
-13,Meeting di primavera,2026-04-26,,Stadio di Città Fittizia,Ufficiale,Salto in lungo,LJ,,,5.02,-0.4,,,
-14,Giochi cittadini,2026-05-16,2026-05-17,,Ufficiale,Staffetta 4×100 m,4x100mR,Finale,3,51.20,,Elettrico,1,
-15,Ekiden cittadino,2026-11-03,,,Ufficiale,Ekiden (staffetta su strada),ekiden,,2,0.25.30,,,,8.107
-,Meeting estivo,2026-07-20,,,Non ufficiale,800m,,,,DNS,,,,
+ID risultato,Gara,Data di inizio,Data di fine,Luogo,Tipo di gara,Disciplina,Codice disciplina,Turno,Frazione,Risultato,Vento,Cronometraggio,Piazzamento,Distanza del tratto (km),Ufficiale
+12,Meeting di primavera,2026-04-26,,Stadio di Città Fittizia,Ufficiale,100m,100m,Batteria,,12.31,+1.2,Elettrico,2,,○
+13,Meeting di primavera,2026-04-26,,Stadio di Città Fittizia,Ufficiale,Salto in lungo,LJ,,,5.02,-0.4,,,,○
+14,Giochi cittadini,2026-05-16,2026-05-17,,Ufficiale,Staffetta 4×100 m,4x100mR,Finale,3,12.80,,Elettrico,1,,
+15,Ekiden cittadino,2026-11-03,,,Ufficiale,Ekiden (staffetta su strada),ekiden,,2,0.25.30,,,,8.107,○
+,Meeting estivo,2026-07-20,,,Non ufficiale,800m,,,,DNS,,,,,
 ```
 
 Un esempio di risultati della squadra ([Atleta] e [Frazionisti] al posto di [Frazione]; usa gli stessi nomi di [Nome] nel CSV dei membri):
 
 ```csv
 CSV di TaF-RecordsManager,Squadra,(ID della squadra),Nome della squadra,Atletica Scuola Fittizia,Esportato il,2026-11-16 09:30
-ID risultato,Gara,Data di inizio,Data di fine,Luogo,Tipo di gara,Disciplina,Codice disciplina,Turno,Atleta,Frazionisti,Risultato,Vento,Cronometraggio,Piazzamento
-5,Campionati distrettuali,2026-06-07,,,Ufficiale,100m,100m,Finale,Marco Fittizio,,11.85,+0.8,Elettrico,3
-6,Campionati distrettuali,2026-06-07,,,Ufficiale,Staffetta 4×100 m,4x100mR,Finale,,Marco Fittizio／Luca Fittizio／Paolo Fittizio／Andrea Fittizio,46.10,,Elettrico,
+ID risultato,Gara,Data di inizio,Data di fine,Luogo,Tipo di gara,Disciplina,Codice disciplina,Turno,Atleta,Frazionisti,Risultato,Vento,Cronometraggio,Piazzamento,Ufficiale
+5,Campionati distrettuali,2026-06-07,,,Ufficiale,100m,100m,Finale,Marco Fittizio,,11.85,+0.8,Elettrico,3,○
+6,Campionati distrettuali,2026-06-07,,,Ufficiale,Staffetta 4×100 m,4x100mR,Finale,,Marco Fittizio／Luca Fittizio／Paolo Fittizio／Andrea Fittizio,46.10,,Elettrico,,○
 ```
 
 Un esempio di membri della squadra (`<nome della squadra>_membri.csv`):
@@ -371,13 +378,14 @@ Numero membro,Nome,Lettura,Sesso,Anno di nascita,Mese di nascita,Giorno di nasci
 | Frazione (i tuoi risultati) | La frazione o il tratto che hai corso in una staffetta o in un ekiden (`3`). Vuota per una disciplina individuale | Vuota per le discipline individuali |
 | Atleta (squadra) | Il nome del membro per una disciplina individuale (lo stesso di [Nome] nel CSV dei membri; se non leggi insieme il CSV dei membri, il nome mostrato nella schermata dei membri) | Vuota per staffette ed ekiden |
 | Frazionisti (squadra) | I nomi dei membri per una staffetta o un ekiden, dalla prima frazione, separati da `／` (va bene anche `/` a mezza larghezza). Una staffetta richiede esattamente il suo numero di frazionisti. **I membri il cui nome contiene `/` o `／` non si possono rileggere**: rinominali nella schermata dei membri | Vuota per le discipline individuali |
-| Risultato | Per i tempi, **separa i campi con punti**: `secondi.centesimi` per i 100m e simili (`12.31`), `minuti.secondi.centesimi` per gli 800m e simili (`2.21.40`; anche `0.59.80` sotto il minuto), `ore.minuti.secondi` su strada (`2.06.12`). Quale parte siano minuti o secondi dipende dal numero di punti e dalla disciplina (puoi omettere i centesimi; **`58.32` negli 800m significa 58 minuti e 32 secondi**). **I tempi manuali solo ai decimi** (`12.3`). Viene letta anche la forma con i due punti (`2:21.40`). **Le misure in metri con decimali** (`5.02`; `5.2` è 5m20). I punti come `5120` **Un esito senza risultato è `DNS`, `DNF`, `DSQ` o `NM`** (vento e cronometraggio vuoti). | No |
+| Risultato | Per i tempi, **separa i campi con punti**: `secondi.centesimi` per i 100m e simili (`12.31`), `minuti.secondi.centesimi` per gli 800m e simili (`2.21.40`; anche `0.59.80` sotto il minuto), `ore.minuti.secondi` su strada (`2.06.12`). Quale parte siano minuti o secondi dipende dal numero di punti e dalla disciplina (puoi omettere i centesimi; **`58.32` negli 800m significa 58 minuti e 32 secondi**). **I tempi manuali solo ai decimi** (`12.3`). Viene letta anche la forma con i due punti (`2:21.40`). **Le misure in metri con decimali** (`5.02`; `5.2` è 5m20). I punti come `5120` **Un esito senza risultato è `DNS`, `DNF`, `DSQ` o `NM`** (vento e cronometraggio vuoti). **Il tempo parziale di una staffetta (i tuoi risultati) solo in secondi** (`62.35`). | No |
 | Vento | `+1.2` o `-0.4` (viene letto anche `1.2`). **Solo per le discipline in cui si misura il vento**. Vuoto se non è stato misurato | Sì |
 | Cronometraggio | `Elettrico` o `Manuale`. **Obbligatorio per le discipline a tempo (tranne su strada)**, vuoto altrimenti | No per le discipline a tempo |
 | Piazzamento | La posizione come numero (`2`). **Per una squadra, solo nelle righe di finale**. Vuoto in una riga senza risultato (`DNS` ecc.) | Sì |
 | Distanza del tratto (km) (i tuoi risultati) | La distanza del tratto di ekiden in km (`8.107`; fino a 3 decimali) | Sì |
+| Ufficiale | `○` per un risultato di una gara ufficiale con [Ufficiale] attivo, vuoto se disattivato. Vuoto (non letto) per altre gare, esiti senza risultato e tempi parziali. Qualsiasi valore diverso da `○`, `〇`, `o` o `1` rende la riga non conforme | Sì (non ufficiale) |
 
-- Si può leggere anche un CSV senza le colonne [Piazzamento] e [Distanza del tratto (km)] (esportato prima). In tal caso posizione e distanza dei risultati modificati restano come sono, e i risultati aggiunti non le hanno
+- Si può leggere anche un CSV senza le colonne [Piazzamento], [Distanza del tratto (km)] e [Ufficiale] (esportato prima). In tal caso posizione, distanza e segno di ufficiale dei risultati modificati restano come sono; i risultati aggiunti non hanno posizione né distanza, e il segno di ufficiale è come nell’app (non ufficiale se il vento è vuoto in una disciplina in cui si misura)
 - **Non si possono aggiungere discipline tramite CSV.** Una riga con una disciplina sconosciuta non va bene. Aggiungila prima nell’app ([capitolo 6](#6-discipline-aggiunte)). I membri si possono aggiungere nel CSV dei membri
 - Le righe della stessa gara (stesso nome e data di inizio) devono avere la stessa data di fine, lo stesso luogo e lo stesso tipo (altrimenti non vanno bene). Cambiali tutti insieme e la gara viene aggiornata
 - Una gara rimasta senza risultati non viene eliminata (eliminala nell’elenco delle gare del [capitolo 5](#5-lelenco-delle-gare))
@@ -430,14 +438,14 @@ Ci sono due piani: **Free** e **Standard**.
 - Toccando qualcosa che Free non può fare, compare che serve Standard. **Per una squadra creata da qualcun altro, viene rifiutato senza chiedere la password di gestione della squadra**
 - «Una squadra che hai creato tu» è una squadra creata dal te del profilo (resta tua anche se la trasferisci su un nuovo dispositivo con un backup del dispositivo). Dopo che hai distribuito i dati della squadra, sui dispositivi di chi li ha ricevuti è «una squadra creata da qualcun altro»
 - **Ciò che aggiunge il piano a pagamento (Standard) è che l’amministratore può consegnare i dati della squadra.** Se un amministratore della squadra ha Standard, la squadra può essere gestita
-- Il modo per ottenere Standard (acquisto) sarà fornito quando l’app sarà pubblicata nello store
+- **Per ora tutti possono usare le funzioni di Standard** (non ci sono acquisti né annunci; [Piano] in [Impostazioni] mostra Standard)
 
 ### Backup / nuovo telefono
 {: id="backup--nuovo-telefono"}
 
 <img src="images/44-personal-data.png" width="260" alt="Backup / nuovo telefono"> <img src="images/45-personal-import-confirm.png" width="260" alt="Ripristinare dal backup?">
 
-**Quando cambi dispositivo, questa funzione trasferisce tutti i dati di questo dispositivo su quello nuovo.** Comprende i tuoi risultati, le gare, le tue discipline e il profilo, **tutte le squadre sul dispositivo** (sia quelle che hai creato sia quelle ricevute), i tuoi nomi registrati nelle squadre, il membro che sei tu, l’ordine delle discipline e l’impostazione [Passi da annullare]. Sul nuovo dispositivo **resti amministratore** delle squadre in cui lo sei (le squadre che hai creato si possono modificare anche con Free).
+**Quando cambi dispositivo, questa funzione trasferisce tutti i dati di questo dispositivo su quello nuovo.** Comprende i tuoi risultati, le gare, le tue discipline e il profilo, **tutte le squadre sul dispositivo** (sia quelle che hai creato sia quelle ricevute), i tuoi nomi registrati nelle squadre, il membro che sei tu (anche i membri scollegati con [Questo membro non sono io]), i colori del tema, l’ordine delle squadre, l’ordine delle discipline e l’impostazione [Passi da annullare]. La lingua dello schermo non è inclusa (il nuovo dispositivo segue la propria lingua). Sul nuovo dispositivo **resti amministratore** delle squadre in cui lo sei (le squadre che hai creato si possono modificare anche con Free).
 
 1. Sul vecchio dispositivo, vai in [Impostazioni] → [Backup / nuovo telefono] → [Crea e invia backup]. Inserisci due volte una password (almeno 4 caratteri) e tocca [Invia]; si apre la schermata di condivisione del telefono (il file è `backup <nome>.tafbackup`). **Invialo a te stesso, per esempio via e-mail** (contiene anche nomi e date di nascita dei membri, quindi non inviarlo a nessun altro)
 2. Sul nuovo dispositivo, inserisci prima il profilo, poi vai in [Impostazioni] → [Backup / nuovo telefono] → [Ripristina da backup], scegli il file ricevuto e inserisci la password
@@ -447,6 +455,7 @@ Ci sono due piani: **Free** e **Standard**.
 - Viene conservata una copia dei tuoi dati personali di prima dell’importazione, e puoi tornarci con [Torna ai dati personali precedenti]
 - Un file che contiene qualcosa di illeggibile, o un file creato da una versione più recente dell’app, mostra «Impossibile importare» con il motivo, e non cambia nulla
 - Possibile anche con Free (lo invii a te stesso, quindi non conta come consegnare una squadra)
+- **Su Android, anche il backup di Google riporta i dati**: se il backup è attivo nelle impostazioni del dispositivo, prestazioni, squadre e impostazioni tornano da sole quando reinstalli l’app o configuri un nuovo dispositivo con lo stesso account Google (la cronologia di annulla/ripeti e i dati personali di prima di un’importazione non tornano). Quando avviene il backup dipende dal dispositivo; per trasferire con sicurezza, invia il file con i passaggi sopra
 
 ---
 
@@ -525,7 +534,7 @@ Aprilo con [Risultati squadra] nella barra in basso. Le squadre sul dispositivo 
 - Il cerchio a sinistra di una riga è il **colore del tema** della squadra (vedi «Colore del tema» più sotto)
 - **Le squadre in cui sei amministratore mostrano il segno «Amministratore»** ([capitolo 11 «Scegliere gli amministratori»](#scegliere-gli-amministratori)). Se sei stato scelto come amministratore ma hai Free, viene indicato in grigio che serve Standard
 - «Nome registrato» sotto la riga è **il tuo nome in questa squadra** ([capitolo 12 «Nome registrato»](#nome-registrato)). Se non l’hai impostato, è il nome del profilo
-- Il menu (︙) a destra di una riga contiene solo [Invia i miei risultati] e [Importa dati della squadra], che i membri usano spesso (sono anche nelle impostazioni della squadra). L’importazione da qui **accetta solo i dati di quella squadra** (un file di un’altra squadra mostra «Impossibile importare»). **Se non sei ancora registrato in quella squadra, al posto di [Invia i miei risultati] compare [Richiesta di adesione]** ([capitolo 12 «Richiesta di adesione»](#richiesta-di-adesione)).
+- Il menu (︙) a destra di una riga contiene solo [Invia i miei risultati] e [Importa dati della squadra], che i membri usano spesso (sono anche in [Invia e ricevi risultati]). L’importazione da qui **accetta solo i dati di quella squadra** (un file di un’altra squadra mostra «Impossibile importare»). **Se non sei ancora registrato in quella squadra, al posto di [Invia i miei risultati] compare [Richiesta di adesione]** ([capitolo 12 «Richiesta di adesione»](#richiesta-di-adesione)).
 - «︙» in alto a destra contiene [Invia i miei risultati] e [Riordina]. **Se non sei ancora registrato in nessuna squadra, compare [Richiesta di adesione]** (si può inviare anche prima di ricevere i dati della squadra)
 
 <img src="images/69-teams-more.png" width="260" alt="Il menu dell’elenco delle squadre"> <img src="images/61-team-add.png" width="260" alt="Il menu di [＋]">
@@ -541,7 +550,7 @@ Tocca [＋] in basso a destra e scegli tra:
 
 <img src="images/62-team-reorder.png" width="260" alt="Riordinare le squadre">
 
-«︙» in alto a destra → [Riordina] passa alla modalità di riordino. Trascina la maniglia (＝) a destra di una riga e il nuovo ordine viene conservato. Termina con [Fatto] in alto a destra.
+«︙» in alto a destra → [Riordina] passa alla modalità di riordino. Trascina la maniglia (＝) a destra di una riga e il nuovo ordine viene conservato. Termina con [Fatto] in alto a destra. Durante la modalità di riordino, il [＋] in basso a destra e i menu delle righe non compaiono.
 
 - **È un’impostazione solo di questo dispositivo**. Si trasferisce con il backup del dispositivo
 
@@ -556,11 +565,27 @@ La barra in basso resta nella schermata della squadra ([Risultati squadra] è ev
 
 **In alto a destra c’è un solo «︙»**; toccalo per vedere:
 
+- [Annulla] [Ripeti]: annulla o ripete l’ultima azione. Per gli amministratori compaiono solo in modalità modifica ([capitolo 13 «Annulla e ripeti in una squadra»](#annulla-e-ripeti-in-una-squadra))
 - [Modalità modifica] ([Torna alla sola lettura] in modalità modifica): [capitolo 11 «Modalità modifica»](#modalità-modifica)
 - [Classifica]: vedi «Classifica» più sotto
+- [Invia e ricevi risultati]: vedi «Invia e ricevi risultati» più sotto
 - [Impostazioni della squadra]: vedi «Impostazioni della squadra» più sotto
 
 **All’inizio è in sola lettura**: non c’è [＋] per aggiungere risultati e toccare una riga non apre la modifica. Anche membri e gare sono in sola lettura. **I primati personali sono solo nelle schermate personali** ([capitolo 4](#4-primati-personali); non sono mostrati nella schermata della squadra).
+
+### Invia e ricevi risultati
+{: id="invia-e-ricevi-risultati"}
+
+<img src="images/78-record-transfer.png" width="260" alt="Invia e ricevi risultati"> <img src="images/79-record-transfer-edit.png" width="260" alt="Invia e ricevi risultati (modalità modifica)">
+
+Aprilo con «︙» in alto a destra nella schermata della squadra → [Invia e ricevi risultati]. Raccoglie le voci per scambiare file con la squadra.
+
+| Gruppo | Voci | Mostrato | Password |
+|---|---|---|---|
+| Membri | [Invia i miei risultati](#inviare-i-miei-risultati) (finché non sei registrato, [Richiesta di adesione](#richiesta-di-adesione)), [Importa dati della squadra](#importare-i-dati-della-squadra) | Sempre | Non serve |
+| Amministratore | [Ricevi risultati dei membri](#ricevere-i-risultati-dei-membri), [Distribuisci dati della squadra](#distribuire-i-dati-della-squadra) | **In modalità modifica** | Già verificata dalla modalità modifica |
+
+- [Importa dati della squadra] chiude la schermata della squadra dopo la conferma e viene eseguito nell’elenco delle squadre. Nel frattempo compare «Importazione…» (finché non termina non si può fare altro)
 
 ### Impostazioni della squadra
 {: id="impostazioni-della-squadra"}
@@ -571,15 +596,15 @@ Aprile con «︙» in alto a destra nella schermata della squadra → [Impostazi
 
 | Gruppo | Voci | Mostrato | Password |
 |---|---|---|---|
-| Generale | [Membri](#membri), [Gare](#5-lelenco-delle-gare), [Discipline aggiunte](#discipline-della-squadra), [Colore del tema](#colore-del-tema) | Sempre (aggiungere, modificare ed eliminare membri, gare e discipline richiede la modalità modifica) | Non serve |
-| Condivisione dei risultati | [Importa dati della squadra](#importare-i-dati-della-squadra), [Invia i miei risultati](#inviare-i-miei-risultati) (finché non sei registrato, [Richiesta di adesione](#richiesta-di-adesione)), [Nome registrato](#nome-registrato), [Questo membro non sono io](#il-membro-che-sei-tu) (quando c’è un collegamento; non mostrato agli amministratori) | Sempre | Non serve |
-| Modalità modifica | [Ricevi risultati dei membri](#ricevere-i-risultati-dei-membri), [Distribuisci dati della squadra](#distribuire-i-dati-della-squadra), [Rinomina squadra](#rinominare-la-squadra), [Modifica su PC (CSV)](#7-modifica-su-pc-csv) | **In modalità modifica** | Già verificata dalla modalità modifica |
-| Amministratore | [Cambia password di gestione della squadra](#cambiare-la-password-di-gestione-della-squadra) | **Amministratori** (anche fuori dalla modalità modifica) | La password attuale non serve |
-| Dati della squadra su questo dispositivo | [Elimina squadra](#eliminare-la-squadra) | Sempre | **Gli amministratori inseriscono la password di gestione della squadra**. Gli altri confermano soltanto |
+| Generale | Nome della squadra (in modalità modifica, toccalo per [Rinomina squadra](#rinominare-la-squadra)), [Nome registrato](#nome-registrato), [Questo membro non sono io](#il-membro-che-sei-tu) (quando c’è un collegamento; non mostrato agli amministratori), [Colore del tema](#colore-del-tema) | Sempre | Non serve |
+| Dati della squadra | [Membri](#membri), [Gare](#5-lelenco-delle-gare), [Discipline aggiunte](#discipline-della-squadra) | Sempre (aggiungere, modificare ed eliminare richiede la modalità modifica) | Non serve |
+| Dati della squadra | [Modifica su PC (CSV)](#7-modifica-su-pc-csv) | **In modalità modifica** | Già verificata dalla modalità modifica |
+| Dati della squadra | [Cambia password di gestione della squadra](#cambiare-la-password-di-gestione-della-squadra) | **Amministratori** (anche fuori dalla modalità modifica) | La password attuale non serve |
+| Dati della squadra | [Elimina squadra](#eliminare-la-squadra) (se non sei amministratore, [Lascia la squadra]) | Sempre | **Gli amministratori inseriscono la password di gestione della squadra**. Gli altri confermano soltanto |
 
 - Un nome o un colore del tema cambiati nelle impostazioni compaiono subito nella schermata della squadra
-- Se sei stato scelto come amministratore ma hai Free, la sezione «Amministratore» indica che sei stato nominato amministratore ma con Free non puoi agire come tale (tranne per le squadre che hai creato) e che per agire da amministratore serve Standard
-- [Importa dati della squadra] ed [Elimina squadra] chiudono la schermata della squadra dopo la conferma e vengono eseguiti nell’elenco delle squadre. Nel frattempo compare «Importazione…» o «Eliminazione…» (finché non termina non si può fare altro)
+- Se sei stato scelto come amministratore ma hai Free, al posto di [Cambia password di gestione della squadra] un messaggio indica che sei stato nominato amministratore ma con Free non puoi agire come tale (tranne per le squadre che hai creato) e che per agire da amministratore serve Standard
+- [Elimina squadra] ([Lascia la squadra]) chiude la schermata della squadra dopo la conferma e viene eseguito nell’elenco delle squadre. Nel frattempo compare «Eliminazione…» («Uscita in corso…» se lasci la squadra) e alla fine un messaggio conferma l’eliminazione (o l’uscita) (finché non termina non si può fare altro)
 
 ### Colore del tema
 {: id="colore-del-tema"}
@@ -598,7 +623,7 @@ Con [Automatico], i colori vengono assegnati nell’ordine in cui le squadre son
 <img src="images/24-team-ranking.png" width="260" alt="Classifica della squadra"> <img src="images/25-ranking-events.png" width="260" alt="Scegliere le discipline">
 
 «︙» in alto a destra nella schermata della squadra → [Classifica]. Chiunque può aprirla (non serve una password). Per ogni disciplina e sesso è elencato **il miglior risultato di ogni membro**, dal migliore.
-**Contano solo i risultati delle gare ufficiali della squadra** (sono esclusi i risultati con vento a favore oltre il limite e quelli senza misura del vento; cronometraggio manuale ed elettrico sono separati — come nel [capitolo 4](#4-primati-personali)).
+**Contano solo i risultati ufficiali della squadra** (sono esclusi i risultati con vento a favore oltre il limite e quelli con [Ufficiale] disattivato; quelli senza misura del vento contano solo se [Ufficiale] è attivo; cronometraggio manuale ed elettrico separati, come nel [capitolo 4](#4-primati-personali)).
 
 - [Disciplina]: tocca per aprire una schermata di scelta. **[Tutte le discipline] è l’impostazione predefinita**; togli la spunta per scegliere **quante discipline vuoi** (finché [Tutte le discipline] è spuntato, non se ne possono scegliere altre).
   Togli la spunta da [Corse], [Concorsi] o [Prove multiple] in alto per nascondere dall’elenco le discipline di quel gruppo (le discipline scelte restano scelte)
@@ -700,11 +725,11 @@ In modalità modifica, tocca [＋] in basso a destra (o il [＋] nell’intestaz
 
 <img src="images/40-merge-member.png" width="260" alt="Mittente e membro"> <img src="images/41-merge-records.png" width="260" alt="Controllare i risultati">
 
-In modalità modifica, [Ricevi risultati dei membri] nelle impostazioni della squadra. Scegli il file inviato da un membro (`.tafrec`; [capitolo 12 «Inviare i miei risultati»](#inviare-i-miei-risultati)) e si apre una schermata per **controllare i risultati uno a uno** prima di aggiungerli ai risultati della squadra.
+In modalità modifica, [Ricevi risultati dei membri] in [Invia e ricevi risultati]. Scegli il file inviato da un membro (`.tafrec`; [capitolo 12 «Inviare i miei risultati»](#inviare-i-miei-risultati)) e si apre una schermata per **controllare i risultati uno a uno** prima di aggiungerli ai risultati della squadra.
 
 <img src="images/71-merge-join-request.png" width="260" alt="Richiesta di adesione">
 
-Se il file è una **richiesta di adesione**, in alto compare «Richiesta di adesione». Stabilisci di quale membro si tratta («Mittente» sotto) e tocca **[Registra come membro] senza selezionare risultati** per registrarlo come membro (se sono arrivati risultati, puoi selezionarli e aggiungerli insieme). Dopo la registrazione, distribuisci i dati della squadra ([Distribuire i dati della squadra](#distribuire-i-dati-della-squadra)).
+Se il file è una **richiesta di adesione**, in alto compare «Richiesta di adesione». Stabilisci di quale membro si tratta («Mittente» sotto) e tocca **[Registra come membro]** per registrarlo come membro. Se sono arrivati risultati, **sono spuntati fin dall’inizio e vengono aggiunti insieme** (per registrarlo soltanto, togli le spunte e tocca [Registra come membro]). Dopo la registrazione, distribuisci i dati della squadra ([Distribuire i dati della squadra](#distribuire-i-dati-della-squadra)).
 
 - **Mittente**: nome, sesso e data di nascita. Decidi **di chi sono questi risultati**
   - Per un membro di cui hai già unito i risultati (o che ha ricevuto i dati della squadra che hai consegnato), **viene deciso automaticamente** (identificato tramite ID membro; è la stessa persona anche se il nome è cambiato)
@@ -716,9 +741,11 @@ Se il file è una **richiesta di adesione**, in alto compare «Richiesta di ades
   - Se il nome del membro scelto è diverso dal nome inviato, scegli **il nome mostrato nei risultati della squadra**: il nome registrato o quello inviato
   - Se non corrisponde nessuno, usa [Aggiungi come membro] (aggiunto con nome, sesso e data di nascita inviati)
 - **Gare**: unite alla gara della squadra con lo stesso nome e le stesse date, o aggiunte come gara ufficiale se non ce n’è una. Se una gara **si sovrappone anche di un solo giorno** (anche con nome o date diversi), puoi scegliere di unirle in quella
-- **Risultati**: spunta i risultati da aggiungere alla squadra (all’inizio nessuno è spuntato; c’è anche [Seleziona tutto])
+- **Risultati**: spunta i risultati da aggiungere alla squadra (**all’inizio sono spuntati tutti quelli che si possono aggiungere**; ci sono anche [Deseleziona tutto] e [Seleziona tutto])
+  - Se sono stati inviati risultati ma nessuno è spuntato, compare un avviso (anche nella conferma di [Registra come membro])
   - **I risultati già presenti nella squadra** (stesso membro, disciplina, gara, turno, risultato, vento e cronometraggio) e **i risultati in discipline che la squadra non ha** mostrano il motivo e non si possono scegliere
   - Se c’è una **prova**, [Apri la fonte (destinazione)] apre il browser (**puoi vedere dove porta prima di toccare**; si aprono solo http e https), e toccando una foto viene mostrata in grande. **Le prove non vengono conservate nei risultati della squadra**
+- **[Aggiungi alla squadra] si può toccare solo dopo aver scorso fino in fondo e controllato i risultati** (sul pulsante compare «Scorri fino in fondo per controllare»). Se tutto sta nello schermo, si può toccare subito
 - Con [Aggiungi alla squadra] controlli i membri da aggiungere, i nomi da cambiare, le gare da aggiungere e il numero di risultati prima che vengano aggiunti
 - Un file di un’altra squadra, un file che non contiene risultati di membri o **un file manomesso** (una fonte che non è http né https, più di 5 foto o foto oltre i 10 MB) mostra «Impossibile importare» con il motivo
 - Se non è stato possibile aggiungerli (per esempio perché un membro è stato eliminato mentre la schermata era aperta), un messaggio indica che non è stato possibile aggiungerli alla squadra. La squadra non cambia
@@ -731,7 +758,7 @@ Se il file è una **richiesta di adesione**, in alto compare «Richiesta di ades
 
 Consegna ai membri i dati della squadra raccolti (membri, gare, risultati e discipline della squadra).
 
-- In modalità modifica, [Distribuisci dati della squadra] nelle impostazioni della squadra (**solo Standard**; [capitolo 8 «Piano»](#piano)). Inserisci due volte una **password di distribuzione** (la password con cui i membri aprono il file; almeno 4 caratteri) e tocca [Distribuisci]; si apre la schermata di condivisione del telefono (il file è `<nome della squadra>.tafteam`)
+- In modalità modifica, [Distribuisci dati della squadra] in [Invia e ricevi risultati] (**solo Standard**; [capitolo 8 «Piano»](#piano)). Inserisci due volte una **password di distribuzione** (la password con cui i membri aprono il file; almeno 4 caratteri) e tocca [Distribuisci]; si apre la schermata di condivisione del telefono (il file è `<nome della squadra>.tafteam`)
 - Il file è cifrato con la password di distribuzione, quindi chi non la conosce non può leggerlo
 - La password di distribuzione è **per i membri**. Rendila diversa dalla password di gestione della squadra (se fossero uguali, i membri potrebbero entrare in modalità modifica). **Comunicala in un modo diverso dal file (di persona, per esempio)**
 - **Contiene nomi e date di nascita dei membri, quindi inviala solo all’interno della squadra**
@@ -742,7 +769,7 @@ Consegna ai membri i dati della squadra raccolti (membri, gare, risultati e disc
 
 <img src="images/14-team-rename.png" width="260" alt="Rinomina squadra">
 
-In modalità modifica, [Rinomina squadra] nelle impostazioni della squadra. Inserisci il nuovo nome della squadra e tocca [Cambia] (la password è stata verificata all’ingresso in modalità modifica, quindi non viene richiesta di nuovo).
+In modalità modifica, tocca il nome della squadra in cima alle impostazioni della squadra (in sola lettura il nome è solo mostrato e non si può toccare). Inserisci il nuovo nome della squadra e tocca [Cambia] (la password è stata verificata all’ingresso in modalità modifica, quindi non viene richiesta di nuovo).
 
 ### Cambiare la password di gestione della squadra
 {: id="cambiare-la-password-di-gestione-della-squadra"}
@@ -765,7 +792,7 @@ Nell’ordine in cui li usa un membro: dall’invio della richiesta di adesione 
 
 **Per entrare in una squadra, invia prima una [Richiesta di adesione].** Nome, sesso e data di nascita arrivano all’amministratore, che ti registra come membro ([capitolo 11 «Ricevere i risultati dei membri»](#ricevere-i-risultati-dei-membri)). **Si può inviare anche senza risultati**, quindi anche allenatori e altre persone senza risultati possono diventare membri da qui.
 
-- Aprila con [Richiesta di adesione] in «︙» in alto a destra nell’elenco delle squadre (se hai già i dati della squadra, anche dal menu di una riga o dalle impostazioni della squadra). Scegli [Invia alla squadra] (**se non hai ancora ricevuto i dati della squadra**, «Una squadra di cui non hai ancora ricevuto i dati»)
+- Aprila con [Richiesta di adesione] in «︙» in alto a destra nell’elenco delle squadre (se hai già i dati della squadra, anche dal menu di una riga o da [Invia e ricevi risultati]). Scegli [Invia alla squadra] (**se non hai ancora ricevuto i dati della squadra**, «Una squadra di cui non hai ancora ricevuto i dati»)
 - Se hai risultati da inviare, puoi sceglierli e inviarli insieme, come in [Inviare i miei risultati](#inviare-i-miei-risultati). Altrimenti inviala senza selezionare nulla
 - [Invia richiesta] apre la schermata di condivisione del telefono. Inviala all’amministratore
 - **Quando importi i dati della squadra in cui l’amministratore ti ha registrato, vieni collegato a quel membro ([Il membro che sei tu](#il-membro-che-sei-tu)) e [Richiesta di adesione] diventa [Invia i miei risultati].** Fino ad allora resta [Richiesta di adesione] (puoi inviarla di nuovo)
@@ -775,7 +802,7 @@ Nell’ordine in cui li usa un membro: dall’invio della richiesta di adesione 
 
 <img src="images/36-team-open.png" width="260" alt="Password di distribuzione"> <img src="images/34-team-import.png" width="260" alt="Sovrascrivere questa squadra sul dispositivo?">
 
-Da [＋] in basso a destra nell’elenco delle squadre → [Importa dati della squadra] (anche dal menu di una riga o dalle impostazioni della squadra), scegli il file dell’amministratore (`.tafteam`) e inserisci la **password di distribuzione** (se è sbagliata, un messaggio lo indica).
+Da [＋] in basso a destra nell’elenco delle squadre → [Importa dati della squadra] (anche dal menu di una riga o da [Invia e ricevi risultati]), scegli il file dell’amministratore (`.tafteam`) e inserisci la **password di distribuzione** (se è sbagliata, un messaggio lo indica).
 
 - Per una squadra non ancora presente sul dispositivo compare «Importare questa squadra?». [Importa] la aggiunge all’elenco
 - **Se la stessa squadra è già presente, compare «Sovrascrivere questa squadra sul dispositivo?» con il numero di membri e di risultati attuali e dei dati ricevuti.** [Sovrascrivi] sostituisce la squadra sul dispositivo con i dati ricevuti (puoi tornare alla squadra di prima con «︙» → [Annulla] nella schermata della squadra, [capitolo 13](#annulla-e-ripeti-in-una-squadra); i tuoi risultati non cambiano). Controlla i numeri per non sovrascrivere con dati più vecchi
@@ -792,8 +819,8 @@ Da [＋] in basso a destra nell’elenco delle squadre → [Importa dati della s
 **Se i dati della squadra contengono tuoi risultati che non sono nei tuoi risultati personali, dopo l’importazione compare «Importare i tuoi risultati?».** Mostra anche di chi sono i risultati (nome, sesso, data di nascita). Togli la spunta dai risultati che non vuoi e tocca [Importa N risultati] (all’inizio sono tutti spuntati). Se non ce ne sono, non compare nulla.
 
 - **Se quel membro non sei tu, tocca [Questo membro non sono io]** (vedi «Il membro che sei tu» più sotto)
-- I tuoi risultati sono quelli **del membro che sei tu**, più i risultati di staffette ed ekiden in cui quel membro ha corso (aggiunti ai tuoi risultati personali come tua frazione o tuo tratto)
-- Gli esiti senza risultato (DNS e simili) non sono mostrati. Il piazzamento in finale viene incluso
+- I tuoi risultati sono quelli del **membro che sei tu**, più i risultati di ekiden in cui ha corso quel membro (aggiunti ai tuoi risultati personali come tuo tratto). **I risultati delle staffette non sono mostrati** (i tuoi risultati personali di staffetta sono i tuoi tempi parziali, diversi dai risultati di staffetta della squadra)
+- Gli esiti senza risultato (DNS e simili) non sono mostrati. Il piazzamento in finale viene incluso Viene incluso anche [Ufficiale].
 - I risultati che hai già non sono mostrati. Se sia lo stesso risultato si decide in base a **data della gara, disciplina e risultato** (se i periodi delle gare si sovrappongono anche di un solo giorno e disciplina e risultato sono uguali, è lo stesso risultato; i nomi delle gare possono essere diversi)
 - Dove vanno: se i tuoi risultati personali hanno una gara **ufficiale** il cui periodo si sovrappone (non allenamenti né gare non ufficiali, perché i risultati non escano dai tuoi primati personali), vanno in **quella gara (con il nome che le hai dato tu)**. Altrimenti viene aggiunta ai tuoi risultati personali una gara con il nome e le date della gara della squadra
 - Se i tuoi risultati personali sono in modifica su un PC ([capitolo 7](#in-modifica-su-un-pc)), non vengono importati (rileggi il CSV e poi importa di nuovo i dati della squadra per vederlo)
@@ -807,7 +834,7 @@ Da [＋] in basso a destra nell’elenco delle squadre → [Importa dati della s
 - Se non hai ancora inviato né una richiesta di adesione né risultati, non vieni collegato (puoi comunque importare)
 - **Se l’amministratore ti ha collegato a qualcun altro (un membro con lo stesso nome, per esempio)**:
   - Se se ne accorge l’amministratore, sceglie di nuovo con [Scegli un altro membro] e consegna di nuovo i dati della squadra, **vieni ricollegato automaticamente al membro giusto quando li importi** (non devi fare nulla)
-  - Se te ne accorgi tu, tocca [Questo membro non sono io]. Si trova in «Condivisione dei risultati» nelle impostazioni della squadra (accanto a nome, sesso e data di nascita del membro collegato) e in «Importare i tuoi risultati?» sopra. Il collegamento viene rimosso e alla prossima importazione non verrai collegato a quel membro. **Avvisa l’amministratore della squadra** perché unisca di nuovo i tuoi risultati
+  - Se te ne accorgi tu, tocca [Questo membro non sono io]. Si trova in «Generale» nelle impostazioni della squadra (accanto a nome, sesso e data di nascita del membro collegato) e in «Importare i tuoi risultati?» sopra. Il collegamento viene rimosso e alla prossima importazione non verrai collegato a quel membro. **Avvisa l’amministratore della squadra** perché unisca di nuovo i tuoi risultati
   - Toccandolo ti viene chiesto di confermare la rimozione del collegamento con questo membro (se lo tocchi per errore non si può annullare). Per ripristinarlo dopo averlo rimosso, elimina la squadra e importala di nuovo
   - [Questo membro non sono io] **non è mostrato agli amministratori** (sono loro a decidere i collegamenti)
 
@@ -826,13 +853,13 @@ Lascialo vuoto e tocca [Imposta] per tornare al nome del profilo. **Il nome digi
 
 Invia i tuoi risultati all’amministratore della squadra. L’amministratore li controlla e li aggiunge ai risultati della squadra ([capitolo 11 «Ricevere i risultati dei membri»](#ricevere-i-risultati-dei-membri)). **Finché non sei registrato come membro, qui compare [Richiesta di adesione]** ([Richiesta di adesione](#richiesta-di-adesione)).
 
-- Aprilo con [Invia i miei risultati] in «︙» in alto a destra nell’elenco delle squadre, nel menu di una riga o nelle impostazioni della squadra. Scegli [Invia alla squadra] (**se non hai ancora ricevuto i dati della squadra**, «Una squadra di cui non hai ancora ricevuto i dati»)
+- Aprilo con [Invia i miei risultati] in «︙» in alto a destra nell’elenco delle squadre, nel menu di una riga o in [Invia e ricevi risultati]. Scegli [Invia alla squadra] (**se non hai ancora ricevuto i dati della squadra**, «Una squadra di cui non hai ancora ricevuto i dati»)
 - **Il nome inviato** è il tuo nome registrato in questa squadra (o il nome del profilo se non l’hai impostato). Sesso e data di nascita vengono inviati insieme
   - **Se sei collegato al membro che sei tu, nome, sesso e data di nascita non vengono inviati** (compare «Invio con il tuo ID membro»)
 - Scegli **[Dal] – [Al]** (mesi) e i risultati delle gare che iniziano in quell’intervallo sono elencati **per gara**. All’inizio è **la stagione attuale** (da aprile a questo mese)
 - **Sono elencati solo i risultati che si possono inviare, e all’inizio sono tutti spuntati**. Togli la spunta da quelli che non vuoi inviare. La spunta nell’intestazione di una gara toglie o mette la spunta a tutti i risultati di quella gara
   - **I risultati già presenti nella squadra non sono elencati** (quando i dati della squadra ricevuti hanno già lo stesso risultato tuo; il numero è mostrato più sotto in «Risultati non inviati»)
-  - Si inviano solo **i risultati di discipline individuali in gare ufficiali** (i risultati della squadra sono solo ufficiali)
+  - Si inviano solo **i risultati di discipline individuali in gare ufficiali** (i risultati della squadra sono solo ufficiali) **Non vengono inviati nemmeno i risultati con [Ufficiale] disattivato** (un risultato senza vento con [Ufficiale] attivo è ufficiale anche nella squadra).
   - **I risultati di staffette ed ekiden non vengono inviati** (staffette ed ekiden della squadra li inserisce l’amministratore)
   - **Gli esiti senza risultato (DNS e simili) non vengono inviati**. Delle posizioni, **solo il piazzamento in finale** viene inviato insieme
   - **I risultati in discipline che la squadra non ha non vengono inviati**. I risultati di una tua disciplina vengono inviati come disciplina della squadra se le hai collegate ([capitolo 6](#collegare-le-discipline-della-squadra))
@@ -866,7 +893,7 @@ Quando elimini una squadra, la versione di prima dell’eliminazione viene conse
 
 <img src="images/15-team-delete.png" width="260" alt="Elimina squadra">
 
-[Elimina squadra] nelle impostazioni della squadra. **Vengono eliminati tutti i membri e i risultati della squadra su questo dispositivo** (la versione di prima dell’eliminazione viene conservata e si può recuperare con [Ripristina una squadra eliminata](#ripristinare-una-squadra-eliminata)).
+[Elimina squadra] nelle impostazioni della squadra ([Lascia la squadra] se non sei amministratore). **Vengono eliminati tutti i membri e i risultati della squadra su questo dispositivo** (la versione di prima dell’eliminazione viene conservata e si può recuperare con [Ripristina una squadra eliminata](#ripristinare-una-squadra-eliminata)).
 
 - **Gli amministratori inseriscono la password di gestione della squadra e toccano [Elimina]** (per evitare errori)
-- Gli altri (membri e aiutanti) possono eliminarla dopo un semplice messaggio di conferma. Se l’amministratore consegna di nuovo i dati della squadra, puoi importarla di nuovo
+- Agli altri (membri e aiutanti) compare [Lascia la squadra]; dopo la conferma «Lasciare questa squadra?» toccano [Lascia]. Se l’amministratore consegna di nuovo i dati della squadra, puoi importarla di nuovo

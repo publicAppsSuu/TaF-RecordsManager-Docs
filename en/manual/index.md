@@ -126,13 +126,18 @@ Each time you add, change or delete a record, competition, custom event or your 
 Choose and enter from the top down.
 
 1. Choose the **competition** (**required**). If it is not there, add it on the spot with [＋] on the right (name, start date, end date, venue, type). When there are no competitions at all, tapping the competition field also opens the screen for adding one. Edit the chosen competition with the pencil button
-2. Choose the **event**. For a relay or ekiden, also choose your leg or stage (you do not enter the other runners). **For an ekiden, the stage distance goes next to the stage** (optional: [km] and [m]; for 8.107 km enter `8` and `107`)
+2. Choose the **event**. For a relay or ekiden, also choose your leg or stage (you do not enter the other runners). **For an ekiden, the stage distance goes next to the stage** (optional: [km] and [m]; for 8.107 km enter `8` and `107`) **For a relay, enter your own [Lap time]** (below)
 3. The **round** (None, Heat, Round 2, Round 3, Semi-final, Final)
 4. **Result**: usually leave it at [Mark recorded]. If you did not start or no mark was recorded, choose DNS (Did not start), DNF (Did not finish), DSQ (Disqualified) or NM (No mark). The result, wind and timing fields disappear and you can save as it is (DNF is for running events, NM for jumps and throws only). **No-mark results do not count for personal bests**
 5. The **place** (optional). It is [Place] when the round is a final, and [Heat place] otherwise. It does not appear for a no-mark result
 6. Enter the **result** in the field for each unit (`11` [s] `88` [1/100 s], `6` [m] `12` [cm]). Use the number keys or the up and down buttons (drum) to the right of a field. Numbers out of range cannot be typed
 7. For a timed event, choose electronic or hand timing. For an event where wind is measured, enter [＋] / [－] and the wind speed (m/s, in tenths)
-8. [Save] at the top right (you can tap it while the keyboard is open)
+8. **[Official]** (shown only for records at official competitions): on at first. **In an event where wind is measured, it is off while the wind is empty**, and turns on when you enter the wind. Records with it off do not count for personal bests or team records, and the list shows “Unofficial”. **If the record is official even without a wind reading, turn it on.** A wind-assisted result (over +2.0 m/s) is not official even with it on
+9. [Save] at the top right (you can tap it while the keyboard is open)
+
+<img src="images/80-record-official.png" width="260" alt="[Official] (off because the wind is empty)"> <img src="images/81-record-relay-lap.png" width="260" alt="A relay lap time">
+
+**Relay lap time**: when you choose a relay, [Lap time] appears above the result fields, and the fields are only [s] and [1/100 s]. Enter the time of the leg you ran **in seconds, even over 60 seconds** (for 1:02.35 enter `62` and `35`). The list also shows it in seconds with “Lap time”. Lap times are always unofficial and [Official] is not shown (they appear in personal bests only with [Include unofficial])
 
 <img src="images/76-record-ekiden-dnf.png" width="260" alt="An ekiden stage distance with no mark (DNF) chosen">
 
@@ -173,8 +178,8 @@ Open it from "︙" at the top right of the record list → [Personal bests].
 - [Ranks shown]: how many places to show (1 by default)
 - [Include unofficial] (a small button that shows a tick when tapped): by default, only records from official competitions count. Practice records never count
 - No-mark results (DNS and so on) do not count
-- Wind-assisted results (over +2.0 m/s) and records without a wind reading in an event where wind is measured do not count
-  (in the list above, the 100m at +2.4 at the Prefectural Championships is not a personal best)
+- Records with [Official] turned off and relay lap times count only with [Include unofficial]
+- Wind-assisted results (over +2.0 m/s) do not count (the 100m at +2.4 at the Prefectural Championships in the list above is not among the personal bests; the list shows it as “Unofficial”). A record without a wind reading in an event where wind is measured counts only when [Official] is on
 
 ## 5. The competition list
 {: id="5-the-competition-list"}
@@ -188,8 +193,9 @@ Open it from "︙" at the top right of the record list → [Competitions] (on th
   - For a one-day competition, leave the end date alone. Change [End date] only for competitions of two days or more
   - The type is Official, Unofficial or Practice (an official meet is Official)
   - **Tap the venue field to see the venues you have entered before as suggestions** (venues of newer competitions first; typing narrows them to venues containing what you type). Tap one to fill it in. If the venue is not in the list, just type it. On the team screen, the venues of that team's competitions are shown
+  - **The competition name field also suggests the names you have entered before** (used the same way as the venue). Handy for entering a yearly competition under the same name
 
-<img src="images/68-competition-place.png" width="260" alt="Venue suggestions">
+<img src="images/68-competition-place.png" width="260" alt="Venue suggestions"> <img src="images/77-competition-name.png" width="260" alt="Competition name suggestions">
 
 - **Long-press a row and choose [Copy and add] to add a new competition copied from it** (just like long-pressing a record). Use it to copy last season's competition and change only the dates.
   A "Copy and add" screen opens with the name, start date, end date, venue and type filled in; change the dates (and name) and tap [Add]. The original competition does not change. [Edit] in the long-press menu does the same as tapping the row
@@ -216,7 +222,7 @@ just like standard events. **Records in your own custom events do not go into te
 - **An event cannot have the same name as a standard event or another added event** ("An event with the same name exists" appears and [Add] cannot be tapped)
 - Tap a row to edit it. **For an event with records, only the name and time fields can be changed** (changing what is measured would change the meaning of the records; the time fields only change how the entry fields are shown)
 - Delete with the trash button. **An event with records cannot be deleted** (delete the records first)
-- Team events received from a team are also listed as "team events" (they cannot be edited)
+- Team events received from a team are also listed as "team events" (**they cannot be edited**, because they belong to the team, but they can be deleted). With the chain button → [Link to one of your events] you can link one to your own custom event (see "Linking team events" below)
 
 ### Exporting and importing events (add-ons)
 {: id="exporting-and-importing-events-add-ons"}
@@ -231,7 +237,8 @@ Use [Export events] and [Import events] in "︙" at the top right. Only the defi
   - **Events updated to match a newer version of the same event you imported before**: the **same event** you imported before (from the same add-on or the same team) whose name or other details the admin changed. The event on your device takes that name too. **A different event that only has the same name is not counted here**
   - **Events linked to your own custom event with the same name and form**: if a team event arrives **for the first time** and one of your own custom events has **the same name and the same form (what is measured, where, format, number of runners, wind)**, they are linked automatically (see "Linking team events" below; the same event is not listed twice). Events already on the device are never linked automatically, so a link you removed with [Remove link] stays removed even if you import again
   - **"Same name as another event"**: events with the same name but **a different form**, so they could not be linked (for example, your "150m" does not measure wind and the team's "150m" does). Both are there, so **rename your own custom event** to tell them apart (team events cannot be renamed)
-  - Events with records and a different form are not changed. If the file is not an events file, "Cannot import events" appears
+  - Events with records and a different form are not changed (they are listed under "Not updated because they have records and a different shape"). If the file is not an events file, "Cannot import events" appears
+  - When you import on a team screen, your own custom events in the file are not added to the team (they are listed under "Personal events, which are not added to a team (skipped)")
 - The same works under "Custom events" on the team screen (in edit mode only). The admin exports the team events and hands them out to members
 
 ### Linking team events
@@ -245,14 +252,14 @@ Only **your own custom events and team events** can be linked (standard events a
 - Use the chain button on your own custom event's row → [Link a team event] and choose the same event. **Events added by the teams on this device** are listed (with the team name)
   (only events of the same form — what is measured, where, format, number of runners, wind — can be chosen. Others show the reason, such as "The number of runners is different, so they cannot be linked", and cannot be tapped).
   You can link several team events to one of your own custom events
-- **Events can be linked even if their time fields (from seconds / from minutes) differ.** The difference is shown in the suggestions and on the row ("The time fields are different (… records are entered from minutes in your own custom event)")
+- **Events can be linked even if their time fields (from seconds / from minutes) differ.** The difference is shown in the suggestions and on the row (for example "Time fields differ (team: [From seconds]; you enter records with your event's [From minutes])")
 - A linked team event is not shown in record entry, the record list or personal bests, and **its records are gathered as records of your own custom event** (records entered in the team event count towards the same personal best)
 - Once linked, **only your own custom event's row** is shown ("Linked to 2 team events"). **Tap the row to open it** and see the linked events (team name and any difference in time fields).
   Remove a link with the button to the right of the event. [Remove all links] on the chain button removes them all at once
 - Inside the opened row, [Name to show] lets you choose the name shown on screens from your own custom event's name and the names of the linked events. **Choosing one does not change your custom event's name** ("Your custom event's name: …" is shown; choose your own name again to go back)
 - To edit, use [Edit this event] inside the opened row. Even when linked, the name and time fields can be changed
 - If you delete your own custom event, the linked team events are unlinked and come back
-- Only the name of a linked event can be changed. The team's events do not change
+- Linking does not change the team event itself (the team data)
 
 ## 7. Edit on a PC (CSV)
 {: id="7-edit-on-a-pc-csv"}
@@ -318,21 +325,21 @@ An example of your own records:
 
 ```csv
 TaF-RecordsManager CSV,Personal,(your ID),Name,Hanako Kakuu,Exported at,2026-11-16 09:30
-Record ID,Competition,Start date,End date,Venue,Competition type,Event,Event code,Round,Leg,Result,Wind,Timing,Place,Stage distance (km)
-12,Spring Meet,2026-04-26,,Fictional Stadium,Official,100m,100m,Heat,,12.31,+1.2,Electronic,2,
-13,Spring Meet,2026-04-26,,Fictional Stadium,Official,Long jump,LJ,,,5.02,-0.4,,,
-14,City Games,2026-05-16,2026-05-17,,Official,4×100m relay,4x100mR,Final,3,51.20,,Electronic,1,
-15,City Ekiden,2026-11-03,,,Official,Ekiden (road relay),ekiden,,2,0.25.30,,,,8.107
-,Summer Meet,2026-07-20,,,Unofficial,800m,,,,DNS,,,,
+Record ID,Competition,Start date,End date,Venue,Competition type,Event,Event code,Round,Leg,Result,Wind,Timing,Place,Stage distance (km),Official
+12,Spring Meet,2026-04-26,,Fictional Stadium,Official,100m,100m,Heat,,12.31,+1.2,Electronic,2,,○
+13,Spring Meet,2026-04-26,,Fictional Stadium,Official,Long jump,LJ,,,5.02,-0.4,,,,○
+14,City Games,2026-05-16,2026-05-17,,Official,4×100m relay,4x100mR,Final,3,12.80,,Electronic,1,,
+15,City Ekiden,2026-11-03,,,Official,Ekiden (road relay),ekiden,,2,0.25.30,,,,8.107,○
+,Summer Meet,2026-07-20,,,Unofficial,800m,,,,DNS,,,,,
 ```
 
 An example of team records ([Athlete] and [Runners] instead of [Leg]; use the same names as in [Name] of the member CSV):
 
 ```csv
 TaF-RecordsManager CSV,Team,(team ID),Team name,Fictional JHS Track Club,Exported at,2026-11-16 09:30
-Record ID,Competition,Start date,End date,Venue,Competition type,Event,Event code,Round,Athlete,Runners,Result,Wind,Timing,Place
-5,District Meet,2026-06-07,,,Official,100m,100m,Final,Ichiro Kakuu,,11.85,+0.8,Electronic,3
-6,District Meet,2026-06-07,,,Official,4×100m relay,4x100mR,Final,,Ichiro Kakuu／Jiro Kakuu／Saburo Kakuu／Shiro Kakuu,46.10,,Electronic,
+Record ID,Competition,Start date,End date,Venue,Competition type,Event,Event code,Round,Athlete,Runners,Result,Wind,Timing,Place,Official
+5,District Meet,2026-06-07,,,Official,100m,100m,Final,Ichiro Kakuu,,11.85,+0.8,Electronic,3,○
+6,District Meet,2026-06-07,,,Official,4×100m relay,4x100mR,Final,,Ichiro Kakuu／Jiro Kakuu／Saburo Kakuu／Shiro Kakuu,46.10,,Electronic,,○
 ```
 
 An example of team members (`<team name>_members.csv`):
@@ -371,13 +378,14 @@ Member number,Name,Reading,Gender,Birth year,Birth month,Birth day,Status
 | Leg (your records) | The leg or stage you ran in a relay or ekiden (`3`). Empty for an individual event | Empty for individual events |
 | Athlete (team) | The member's name for an individual event (the same as [Name] in the member CSV; if you do not read the member CSV together, the name shown on the members screen) | Empty for relays and ekiden |
 | Runners (team) | The members' names for a relay or ekiden, from the first leg, separated by `／` (a half-width `/` also works). A relay needs exactly its number of runners. **Members whose names contain `/` or `／` cannot be read back**, so rename them on the members screen | Empty for individual events |
-| Result | For times, **separate the fields with periods**: `seconds.hundredths` for 100m and similar (`12.31`), `minutes.seconds.hundredths` for 800m and similar (`2.21.40`; also `0.59.80` under a minute), `hours.minutes.seconds` on the road (`2.06.12`). Which part is minutes or seconds depends on the number of periods and the event (you may leave out the hundredths; **`58.32` in 800m means 58 minutes 32 seconds**). **Hand times only to tenths** (`12.3`). The colon form (`2:21.40`) is also read. **Lengths in metres with decimals** (`5.02`; `5.2` is 5m20). Points as `5120` **A no-mark result is `DNS`, `DNF`, `DSQ` or `NM`** (wind and timing empty). | No |
+| Result | For times, **separate the fields with periods**: `seconds.hundredths` for 100m and similar (`12.31`), `minutes.seconds.hundredths` for 800m and similar (`2.21.40`; also `0.59.80` under a minute), `hours.minutes.seconds` on the road (`2.06.12`). Which part is minutes or seconds depends on the number of periods and the event (you may leave out the hundredths; **`58.32` in 800m means 58 minutes 32 seconds**). **Hand times only to tenths** (`12.3`). The colon form (`2:21.40`) is also read. **Lengths in metres with decimals** (`5.02`; `5.2` is 5m20). Points as `5120` **A no-mark result is `DNS`, `DNF`, `DSQ` or `NM`** (wind and timing empty). **A relay lap time (your records) is in seconds only** (`62.35`). | No |
 | Wind | `+1.2` or `-0.4` (`1.2` is also read). **Only for events where wind is measured**. Empty if it was not measured | Yes |
 | Timing | `Electronic` or `Hand`. **Required for timed events (except road)**, empty otherwise | Not for timed events |
 | Place | The place as a number (`2`). **For a team, only on final rows**. Empty on a no-mark row (`DNS` and so on) | Yes |
 | Stage distance (km) (your records) | The ekiden stage distance in km (`8.107`; up to 3 decimals) | Yes |
+| Official | `○` for a record at an official competition with [Official] on, empty when it is off. Empty (and not read) for other competitions, no-mark results and lap times. Anything other than `○`, `〇`, `o` or `1` makes the row not fit | Yes (unofficial) |
 
-- A CSV without the [Place] and [Stage distance (km)] columns (one exported earlier) can also be read. Then the place and distance of edited records stay as they are, and added records get none
+- A CSV without the [Place], [Stage distance (km)] and [Official] columns (one exported earlier) can also be read. Then the place, distance and official mark of edited records stay as they are; added records get no place or distance, and the official mark is set as in the app (unofficial when the wind is empty in an event where wind is measured)
 - **Events cannot be added by CSV.** A row with an unknown event does not fit. Add it in the app first ([chapter 6](#6-custom-events)). Members can be added in the member CSV
 - Rows of the same competition (same name and start date) must have the same end date, venue and type (otherwise they do not fit). Change them all together and the competition is updated
 - A competition left without records is not deleted (delete it in the competition list in [chapter 5](#5-the-competition-list))
@@ -430,14 +438,14 @@ There are two plans: **Free** and **Standard**.
 - Tapping something Free cannot do shows "You need Standard to …". **For a team someone else created, it refuses without asking for the team admin password**
 - "A team you created" means a team created by the profile's you (it stays yours even if you move it to a new device with a device backup). After you distribute team data, it is "a team someone else created" on the devices of those who received it
 - **What the paid plan (Standard) adds is that the admin can hand out team data.** If one admin in a team has Standard, the team can be managed
-- How to get Standard (purchase) will be provided when the app is published in the store
+- **For now, everyone can use the Standard features** (there are no purchases or ads; [Plan] in [Settings] shows Standard)
 
 ### Device backup / new phone
 {: id="device-backup--new-phone"}
 
 <img src="images/44-personal-data.png" width="260" alt="Device backup / new phone"> <img src="images/45-personal-import-confirm.png" width="260" alt="Restore from the backup?">
 
-**When you change devices, this moves all data on this device to the new one.** It includes your records, competitions, your own custom events and profile, **all teams on the device** (both teams you created and teams you received), your registered names in teams, the member who is you, the event order and the [Undo steps] setting. On the new device you **stay an admin** of the teams where you are an admin (teams you created can be edited even on Free).
+**When you change devices, this moves all data on this device to the new one.** It includes your records, competitions, your own custom events and profile, **all teams on the device** (both teams you created and teams you received), your registered names in teams, the member who is you (including members you unlinked with [This member is not me]), theme colors, the order of teams, the event order and the [Undo steps] setting. The display language is not included (the new device follows its own language). On the new device you **stay an admin** of the teams where you are an admin (teams you created can be edited even on Free).
 
 1. On the old device, go to [Settings] → [Device backup / new phone] → [Create and send backup]. Enter a password (at least 4 characters) twice and tap [Send]; the phone's share screen opens (the file is `<name>_backup.tafbackup`). **Send it to yourself, for example by email** (it contains members' names and dates of birth too, so do not send it to anyone else)
 2. On the new device, first enter your profile, then go to [Settings] → [Device backup / new phone] → [Restore from backup], choose the file you received and enter the password
@@ -447,6 +455,7 @@ There are two plans: **Free** and **Standard**.
 - One copy of your personal data from before the import is kept, and you can go back to it with [Go back to the personal data from before]
 - A file that contains something unreadable, or a file made by a newer version of the app, shows "Cannot import" with the reason, and nothing changes
 - Also possible on Free (you are sending it to yourself, so it does not count as handing out a team)
+- **On Android, Google backup can also bring your data back**: if backup is turned on in the device settings, your records, teams and settings come back automatically when you reinstall the app or set up a new device with the same Google account (the undo/redo history and the personal data from before an import do not come back). When the backup runs is up to the device, so to move your data for sure, send the file with the steps above
 
 ---
 
@@ -525,7 +534,7 @@ Open it with [Team records] in the bar at the bottom. The teams on the device ar
 - The circle on the left of a row is the team's **theme color** (see "Theme color" below)
 - **Teams where you are an admin show an "Admin" mark** ([chapter 11 "Choosing admins"](#choosing-admins)). If you were chosen as an admin but are on Free, "Admin (Standard required)" is shown faintly
 - "Registered name" under the row is **your name in this team** ([chapter 12 "Registered name"](#registered-name)). If you have not set one, it is your profile name
-- The menu (︙) on the right of a row only has [Send my records] and [Import team data], which members use often (they are also in the team settings). Importing from here **accepts only that team's data** (a file for a different team shows "Cannot import"). **If you are not registered in that team yet, it shows [Request to join] instead of [Send my records]** ([chapter 12 "Request to join"](#request-to-join)).
+- The menu (︙) on the right of a row only has [Send my records] and [Import team data], which members use often (they are also in [Send & receive records]). Importing from here **accepts only that team's data** (a file for a different team shows "Cannot import"). **If you are not registered in that team yet, it shows [Request to join] instead of [Send my records]** ([chapter 12 "Request to join"](#request-to-join)).
 - "︙" at the top right has [Send my records] and [Reorder]. **If you are not registered in any team yet, it shows [Request to join]** (you can send it even before receiving team data)
 
 <img src="images/69-teams-more.png" width="260" alt="The team list menu"> <img src="images/61-team-add.png" width="260" alt="The [＋] menu">
@@ -541,7 +550,7 @@ Tap [＋] at the bottom right and choose from:
 
 <img src="images/62-team-reorder.png" width="260" alt="Reordering teams">
 
-"︙" at the top right → [Reorder] switches to reorder mode. Drag the handle (＝) on the right of a row and the new order is kept. Finish with [Done] at the top right.
+"︙" at the top right → [Reorder] switches to reorder mode. Drag the handle (＝) on the right of a row and the new order is kept. Finish with [Done] at the top right. While in reorder mode, the [＋] at the bottom right and the row menus are not shown.
 
 - **This is a setting for this device only**. It moves with a device backup
 
@@ -556,11 +565,27 @@ The bar at the bottom stays on the team screen ([Team records] is highlighted). 
 
 **There is only one "︙" at the top right**; tap it to show:
 
+- [Undo] [Redo]: cancel or redo the last action. For admins they are shown only in edit mode ([chapter 13 "Undo and redo in a team"](#undo-and-redo-in-a-team))
 - [Edit mode] ([Back to view only] while in edit mode): [chapter 11 "Edit mode"](#edit-mode)
 - [Rankings]: see "Rankings" below
+- [Send & receive records]: see "Send & receive records" below
 - [Team settings]: see "Team settings" below
 
 **At first it is view only**: there is no [＋] for adding records, and tapping a row does not open editing. Members and competitions are view only too. **Personal bests are only on the personal screens** ([chapter 4](#4-personal-bests); they are not shown on the team screen).
+
+### Send & receive records
+{: id="send--receive-records"}
+
+<img src="images/78-record-transfer.png" width="260" alt="Send & receive records"> <img src="images/79-record-transfer-edit.png" width="260" alt="Send & receive records (edit mode)">
+
+Open it with "︙" at the top right of the team screen → [Send & receive records]. It lists the items for exchanging files with the team.
+
+| Group | Items | Shown | Password |
+|---|---|---|---|
+| Members | [Send my records](#send-my-records) (until you are registered, [Request to join](#request-to-join)), [Import team data](#import-team-data) | Always | Not needed |
+| Admin | [Receive members' records](#receive-members-records), [Distribute team data](#distribute-team-data) | **In edit mode** | Already checked by edit mode |
+
+- [Import team data] closes the team screen after you confirm and is carried out in the team list. Meanwhile “Importing…” is shown (nothing else can be done until it finishes)
 
 ### Team settings
 {: id="team-settings"}
@@ -571,15 +596,15 @@ Open it with "︙" at the top right of the team screen → [Team settings]. The 
 
 | Group | Items | Shown | Password |
 |---|---|---|---|
-| General | [Members](#members), [Competitions](#5-the-competition-list), [Custom events](#team-events), [Theme color](#theme-color) | Always (adding, editing and deleting members, competitions and events needs edit mode) | Not needed |
-| Sharing records | [Import team data](#import-team-data), [Send my records](#send-my-records) (until you are registered, [Request to join](#request-to-join)), [Registered name](#registered-name), [This member is not me](#the-member-who-is-you) (when linked; not shown to admins) | Always | Not needed |
-| Edit mode | [Receive members' records](#receive-members-records), [Distribute team data](#distribute-team-data), [Rename team](#rename-team), [Edit on a PC (CSV)](#7-edit-on-a-pc-csv) | **In edit mode** | Already checked by edit mode |
-| Admin | [Change team admin password](#change-team-admin-password) | **Admins** (even outside edit mode) | The current password is not needed |
-| Team data on this device | [Delete team](#delete-team) | Always | **Admins enter the team admin password**. Others only confirm |
+| General | Team name (in edit mode, tap it to [Rename team](#rename-team)), [Registered name](#registered-name), [This member is not me](#the-member-who-is-you) (when linked; not shown to admins), [Theme color](#theme-color) | Always | Not needed |
+| Team data | [Members](#members), [Competitions](#5-the-competition-list), [Custom events](#team-events) | Always (adding, editing and deleting need edit mode) | Not needed |
+| Team data | [Edit on a PC (CSV)](#7-edit-on-a-pc-csv) | **In edit mode** | Already checked by edit mode |
+| Team data | [Change team admin password](#change-team-admin-password) | **Admins** (even outside edit mode) | The current password is not needed |
+| Team data | [Delete team](#delete-team) (if you are not an admin, [Leave team]) | Always | **Admins enter the team admin password**. Others only confirm |
 
 - A name or theme color changed in the settings shows on the team screen right away
-- If you were chosen as an admin but are on Free, the "Admin" section says that you have been made an admin but cannot act as one on Free (except for teams you created), and that you need Standard to act as an admin
-- [Import team data] and [Delete team] close the team screen after you confirm and are carried out in the team list. Meanwhile “Importing…” or “Deleting…” is shown (nothing else can be done until it finishes)
+- If you were chosen as an admin but are on Free, a note in place of [Change team admin password] says that you have been made an admin but cannot act as one on Free (except for teams you created), and that you need Standard to act as an admin
+- [Delete team] ([Leave team]) closes the team screen after you confirm and is carried out in the team list. Meanwhile “Deleting…” (“Leaving…” when leaving) is shown, and at the end “Deleted “team name”” (“Left “team name””) (nothing else can be done until it finishes)
 
 ### Theme color
 {: id="theme-color"}
@@ -598,7 +623,7 @@ With [Automatic], colors are assigned in the order teams were created or importe
 <img src="images/24-team-ranking.png" width="260" alt="Team rankings"> <img src="images/25-ranking-events.png" width="260" alt="Choosing events">
 
 "︙" at the top right of the team screen → [Rankings]. Anyone can open it (no password needed). For each event and gender, **each member's best record** is listed, best first.
-**Only records from the team's official competitions** count (wind-assisted results and records without wind readings are left out; hand and electronic timing are separate — the same as [chapter 4](#4-personal-bests)).
+**Only official records of the team** count (wind-assisted results and records with [Official] off are left out; records without a wind reading count only when [Official] is on; hand and electronic timing are separate — the same as [chapter 4](#4-personal-bests)).
 
 - [Event]: tap to open a selection screen. **[All events] is the default**; untick it to choose **any number** of events (while [All events] is ticked, others cannot be chosen).
   Untick [Track], [Field] or [Combined events] at the top to hide events of that group from the list (chosen events stay chosen)
@@ -668,6 +693,7 @@ Tap "︙" at the top right of the team screen → [Edit mode], enter the team ad
 - [Role] is only shown **to people who can act as an admin**
 - Only **registered members** (who have sent you records or a request to join) can be made admins (so that it is clear whose device it is). For other members [Admin] cannot be chosen, and a message says they can be chosen once the member sends you records or a request to join. **Coaches and others with no records can be made admins once they send a request to join**
 - **The last admin cannot be removed or deleted** ([Member] cannot be chosen; without an admin, nobody could manage the team). To remove yourself, first make another member an admin
+- On Free, if you remove yourself as admin of a team you created, edit mode ends right away (on Free you can edit only teams you created and are still an admin of)
 - If you use [Choose another member] in [Receive members' records] to merge records sent by an admin into another member, **the admin role moves to that member too**
 - After choosing, **distribute the team data**. When they import it, they become an admin on their device (or stop being one if you removed them)
 - **If they are on Free, they cannot act as an admin until they get Standard** ([chapter 8 "Plan"](#plan))
@@ -700,11 +726,11 @@ In edit mode, tap [＋] at the bottom right (or [＋] on a competition heading).
 
 <img src="images/40-merge-member.png" width="260" alt="Sender and member"> <img src="images/41-merge-records.png" width="260" alt="Checking the records">
 
-In edit mode, [Receive members' records] in the team settings. Choose the file a member sent (`.tafrec`; [chapter 12 "Send my records"](#send-my-records)) and a screen opens for **checking the records one by one** before adding them to the team records.
+In edit mode, [Receive members' records] in [Send & receive records]. Choose the file a member sent (`.tafrec`; [chapter 12 "Send my records"](#send-my-records)) and a screen opens for **checking the records one by one** before adding them to the team records.
 
 <img src="images/71-merge-join-request.png" width="260" alt="Request to join">
 
-If the file is a **request to join**, "Request to join" is shown at the top. Decide which member it is ("Sender" below) and tap **[Register as member] without marking any records** to register them as a member (if records came with it, you can mark them and add them too). After registering, hand out the team data ([Distribute team data](#distribute-team-data)).
+If the file is a **request to join**, "Request to join" is shown at the top. Decide which member it is ("Sender" below) and tap **[Register as member]** to register them as a member. If records came with it, **they are ticked from the start and added too** (to only register, untick them and tap [Register as member]). After registering, hand out the team data ([Distribute team data](#distribute-team-data)).
 
 - **Sender**: name, gender and date of birth. Decide **whose records these are**
   - For a member whose records you merged before (or who received team data you handed out), **it is decided automatically** ("Matched by member ID"; the same person even if the name changed)
@@ -716,9 +742,11 @@ If the file is a **request to join**, "Request to join" is shown at the top. Dec
   - If the chosen member's name differs from the sent name, choose **the name shown in team records**: the registered name or the sent name
   - If nobody matches, use [Add as a member] (added with the sent name, gender and date of birth)
 - **Competitions**: merged into the team competition with the same name and dates, or added as an official competition if there is none. If a competition **overlaps by even one day** (even with a different name or dates), you can choose to merge into it
-- **Records**: tick the records to add to the team (none are ticked at first; there is also [Select all])
+- **Records**: tick the records to add to the team (**all records that can be added are ticked at first**; there are also [Deselect all] and [Select all])
+  - If records were sent but none are ticked, a warning says none are ticked (it also appears when confirming [Register as member])
   - **Records already in the team** (same member, event, competition, round, result, wind and timing) and **records in events the team does not have** show the reason and cannot be chosen
   - If there is **evidence**, [Open source (destination)] opens the browser (**you can see where it goes before tapping**; only http and https are opened), and tapping a photo shows it large. **Evidence is not kept in the team records**
+- **[Add to team] cannot be tapped until you scroll to the bottom and check the records** (the button says "Scroll to the bottom to check"). If everything fits on the screen, you can tap it right away
 - With [Add to team], you check the members to add, names to change, competitions to add and the number of records before they are added
 - A file for another team, a file that is not members' records, or **a file that was tampered with** (a source that is not http or https, more than 5 photos or photos over 10 MB) shows "Cannot import" with the reason
 - If it could not be added (for example, a member was deleted while the screen was open), a message says it could not be added to the team. The team does not change
@@ -731,7 +759,7 @@ If the file is a **request to join**, "Request to join" is shown at the top. Dec
 
 Hands out the collected team data (members, competitions, records and team events) to members.
 
-- In edit mode, [Distribute team data] in the team settings (**Standard only**; [chapter 8 "Plan"](#plan)). Enter a **distribution password** (the password members use to open the file; at least 4 characters) twice and tap [Distribute]; the phone's share screen opens (the file is `<team name>.tafteam`)
+- In edit mode, [Distribute team data] in [Send & receive records] (**Standard only**; [chapter 8 "Plan"](#plan)). Enter a **distribution password** (the password members use to open the file; at least 4 characters) twice and tap [Distribute]; the phone's share screen opens (the file is `<team name>.tafteam`)
 - The file is encrypted with the distribution password, so people who do not know it cannot read it
 - The distribution password is **for members**. Make it different from the team admin password (if they were the same, members could enter edit mode). **Tell it in a different way from the file (in person, for example)**
 - **It contains members' names and dates of birth, so send it only within the team**
@@ -742,7 +770,7 @@ Hands out the collected team data (members, competitions, records and team event
 
 <img src="images/14-team-rename.png" width="260" alt="Rename team">
 
-In edit mode, [Rename team] in the team settings. Enter the new team name and tap [Change] (the password was checked when entering edit mode, so it is not asked again).
+In edit mode, tap the team name at the top of the team settings (when only viewing, the name is just shown and cannot be tapped). Enter the new team name and tap [Change] (the password was checked when entering edit mode, so it is not asked again).
 
 ### Change team admin password
 {: id="change-team-admin-password"}
@@ -765,7 +793,7 @@ In the order a member uses them, from sending a request to join to receiving tea
 
 **To join a team, first send a [Request to join].** Your name, gender and date of birth reach the admin, who registers you as a member ([chapter 11 "Receive members' records"](#receive-members-records)). **You can send it even with no records**, so coaches and others without records can become members this way.
 
-- Open it with [Request to join] in "︙" at the top right of the team list (if you already have the team data, also from a row's menu or the team settings). Choose [Send to team] (**if you have not received the team data yet**, "A team whose data you have not received yet")
+- Open it with [Request to join] in "︙" at the top right of the team list (if you already have the team data, also from a row's menu or [Send & receive records]). Choose [Send to team] (**if you have not received the team data yet**, "A team whose data you have not received yet")
 - If you have records to send, you can choose them and send them too, as in [Send my records](#send-my-records). Otherwise send it with nothing marked
 - [Send request] opens your phone's share screen. Send it to the admin
 - **When you import the team data the admin registered you in and handed out, you are linked to that member ([The member who is you](#the-member-who-is-you)) and [Request to join] becomes [Send my records].** Until then it stays [Request to join] (you may send it again)
@@ -775,7 +803,7 @@ In the order a member uses them, from sending a request to join to receiving tea
 
 <img src="images/36-team-open.png" width="260" alt="Distribution password"> <img src="images/34-team-import.png" width="260" alt="Overwrite the team?">
 
-From [＋] at the bottom right of the team list → [Import team data] (also from a row's menu or the team settings), choose the file from the admin (`.tafteam`) and enter the **distribution password** (if it is wrong, a message says so).
+From [＋] at the bottom right of the team list → [Import team data] (also from a row's menu or [Send & receive records]), choose the file from the admin (`.tafteam`) and enter the **distribution password** (if it is wrong, a message says so).
 
 - For a team not yet on the device, "Import this team?" appears. [Import] adds it to the list
 - **If the same team is already there, "Overwrite this team on the device?" appears with the number of members and records now and in the received data.** [Overwrite] replaces the team on the device with the received data (you can go back to the team as it was before with [Undo] in the team screen’s “︙”, [chapter 13](#undo-and-redo-in-a-team); your own records do not change). Check the numbers so that you do not overwrite with older data
@@ -792,8 +820,8 @@ From [＋] at the bottom right of the team list → [Import team data] (also fro
 **If the team data contains records of yours that are not in your personal records, "Import your records?" appears after importing.** It also shows whose records they are (name, gender, date of birth). Untick records you do not want and tap [Import N records] (all are ticked at first). If there are none, nothing appears.
 
 - **If that member is not you, tap [This member is not me]** (see "The member who is you" below)
-- Your records are the records of **the member who is you**, plus relay and ekiden records that member ran in (added to your personal records as your leg or stage)
-- No-mark results (DNS and so on) are not shown. The place in a final comes along
+- Your records are the records of **the member who is you**, plus ekiden records that member ran in (added to your personal records as your stage). **Relay records are not shown** (your personal relay records are your lap times, which differ from the team relay records)
+- No-mark results (DNS and so on) are not shown. The place in a final comes along [Official] comes along too.
 - Records you already have are not shown. Whether it is the same record is decided by **the competition date, event and result** (if the competition periods overlap by even one day and the event and result are the same, it is the same record; competition names may differ)
 - Where they go: if your personal records have an **official** competition whose period overlaps (not practice or unofficial ones, so that the records do not drop out of your personal bests), they go into **that competition (with your own name for it)**. Otherwise a competition is added to your personal records with the team competition's name and dates
 - If your personal records are being edited on a PC ([chapter 7](#being-edited-on-a-pc)), they are not imported (read the CSV back, then import the team data again to see it)
@@ -807,7 +835,7 @@ From [＋] at the bottom right of the team list → [Import team data] (also fro
 - If you have sent neither a request to join nor records yet, you are not linked (you can still import)
 - **If the admin linked you to someone else (a member with the same name, for example)**:
   - If the admin notices, chooses again with [Choose another member] and hands out the team data again, **you are re-linked to the right member automatically when you import it** (you do not need to do anything)
-  - If you notice, tap [This member is not me]. It is in "Sharing records" in the team settings (next to the linked member's name, gender and date of birth) and in "Import your records?" above. The link is removed, and you will not be linked to that member the next time you import. **Tell the team admin** so they can merge your records again
+  - If you notice, tap [This member is not me]. It is in "General" in the team settings (next to the linked member's name, gender and date of birth) and in "Import your records?" above. The link is removed, and you will not be linked to that member the next time you import. **Tell the team admin** so they can merge your records again
   - Tapping it asks you to confirm removing the link to this member (it cannot be undone if tapped by mistake). To restore it after removing it, delete the team and import it again
   - [This member is not me] is **not shown to admins** (they are the ones who decide the links)
 
@@ -826,13 +854,13 @@ Leave it empty and tap [Set] to go back to your profile name. **The name you typ
 
 Sends your records to the team admin. The admin checks them and adds them to the team records ([chapter 11 "Receive members' records"](#receive-members-records)). **Until you are registered as a member, this is [Request to join]** ([Request to join](#request-to-join)).
 
-- Open it with [Send my records] in "︙" at the top right of the team list, in a row's menu, or in the team settings. Choose [Send to team] (**if you have not received the team data yet**, "A team whose data you have not received yet")
+- Open it with [Send my records] in "︙" at the top right of the team list, in a row's menu, or in [Send & receive records]. Choose [Send to team] (**if you have not received the team data yet**, "A team whose data you have not received yet")
 - **The name sent** is your registered name in this team (or your profile name if you have not set one). Your gender and date of birth are sent with it
   - **If you are linked to the member who is you, your name, gender and date of birth are not sent** ("Sending with your member ID" is shown)
 - Choose **[From] – [To]** (months) and the records of competitions starting in that range are listed **by competition**. At first it is **the current season** (April to this month)
 - **Only records that can be sent are listed, and all are ticked at first**. Untick records you do not want to send. The tick on a competition heading unticks or ticks all records of that competition
   - **Records already in the team are not listed** (when the team data you received already has the same record as yours; the number is shown under "Records not sent" below)
-  - Only **records of individual events at official competitions** are sent (team records are official only)
+  - Only **records of individual events at official competitions** are sent (team records are official only) **Records with [Official] turned off are not sent either** (a record with an empty wind and [Official] on is official in the team too).
   - **Relay and ekiden records are not sent** (the admin enters the team's relays and ekiden)
   - **No-mark results (DNS and so on) are not sent**. Of places, **only the place in a final** is sent along
   - **Records in events the team does not have are not sent**. Records in your own custom event are sent as the team event if you linked them ([chapter 6](#linking-team-events))
@@ -866,7 +894,7 @@ When you delete a team, the version from before deleting is kept on this device 
 
 <img src="images/15-team-delete.png" width="260" alt="Delete team">
 
-[Delete team] in the team settings. **All members and records of the team on this device are deleted** (the version from before deleting is kept and can be brought back with [Restore a deleted team](#restore-a-deleted-team)).
+[Delete team] in the team settings ([Leave team] if you are not an admin). **All members and records of the team on this device are deleted** (the version from before deleting is kept and can be brought back with [Restore a deleted team](#restore-a-deleted-team)).
 
 - **Admins enter the team admin password and tap [Delete]** (to avoid mistakes)
-- Others (members and helpers) can delete it after just a confirmation message. If the admin hands out the team data again, you can import it again
+- For others (members and helpers) it shows [Leave team]; after just the confirmation “Leave this team?” they can tap [Leave]. If the admin hands out the team data again, you can import it again
