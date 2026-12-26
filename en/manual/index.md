@@ -126,13 +126,18 @@ Each time you add, change or delete a record, competition, custom event or your 
 Choose and enter from the top down.
 
 1. Choose the **competition** (**required**). If it is not there, add it on the spot with [＋] on the right (name, start date, end date, venue, type). When there are no competitions at all, tapping the competition field also opens the screen for adding one. Edit the chosen competition with the pencil button
-2. Choose the **event**. For a relay or ekiden, also choose your leg or stage (you do not enter the other runners). **For an ekiden, the stage distance goes next to the stage** (optional: [km] and [m]; for 8.107 km enter `8` and `107`)
+2. Choose the **event**. For a relay or ekiden, also choose your leg or stage (you do not enter the other runners). **For an ekiden, the stage distance goes next to the stage** (optional: [km] and [m]; for 8.107 km enter `8` and `107`) **For a relay, enter your own [Lap time]** (below)
 3. The **round** (None, Heat, Round 2, Round 3, Semi-final, Final)
 4. **Result**: usually leave it at [Mark recorded]. If you did not start or no mark was recorded, choose DNS (Did not start), DNF (Did not finish), DSQ (Disqualified) or NM (No mark). The result, wind and timing fields disappear and you can save as it is (DNF is for running events, NM for jumps and throws only). **No-mark results do not count for personal bests**
 5. The **place** (optional). It is [Place] when the round is a final, and [Heat place] otherwise. It does not appear for a no-mark result
 6. Enter the **result** in the field for each unit (`11` [s] `88` [1/100 s], `6` [m] `12` [cm]). Use the number keys or the up and down buttons (drum) to the right of a field. Numbers out of range cannot be typed
 7. For a timed event, choose electronic or hand timing. For an event where wind is measured, enter [＋] / [－] and the wind speed (m/s, in tenths)
-8. [Save] at the top right (you can tap it while the keyboard is open)
+8. **[Official]** (shown only for records at official competitions): on at first. **In an event where wind is measured, it is off while the wind is empty**, and turns on when you enter the wind. Records with it off do not count for personal bests or team records, and the list shows “Unofficial”. **If the record is official even without a wind reading, turn it on.** A wind-assisted result (over +2.0 m/s) is not official even with it on
+9. [Save] at the top right (you can tap it while the keyboard is open)
+
+<img src="images/80-record-official.png" width="260" alt="[Official] (off because the wind is empty)"> <img src="images/81-record-relay-lap.png" width="260" alt="A relay lap time">
+
+**Relay lap time**: when you choose a relay, [Lap time] appears above the result fields, and the fields are only [s] and [1/100 s]. Enter the time of the leg you ran **in seconds, even over 60 seconds** (for 1:02.35 enter `62` and `35`). The list also shows it in seconds with “Lap time”. Lap times are always unofficial and [Official] is not shown (they appear in personal bests only with [Include unofficial])
 
 <img src="images/76-record-ekiden-dnf.png" width="260" alt="An ekiden stage distance with no mark (DNF) chosen">
 
@@ -173,8 +178,8 @@ Open it from "︙" at the top right of the record list → [Personal bests].
 - [Ranks shown]: how many places to show (1 by default)
 - [Include unofficial] (a small button that shows a tick when tapped): by default, only records from official competitions count. Practice records never count
 - No-mark results (DNS and so on) do not count
-- Wind-assisted results (over +2.0 m/s) and records without a wind reading in an event where wind is measured do not count
-  (in the list above, the 100m at +2.4 at the Prefectural Championships is not a personal best)
+- Records with [Official] turned off and relay lap times count only with [Include unofficial]
+- Wind-assisted results (over +2.0 m/s) do not count (the 100m at +2.4 at the Prefectural Championships in the list above is not among the personal bests; the list shows it as “Unofficial”). A record without a wind reading in an event where wind is measured counts only when [Official] is on
 
 ## 5. The competition list
 {: id="5-the-competition-list"}
@@ -320,21 +325,21 @@ An example of your own records:
 
 ```csv
 TaF-RecordsManager CSV,Personal,(your ID),Name,Hanako Kakuu,Exported at,2026-11-16 09:30
-Record ID,Competition,Start date,End date,Venue,Competition type,Event,Event code,Round,Leg,Result,Wind,Timing,Place,Stage distance (km)
-12,Spring Meet,2026-04-26,,Fictional Stadium,Official,100m,100m,Heat,,12.31,+1.2,Electronic,2,
-13,Spring Meet,2026-04-26,,Fictional Stadium,Official,Long jump,LJ,,,5.02,-0.4,,,
-14,City Games,2026-05-16,2026-05-17,,Official,4×100m relay,4x100mR,Final,3,51.20,,Electronic,1,
-15,City Ekiden,2026-11-03,,,Official,Ekiden (road relay),ekiden,,2,0.25.30,,,,8.107
-,Summer Meet,2026-07-20,,,Unofficial,800m,,,,DNS,,,,
+Record ID,Competition,Start date,End date,Venue,Competition type,Event,Event code,Round,Leg,Result,Wind,Timing,Place,Stage distance (km),Official
+12,Spring Meet,2026-04-26,,Fictional Stadium,Official,100m,100m,Heat,,12.31,+1.2,Electronic,2,,○
+13,Spring Meet,2026-04-26,,Fictional Stadium,Official,Long jump,LJ,,,5.02,-0.4,,,,○
+14,City Games,2026-05-16,2026-05-17,,Official,4×100m relay,4x100mR,Final,3,12.80,,Electronic,1,,
+15,City Ekiden,2026-11-03,,,Official,Ekiden (road relay),ekiden,,2,0.25.30,,,,8.107,○
+,Summer Meet,2026-07-20,,,Unofficial,800m,,,,DNS,,,,,
 ```
 
 An example of team records ([Athlete] and [Runners] instead of [Leg]; use the same names as in [Name] of the member CSV):
 
 ```csv
 TaF-RecordsManager CSV,Team,(team ID),Team name,Fictional JHS Track Club,Exported at,2026-11-16 09:30
-Record ID,Competition,Start date,End date,Venue,Competition type,Event,Event code,Round,Athlete,Runners,Result,Wind,Timing,Place
-5,District Meet,2026-06-07,,,Official,100m,100m,Final,Ichiro Kakuu,,11.85,+0.8,Electronic,3
-6,District Meet,2026-06-07,,,Official,4×100m relay,4x100mR,Final,,Ichiro Kakuu／Jiro Kakuu／Saburo Kakuu／Shiro Kakuu,46.10,,Electronic,
+Record ID,Competition,Start date,End date,Venue,Competition type,Event,Event code,Round,Athlete,Runners,Result,Wind,Timing,Place,Official
+5,District Meet,2026-06-07,,,Official,100m,100m,Final,Ichiro Kakuu,,11.85,+0.8,Electronic,3,○
+6,District Meet,2026-06-07,,,Official,4×100m relay,4x100mR,Final,,Ichiro Kakuu／Jiro Kakuu／Saburo Kakuu／Shiro Kakuu,46.10,,Electronic,,○
 ```
 
 An example of team members (`<team name>_members.csv`):
@@ -373,13 +378,14 @@ Member number,Name,Reading,Gender,Birth year,Birth month,Birth day,Status
 | Leg (your records) | The leg or stage you ran in a relay or ekiden (`3`). Empty for an individual event | Empty for individual events |
 | Athlete (team) | The member's name for an individual event (the same as [Name] in the member CSV; if you do not read the member CSV together, the name shown on the members screen) | Empty for relays and ekiden |
 | Runners (team) | The members' names for a relay or ekiden, from the first leg, separated by `／` (a half-width `/` also works). A relay needs exactly its number of runners. **Members whose names contain `/` or `／` cannot be read back**, so rename them on the members screen | Empty for individual events |
-| Result | For times, **separate the fields with periods**: `seconds.hundredths` for 100m and similar (`12.31`), `minutes.seconds.hundredths` for 800m and similar (`2.21.40`; also `0.59.80` under a minute), `hours.minutes.seconds` on the road (`2.06.12`). Which part is minutes or seconds depends on the number of periods and the event (you may leave out the hundredths; **`58.32` in 800m means 58 minutes 32 seconds**). **Hand times only to tenths** (`12.3`). The colon form (`2:21.40`) is also read. **Lengths in metres with decimals** (`5.02`; `5.2` is 5m20). Points as `5120` **A no-mark result is `DNS`, `DNF`, `DSQ` or `NM`** (wind and timing empty). | No |
+| Result | For times, **separate the fields with periods**: `seconds.hundredths` for 100m and similar (`12.31`), `minutes.seconds.hundredths` for 800m and similar (`2.21.40`; also `0.59.80` under a minute), `hours.minutes.seconds` on the road (`2.06.12`). Which part is minutes or seconds depends on the number of periods and the event (you may leave out the hundredths; **`58.32` in 800m means 58 minutes 32 seconds**). **Hand times only to tenths** (`12.3`). The colon form (`2:21.40`) is also read. **Lengths in metres with decimals** (`5.02`; `5.2` is 5m20). Points as `5120` **A no-mark result is `DNS`, `DNF`, `DSQ` or `NM`** (wind and timing empty). **A relay lap time (your records) is in seconds only** (`62.35`). | No |
 | Wind | `+1.2` or `-0.4` (`1.2` is also read). **Only for events where wind is measured**. Empty if it was not measured | Yes |
 | Timing | `Electronic` or `Hand`. **Required for timed events (except road)**, empty otherwise | Not for timed events |
 | Place | The place as a number (`2`). **For a team, only on final rows**. Empty on a no-mark row (`DNS` and so on) | Yes |
 | Stage distance (km) (your records) | The ekiden stage distance in km (`8.107`; up to 3 decimals) | Yes |
+| Official | `○` for a record at an official competition with [Official] on, empty when it is off. Empty (and not read) for other competitions, no-mark results and lap times. Anything other than `○`, `〇`, `o` or `1` makes the row not fit | Yes (unofficial) |
 
-- A CSV without the [Place] and [Stage distance (km)] columns (one exported earlier) can also be read. Then the place and distance of edited records stay as they are, and added records get none
+- A CSV without the [Place], [Stage distance (km)] and [Official] columns (one exported earlier) can also be read. Then the place, distance and official mark of edited records stay as they are; added records get no place or distance, and the official mark is set as in the app (unofficial when the wind is empty in an event where wind is measured)
 - **Events cannot be added by CSV.** A row with an unknown event does not fit. Add it in the app first ([chapter 6](#6-custom-events)). Members can be added in the member CSV
 - Rows of the same competition (same name and start date) must have the same end date, venue and type (otherwise they do not fit). Change them all together and the competition is updated
 - A competition left without records is not deleted (delete it in the competition list in [chapter 5](#5-the-competition-list))
@@ -617,7 +623,7 @@ With [Automatic], colors are assigned in the order teams were created or importe
 <img src="images/24-team-ranking.png" width="260" alt="Team rankings"> <img src="images/25-ranking-events.png" width="260" alt="Choosing events">
 
 "︙" at the top right of the team screen → [Rankings]. Anyone can open it (no password needed). For each event and gender, **each member's best record** is listed, best first.
-**Only records from the team's official competitions** count (wind-assisted results and records without wind readings are left out; hand and electronic timing are separate — the same as [chapter 4](#4-personal-bests)).
+**Only official records of the team** count (wind-assisted results and records with [Official] off are left out; records without a wind reading count only when [Official] is on; hand and electronic timing are separate — the same as [chapter 4](#4-personal-bests)).
 
 - [Event]: tap to open a selection screen. **[All events] is the default**; untick it to choose **any number** of events (while [All events] is ticked, others cannot be chosen).
   Untick [Track], [Field] or [Combined events] at the top to hide events of that group from the list (chosen events stay chosen)
@@ -814,8 +820,8 @@ From [＋] at the bottom right of the team list → [Import team data] (also fro
 **If the team data contains records of yours that are not in your personal records, "Import your records?" appears after importing.** It also shows whose records they are (name, gender, date of birth). Untick records you do not want and tap [Import N records] (all are ticked at first). If there are none, nothing appears.
 
 - **If that member is not you, tap [This member is not me]** (see "The member who is you" below)
-- Your records are the records of **the member who is you**, plus relay and ekiden records that member ran in (added to your personal records as your leg or stage)
-- No-mark results (DNS and so on) are not shown. The place in a final comes along
+- Your records are the records of **the member who is you**, plus ekiden records that member ran in (added to your personal records as your stage). **Relay records are not shown** (your personal relay records are your lap times, which differ from the team relay records)
+- No-mark results (DNS and so on) are not shown. The place in a final comes along [Official] comes along too.
 - Records you already have are not shown. Whether it is the same record is decided by **the competition date, event and result** (if the competition periods overlap by even one day and the event and result are the same, it is the same record; competition names may differ)
 - Where they go: if your personal records have an **official** competition whose period overlaps (not practice or unofficial ones, so that the records do not drop out of your personal bests), they go into **that competition (with your own name for it)**. Otherwise a competition is added to your personal records with the team competition's name and dates
 - If your personal records are being edited on a PC ([chapter 7](#being-edited-on-a-pc)), they are not imported (read the CSV back, then import the team data again to see it)
@@ -854,7 +860,7 @@ Sends your records to the team admin. The admin checks them and adds them to the
 - Choose **[From] – [To]** (months) and the records of competitions starting in that range are listed **by competition**. At first it is **the current season** (April to this month)
 - **Only records that can be sent are listed, and all are ticked at first**. Untick records you do not want to send. The tick on a competition heading unticks or ticks all records of that competition
   - **Records already in the team are not listed** (when the team data you received already has the same record as yours; the number is shown under "Records not sent" below)
-  - Only **records of individual events at official competitions** are sent (team records are official only)
+  - Only **records of individual events at official competitions** are sent (team records are official only) **Records with [Official] turned off are not sent either** (a record with an empty wind and [Official] on is official in the team too).
   - **Relay and ekiden records are not sent** (the admin enters the team's relays and ekiden)
   - **No-mark results (DNS and so on) are not sent**. Of places, **only the place in a final** is sent along
   - **Records in events the team does not have are not sent**. Records in your own custom event are sent as the team event if you linked them ([chapter 6](#linking-team-events))

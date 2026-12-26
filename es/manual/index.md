@@ -126,13 +126,18 @@ Cada vez que añades, cambias o eliminas una marca, una competición, una prueba
 Elige e introduce de arriba abajo.
 
 1. Elige la **competición** (**obligatoria**). Si no está, añádela en el momento con [＋] a la derecha (nombre, fecha de inicio, fecha de fin, lugar, tipo). Si aún no hay ninguna competición, al tocar el campo de competición también se abre la pantalla para añadirla. Edita la competición elegida con el botón del lápiz
-2. Elige la **prueba**. En un relevo o un ekiden, elige también tu posta o tramo (no introduces a los demás relevistas). **En un ekiden, la distancia del tramo va junto al tramo** (opcional: [km] y [m]; para 8,107 km introduce `8` y `107`)
+2. Elige la **prueba**. En un relevo o un ekiden, elige también tu posta o tramo (no introduces a los demás relevistas). **En un ekiden, la distancia del tramo va junto al tramo** (opcional: [km] y [m]; para 8,107 km introduce `8` y `107`) **En un relevo, introduce tu [Tiempo parcial]** (abajo)
 3. La **ronda** (Ninguna, Serie, 2.ª ronda, 3.ª ronda, Semifinal, Final)
 4. **Resultado**: normalmente déjalo en [Con marca]. Si no tomaste la salida o no quedó marca, elige DNS (No tomó la salida), DNF (No terminó), DSQ (Descalificado) o NM (Sin marca). Los campos de marca, viento y cronometraje desaparecen y puedes guardar así (DNF solo en carreras, NM solo en saltos y lanzamientos). **Los resultados sin marca no cuentan para las mejores marcas**
 5. El **puesto** (opcional). Es [Puesto] cuando la ronda es una final y [Puesto en la serie] en los demás casos. No aparece en un resultado sin marca
 6. Introduce la **marca** en el campo de cada unidad (`11` [s] `88` [1/100 s], `6` [m] `12` [cm]). Usa las teclas numéricas o los botones arriba y abajo (rueda) a la derecha de un campo. No se pueden escribir números fuera de rango
 7. En una prueba con tiempo, elige cronometraje eléctrico o manual. En una prueba en la que se mide el viento, introduce [＋] / [－] y la velocidad del viento (m/s, en décimas)
-8. [Guardar] arriba a la derecha (se puede tocar con el teclado abierto)
+8. **[Oficial]** (solo en marcas de competiciones oficiales): activado al principio. **En una prueba en la que se mide el viento, está desactivado mientras el viento esté vacío**, y se activa al introducir el viento. Las marcas con él desactivado no cuentan para las mejores marcas ni la clasificación del equipo, y la lista muestra «No oficial». **Si la marca es oficial aunque no tenga dato de viento, actívalo.** Una marca con viento a favor por encima del límite (más de +2,0 m/s) no es oficial aunque esté activado
+9. [Guardar] arriba a la derecha (se puede tocar con el teclado abierto)
+
+<img src="images/80-record-official.png" width="260" alt="[Oficial] (desactivado porque el viento está vacío)"> <img src="images/81-record-relay-lap.png" width="260" alt="Tiempo parcial de un relevo">
+
+**Tiempo parcial de un relevo**: al elegir un relevo, aparece [Tiempo parcial] sobre los campos de la marca, y solo hay [s] y [1/100 s]. Introduce el tiempo de tu posta **en segundos, aunque pase de 60 segundos** (para 1:02.35, `62` y `35`). La lista también lo muestra en segundos con «Tiempo parcial». Los tiempos parciales son siempre no oficiales y no se muestra [Oficial] (aparecen en las mejores marcas solo con [Incluir no oficiales])
 
 <img src="images/76-record-ekiden-dnf.png" width="260" alt="Distancia del tramo de un ekiden con sin marca (DNF) elegido">
 
@@ -173,8 +178,8 @@ Si falta algo, al tocar [Guardar] se muestra **todo lo que falta junto en una pa
 - [Puestos mostrados]: cuántos puestos mostrar (1 de forma predeterminada)
 - [Incluir no oficiales] (un botón pequeño que muestra una marca de verificación al tocarlo): de forma predeterminada solo cuentan las marcas de competiciones oficiales. Las marcas de entrenamiento nunca cuentan
 - Los resultados sin marca (DNS, etc.) no cuentan
-- No cuentan las marcas con viento a favor por encima del límite (más de +2,0 m/s) ni las marcas sin dato de viento en una prueba en la que se mide el viento
-  (en la lista de arriba, el 100m con +2,4 del Campeonato Provincial no es una mejor marca personal)
+- Las marcas con [Oficial] desactivado y los tiempos parciales de relevos solo cuentan con [Incluir no oficiales]
+- No cuentan las marcas con viento a favor por encima del límite (más de +2,0 m/s) (los 100 m con +2,4 del Campeonato Provincial de la lista no están entre las mejores marcas; la lista los muestra como «No oficial»). Una marca sin dato de viento en una prueba en la que se mide el viento solo cuenta si [Oficial] está activado
 
 ## 5. La lista de competiciones
 {: id="5-la-lista-de-competiciones"}
@@ -320,21 +325,21 @@ Un ejemplo de tus propias marcas:
 
 ```csv
 CSV de TaF-RecordsManager,Personal,(tu ID),Nombre,Ana Ficticia,Exportado el,2026-11-16 09:30
-ID de marca,Competición,Fecha de inicio,Fecha de fin,Lugar,Tipo de competición,Prueba,Código de prueba,Ronda,Posta,Marca,Viento,Cronometraje,Puesto,Distancia del tramo (km)
-12,Control de primavera,2026-04-26,,Estadio Ficticio,Oficial,100m,100m,Serie,,12.31,+1.2,Eléctrico,2,
-13,Control de primavera,2026-04-26,,Estadio Ficticio,Oficial,Salto de longitud,LJ,,,5.02,-0.4,,,
-14,Juegos Municipales,2026-05-16,2026-05-17,,Oficial,Relevo 4×100 m,4x100mR,Final,3,51.20,,Eléctrico,1,
-15,Ekiden municipal,2026-11-03,,,Oficial,Ekiden (relevo en ruta),ekiden,,2,0.25.30,,,,8.107
-,Control de verano,2026-07-20,,,No oficial,800m,,,,DNS,,,,
+ID de marca,Competición,Fecha de inicio,Fecha de fin,Lugar,Tipo de competición,Prueba,Código de prueba,Ronda,Posta,Marca,Viento,Cronometraje,Puesto,Distancia del tramo (km),Oficial
+12,Control de primavera,2026-04-26,,Estadio Ficticio,Oficial,100m,100m,Serie,,12.31,+1.2,Eléctrico,2,,○
+13,Control de primavera,2026-04-26,,Estadio Ficticio,Oficial,Salto de longitud,LJ,,,5.02,-0.4,,,,○
+14,Juegos Municipales,2026-05-16,2026-05-17,,Oficial,Relevo 4×100 m,4x100mR,Final,3,12.80,,Eléctrico,1,,
+15,Ekiden municipal,2026-11-03,,,Oficial,Ekiden (relevo en ruta),ekiden,,2,0.25.30,,,,8.107,○
+,Control de verano,2026-07-20,,,No oficial,800m,,,,DNS,,,,,
 ```
 
 Un ejemplo de marcas del equipo ([Atleta] y [Relevistas] en lugar de [Posta]; usa los mismos nombres que en [Nombre] del CSV de miembros):
 
 ```csv
 CSV de TaF-RecordsManager,Equipo,(ID del equipo),Nombre del equipo,Club de Atletismo Escolar Ficticio,Exportado el,2026-11-16 09:30
-ID de marca,Competición,Fecha de inicio,Fecha de fin,Lugar,Tipo de competición,Prueba,Código de prueba,Ronda,Atleta,Relevistas,Marca,Viento,Cronometraje,Puesto
-5,Campeonato Comarcal,2026-06-07,,,Oficial,100m,100m,Final,Luis Ficticio,,11.85,+0.8,Eléctrico,3
-6,Campeonato Comarcal,2026-06-07,,,Oficial,Relevo 4×100 m,4x100mR,Final,,Luis Ficticio／Pablo Ficticio／Marcos Ficticio／Javier Ficticio,46.10,,Eléctrico,
+ID de marca,Competición,Fecha de inicio,Fecha de fin,Lugar,Tipo de competición,Prueba,Código de prueba,Ronda,Atleta,Relevistas,Marca,Viento,Cronometraje,Puesto,Oficial
+5,Campeonato Comarcal,2026-06-07,,,Oficial,100m,100m,Final,Luis Ficticio,,11.85,+0.8,Eléctrico,3,○
+6,Campeonato Comarcal,2026-06-07,,,Oficial,Relevo 4×100 m,4x100mR,Final,,Luis Ficticio／Pablo Ficticio／Marcos Ficticio／Javier Ficticio,46.10,,Eléctrico,,○
 ```
 
 Un ejemplo de miembros del equipo (`<nombre del equipo>_miembros.csv`):
@@ -373,13 +378,14 @@ Número de miembro,Nombre,Lectura,Sexo,Año de nacimiento,Mes de nacimiento,Día
 | Posta (tus marcas) | La posta o tramo que corriste en un relevo o ekiden (`3`). Vacía en una prueba individual | Vacía en pruebas individuales |
 | Atleta (equipo) | El nombre del miembro en una prueba individual (igual que [Nombre] del CSV de miembros; si no lees el CSV de miembros a la vez, el nombre que se muestra en la pantalla de miembros) | Vacía en relevos y ekiden |
 | Relevistas (equipo) | Los nombres de los miembros en un relevo o ekiden, desde la primera posta, separados por `／` (también vale una `/` de ancho medio). Un relevo necesita exactamente su número de relevistas. **Los miembros cuyo nombre contiene `/` o `／` no se pueden volver a leer**, así que cámbiales el nombre en la pantalla de miembros | Vacía en pruebas individuales |
-| Marca | Para los tiempos, **separa los campos con puntos**: `segundos.centésimas` en 100m y similares (`12.31`), `minutos.segundos.centésimas` en 800m y similares (`2.21.40`; también `0.59.80` por debajo del minuto), `horas.minutos.segundos` en ruta (`2.06.12`). Qué parte son minutos o segundos depende del número de puntos y de la prueba (puedes omitir las centésimas; **`58.32` en 800m significa 58 minutos 32 segundos**). **Los tiempos manuales solo hasta décimas** (`12.3`). También se lee la forma con dos puntos (`2:21.40`). **Las longitudes, en metros con decimales** (`5.02`; `5.2` es 5m20). Los puntos, como `5120` **Un resultado sin marca es `DNS`, `DNF`, `DSQ` o `NM`** (viento y cronometraje vacíos). | No |
+| Marca | Para los tiempos, **separa los campos con puntos**: `segundos.centésimas` en 100m y similares (`12.31`), `minutos.segundos.centésimas` en 800m y similares (`2.21.40`; también `0.59.80` por debajo del minuto), `horas.minutos.segundos` en ruta (`2.06.12`). Qué parte son minutos o segundos depende del número de puntos y de la prueba (puedes omitir las centésimas; **`58.32` en 800m significa 58 minutos 32 segundos**). **Los tiempos manuales solo hasta décimas** (`12.3`). También se lee la forma con dos puntos (`2:21.40`). **Las longitudes, en metros con decimales** (`5.02`; `5.2` es 5m20). Los puntos, como `5120` **Un resultado sin marca es `DNS`, `DNF`, `DSQ` o `NM`** (viento y cronometraje vacíos). **El tiempo parcial de un relevo (tus marcas) solo en segundos** (`62.35`). | No |
 | Viento | `+1.2` o `-0.4` (también se lee `1.2`). **Solo en pruebas en las que se mide el viento**. Vacío si no se midió | Sí |
 | Cronometraje | `Eléctrico` o `Manual`. **Obligatorio en pruebas con tiempo (salvo en ruta)**, vacío en las demás | No en pruebas con tiempo |
 | Puesto | El puesto como número (`2`). **En un equipo, solo en filas de final**. Vacío en una fila sin marca (`DNS`, etc.) | Sí |
 | Distancia del tramo (km) (tus marcas) | La distancia del tramo de ekiden en km (`8.107`; hasta 3 decimales) | Sí |
+| Oficial | `○` en una marca de una competición oficial con [Oficial] activado, vacío si está desactivado. Vacío (no se lee) en otras competiciones, resultados sin marca y tiempos parciales. Cualquier valor que no sea `○`, `〇`, `o` o `1` hace que la fila no encaje | Sí (no oficial) |
 
-- También se puede leer un CSV sin las columnas [Puesto] y [Distancia del tramo (km)] (exportado antes). En ese caso, el puesto y la distancia de las marcas editadas se mantienen y las marcas añadidas no los tienen
+- También se puede leer un CSV sin las columnas [Puesto], [Distancia del tramo (km)] y [Oficial] (exportado antes). En ese caso, el puesto, la distancia y la marca de oficial de las marcas editadas se mantienen; las marcas añadidas no tienen puesto ni distancia, y la marca de oficial queda como en la app (no oficial si el viento está vacío en una prueba en la que se mide)
 - **No se pueden añadir pruebas por CSV.** Una fila con una prueba desconocida no encaja. Añádela primero en la app ([capítulo 6](#6-pruebas-añadidas)). Los miembros sí se pueden añadir en el CSV de miembros
 - Las filas de la misma competición (mismo nombre y fecha de inicio) deben tener la misma fecha de fin, lugar y tipo (si no, no encajan). Cámbialos todos juntos y la competición se actualiza
 - Una competición que se queda sin marcas no se elimina (elimínala en la lista de competiciones del [capítulo 5](#5-la-lista-de-competiciones))
@@ -617,7 +623,7 @@ Con [Automático], los colores se asignan en el orden en que se crearon o import
 <img src="images/24-team-ranking.png" width="260" alt="Ranking del equipo"> <img src="images/25-ranking-events.png" width="260" alt="Elegir pruebas">
 
 «︙» arriba a la derecha de la pantalla del equipo → [Ranking]. Cualquiera puede abrirlo (no hace falta contraseña). Para cada prueba y sexo se lista **la mejor marca de cada miembro**, de mejor a peor.
-**Solo cuentan las marcas de las competiciones oficiales del equipo** (se excluyen las marcas con viento a favor por encima del límite y las marcas sin dato de viento; el cronometraje manual y el eléctrico van por separado, igual que en el [capítulo 4](#4-mejores-marcas-personales)).
+**Solo cuentan las marcas oficiales del equipo** (se excluyen las marcas con viento a favor por encima del límite y las que tienen [Oficial] desactivado; las marcas sin dato de viento solo cuentan si [Oficial] está activado; el cronometraje manual y el eléctrico van por separado, igual que en el [capítulo 4](#4-mejores-marcas-personales)).
 
 - [Prueba]: tócalo para abrir una pantalla de selección. **[Todas las pruebas] es lo predeterminado**; desmárcalo para elegir **cualquier número** de pruebas (mientras [Todas las pruebas] está marcado, no se pueden elegir otras).
   Desmarca [Pista], [Concursos] o [Pruebas combinadas] arriba para ocultar de la lista las pruebas de ese grupo (las pruebas elegidas siguen elegidas)
@@ -813,8 +819,8 @@ Desde [＋] abajo a la derecha de la lista de equipos → [Importar datos del eq
 **Si los datos del equipo contienen marcas tuyas que no están en tus marcas personales, después de importar aparece «¿Importar tus marcas?».** También muestra de quién son las marcas (nombre, sexo, fecha de nacimiento). Desmarca las marcas que no quieras y toca [Importar N marcas] (al principio están todas marcadas). Si no hay ninguna, no aparece nada.
 
 - **Si ese miembro no eres tú, toca [Este miembro no soy yo]** (consulta «El miembro que eres tú» más abajo)
-- Tus marcas son las marcas del **miembro que eres tú**, más las marcas de relevos y ekiden en las que corrió ese miembro (se añaden a tus marcas personales como tu posta o tramo)
-- No se muestran los resultados sin marca (DNS, etc.). El puesto en una final se incluye
+- Tus marcas son las del **miembro que eres tú**, más las marcas de ekiden en las que corrió ese miembro (se añaden a tus marcas personales como tu tramo). **Las marcas de relevos no aparecen** (tus marcas personales de relevo son tus tiempos parciales, distintos de las marcas de relevo del equipo)
+- No se muestran los resultados sin marca (DNS, etc.). El puesto en una final se incluye También se incluye [Oficial].
 - No se muestran las marcas que ya tienes. Si es la misma marca se decide por **la fecha de la competición, la prueba y la marca** (si los periodos de las competiciones se solapan aunque sea un día y la prueba y la marca son iguales, es la misma marca; los nombres de las competiciones pueden ser distintos)
 - Adónde van: si tus marcas personales tienen una competición **oficial** cuyo periodo se solapa (no las de entrenamiento ni no oficiales, para que las marcas no se caigan de tus mejores marcas personales), van a **esa competición (con tu propio nombre para ella)**. Si no, se añade a tus marcas personales una competición con el nombre y las fechas de la competición del equipo
 - Si tus marcas personales se están editando en un PC ([capítulo 7](#editándose-en-un-pc)), no se importan (vuelve a leer el CSV y luego importa otra vez los datos del equipo para verlo)
@@ -853,7 +859,7 @@ Envía tus marcas al administrador del equipo. El administrador las revisa y las
 - Elige **[Desde] – [Hasta]** (meses) y se listan **por competición** las marcas de las competiciones que empiezan en ese intervalo. Al principio es **la temporada actual** (de abril a este mes)
 - **Solo se listan las marcas que se pueden enviar, y al principio están todas marcadas**. Desmarca las que no quieras enviar. La marca del encabezado de una competición desmarca o marca todas las marcas de esa competición
   - **Las marcas que ya están en el equipo no se listan** (cuando los datos del equipo que recibiste ya tienen la misma marca que la tuya; el número se muestra en «Marcas que no se envían» más abajo)
-  - Solo se envían **las marcas de pruebas individuales en competiciones oficiales** (las marcas del equipo son solo oficiales)
+  - Solo se envían **las marcas de pruebas individuales en competiciones oficiales** (las marcas del equipo son solo oficiales) **Tampoco se envían las marcas con [Oficial] desactivado** (una marca sin viento con [Oficial] activado también es oficial en el equipo).
   - **Las marcas de relevos y ekiden no se envían** (el administrador introduce los relevos y el ekiden del equipo)
   - **Los resultados sin marca (DNS, etc.) no se envían**. De los puestos, **solo el puesto en una final** se envía también
   - **Las marcas de pruebas que el equipo no tiene no se envían**. Las marcas de tu propia prueba se envían como la prueba del equipo si las vinculaste ([capítulo 6](#vincular-pruebas-del-equipo))

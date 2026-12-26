@@ -126,13 +126,18 @@ Jedes Mal, wenn du eine Leistung, einen Wettkampf, eine eigene Disziplin oder de
 Wähle und gib von oben nach unten ein.
 
 1. Wähle den **Wettkampf** (**Pflicht**). Gibt es ihn noch nicht, füge ihn gleich mit [＋] rechts hinzu (Name, Startdatum, Enddatum, Ort, Art). Gibt es noch gar keinen Wettkampf, öffnet auch das Tippen auf das Wettkampffeld den Bildschirm zum Hinzufügen. Den gewählten Wettkampf bearbeitest du mit dem Stift-Knopf
-2. Wähle die **Disziplin**. Bei einer Staffel oder einem Ekiden wählst du auch deine Position oder deinen Abschnitt (die anderen Läufer trägst du nicht ein). **Beim Ekiden steht die Abschnittslänge neben dem Abschnitt** (optional: [km] und [m]; für 8,107 km gibst du `8` und `107` ein)
+2. Wähle die **Disziplin**. Bei einer Staffel oder einem Ekiden wählst du auch deine Position oder deinen Abschnitt (die anderen Läufer trägst du nicht ein). **Beim Ekiden steht die Abschnittslänge neben dem Abschnitt** (optional: [km] und [m]; für 8,107 km gibst du `8` und `107` ein) **Bei einer Staffel gibst du deine eigene [Splitzeit] ein** (siehe unten)
 3. Die **Runde** (Keine, Vorlauf, 2. Runde, 3. Runde, Halbfinale, Finale)
 4. **Ergebnis**: Lass es meist bei [Leistung erzielt]. Wenn du nicht angetreten bist oder keine Leistung zustande kam, wähle DNS (Nicht angetreten), DNF (Aufgegeben), DSQ (Disqualifiziert) oder NM (Ohne gültigen Versuch). Die Felder für Leistung, Wind und Zeitnahme verschwinden, und du kannst so speichern (DNF nur bei Laufdisziplinen, NM nur bei Sprüngen und Würfen). **Ergebnisse ohne Leistung zählen nicht für Bestleistungen**
 5. Der **Platz** (optional). Bei einem Finale heißt das Feld [Platz], sonst [Laufplatz]. Bei einem Ergebnis ohne Leistung erscheint es nicht
 6. Gib die **Leistung** im Feld der jeweiligen Einheit ein (`11` [s] `88` [1/100 s], `6` [m] `12` [cm]). Nutze die Zifferntasten oder die Knöpfe nach oben und unten (Walze) rechts neben einem Feld. Zahlen außerhalb des Bereichs lassen sich nicht eingeben
 7. Wähle bei einer Zeitdisziplin elektronische Zeitnahme oder Handzeit. Bei einer Disziplin mit Windmessung gibst du [＋] / [－] und die Windgeschwindigkeit ein (m/s, in Zehnteln)
-8. [Speichern] oben rechts (auch bei geöffneter Tastatur erreichbar)
+8. **[Offiziell]** (nur bei Leistungen aus offiziellen Wettkämpfen): anfangs an. **In einer Disziplin mit Windmessung ist es aus, solange der Wind leer ist**, und geht an, sobald du den Wind eingibst. Leistungen mit ausgeschaltetem Schalter zählen nicht für Bestleistungen und Team-Bestenliste, und die Liste zeigt „Inoffiziell“. **Ist die Leistung auch ohne Windangabe offiziell, schalte es ein.** Eine Leistung mit zu viel Rückenwind (über +2,0 m/s) ist auch eingeschaltet nicht offiziell
+9. [Speichern] oben rechts (auch bei geöffneter Tastatur erreichbar)
+
+<img src="images/80-record-official.png" width="260" alt="[Offiziell] (aus, weil der Wind leer ist)"> <img src="images/81-record-relay-lap.png" width="260" alt="Splitzeit einer Staffel">
+
+**Splitzeit einer Staffel**: Wählst du eine Staffel, erscheint [Splitzeit] über den Leistungsfeldern, und es gibt nur [s] und [1/100 s]. Gib die Zeit deines Abschnitts **in Sekunden ein, auch über 60 Sekunden** (für 1:02.35 `62` und `35`). Auch die Liste zeigt sie in Sekunden mit „Splitzeit“. Splitzeiten sind immer inoffiziell, und [Offiziell] wird nicht angezeigt (bei den Bestleistungen erscheinen sie nur mit [Inoffizielle einbeziehen])
 
 <img src="images/76-record-ekiden-dnf.png" width="260" alt="Abschnittslänge beim Ekiden, ohne Leistung (DNF) gewählt">
 
@@ -173,8 +178,8 @@ Nutze dies, **um eine weitere Runde derselben Disziplin beim selben Wettkampf ei
 - [Angezeigte Plätze]: wie viele Plätze angezeigt werden (standardmäßig 1)
 - [Inoffizielle einbeziehen] (ein kleiner Knopf, der nach dem Tippen ein Häkchen zeigt): Standardmäßig zählen nur Leistungen aus offiziellen Wettkämpfen. Trainingsleistungen zählen nie
 - Ergebnisse ohne Leistung (DNS usw.) zählen nicht
-- Leistungen mit zu viel Rückenwind (über +2,0 m/s) und Leistungen ohne Windangabe in einer Disziplin mit Windmessung zählen nicht
-  (in der Liste oben sind die 100m mit +2,4 bei den Landesmeisterschaften keine persönliche Bestleistung)
+- Leistungen mit ausgeschaltetem [Offiziell] und Splitzeiten von Staffeln zählen nur mit [Inoffizielle einbeziehen]
+- Leistungen mit zu viel Rückenwind (über +2,0 m/s) zählen nicht (die 100 m mit +2,4 bei den Landesmeisterschaften oben fehlen bei den Bestleistungen; die Liste zeigt sie als „Inoffiziell“). Eine Leistung ohne Windangabe in einer Disziplin mit Windmessung zählt nur, wenn [Offiziell] an ist
 
 ## 5. Die Wettkampfliste
 {: id="5-die-wettkampfliste"}
@@ -320,21 +325,21 @@ Ein Beispiel für deine eigenen Leistungen:
 
 ```csv
 TaF-RecordsManager-CSV,Persönlich,(deine ID),Name,Anna Muster,Exportiert am,2026-11-16 09:30
-Leistungs-ID,Wettkampf,Startdatum,Enddatum,Ort,Wettkampfart,Disziplin,Disziplincode,Runde,Position,Leistung,Wind,Zeitnahme,Platzierung,Abschnittslänge (km)
-12,Frühjahrssportfest,2026-04-26,,Stadion Musterstadt,Offiziell,100m,100m,Vorlauf,,12.31,+1.2,Elektronisch,2,
-13,Frühjahrssportfest,2026-04-26,,Stadion Musterstadt,Offiziell,Weitsprung,LJ,,,5.02,-0.4,,,
-14,Stadtsportfest,2026-05-16,2026-05-17,,Offiziell,4×100 m Staffel,4x100mR,Finale,3,51.20,,Elektronisch,1,
-15,Stadt-Ekiden,2026-11-03,,,Offiziell,Ekiden (Straßenstaffel),ekiden,,2,0.25.30,,,,8.107
-,Sommersportfest,2026-07-20,,,Inoffiziell,800m,,,,DNS,,,,
+Leistungs-ID,Wettkampf,Startdatum,Enddatum,Ort,Wettkampfart,Disziplin,Disziplincode,Runde,Position,Leistung,Wind,Zeitnahme,Platzierung,Abschnittslänge (km),Offiziell
+12,Frühjahrssportfest,2026-04-26,,Stadion Musterstadt,Offiziell,100m,100m,Vorlauf,,12.31,+1.2,Elektronisch,2,,○
+13,Frühjahrssportfest,2026-04-26,,Stadion Musterstadt,Offiziell,Weitsprung,LJ,,,5.02,-0.4,,,,○
+14,Stadtsportfest,2026-05-16,2026-05-17,,Offiziell,4×100 m Staffel,4x100mR,Finale,3,12.80,,Elektronisch,1,,
+15,Stadt-Ekiden,2026-11-03,,,Offiziell,Ekiden (Straßenstaffel),ekiden,,2,0.25.30,,,,8.107,○
+,Sommersportfest,2026-07-20,,,Inoffiziell,800m,,,,DNS,,,,,
 ```
 
 Ein Beispiel für Team-Leistungen ([Athlet] und [Läufer] statt [Position]; verwende dieselben Namen wie unter [Name] in der Mitglieder-CSV):
 
 ```csv
 TaF-RecordsManager-CSV,Team,(Team-ID),Teamname,LG Musterschule,Exportiert am,2026-11-16 09:30
-Leistungs-ID,Wettkampf,Startdatum,Enddatum,Ort,Wettkampfart,Disziplin,Disziplincode,Runde,Athlet,Läufer,Leistung,Wind,Zeitnahme,Platzierung
-5,Kreismeisterschaften,2026-06-07,,,Offiziell,100m,100m,Finale,Max Muster,,11.85,+0.8,Elektronisch,3
-6,Kreismeisterschaften,2026-06-07,,,Offiziell,4×100 m Staffel,4x100mR,Finale,,Max Muster／Paul Muster／Felix Muster／Jonas Muster,46.10,,Elektronisch,
+Leistungs-ID,Wettkampf,Startdatum,Enddatum,Ort,Wettkampfart,Disziplin,Disziplincode,Runde,Athlet,Läufer,Leistung,Wind,Zeitnahme,Platzierung,Offiziell
+5,Kreismeisterschaften,2026-06-07,,,Offiziell,100m,100m,Finale,Max Muster,,11.85,+0.8,Elektronisch,3,○
+6,Kreismeisterschaften,2026-06-07,,,Offiziell,4×100 m Staffel,4x100mR,Finale,,Max Muster／Paul Muster／Felix Muster／Jonas Muster,46.10,,Elektronisch,,○
 ```
 
 Ein Beispiel für Team-Mitglieder (`<Teamname>_mitglieder.csv`):
@@ -373,13 +378,14 @@ Mitgliedsnummer,Name,Lesung,Geschlecht,Geburtsjahr,Geburtsmonat,Geburtstag,Statu
 | Position (eigene Leistungen) | Die Position oder der Abschnitt, den du in einer Staffel oder einem Ekiden gelaufen bist (`3`). Leer bei einer Einzeldisziplin | Leer bei Einzeldisziplinen |
 | Athlet (Team) | Der Name des Mitglieds bei einer Einzeldisziplin (wie [Name] in der Mitglieder-CSV; liest du die Mitglieder-CSV nicht mit, der auf dem Mitgliederbildschirm gezeigte Name) | Leer bei Staffeln und Ekiden |
 | Läufer (Team) | Die Namen der Mitglieder bei einer Staffel oder einem Ekiden, ab der ersten Position, getrennt durch `／` (ein halbbreites `/` geht auch). Eine Staffel braucht genau ihre Anzahl an Läufern. **Mitglieder, deren Namen `/` oder `／` enthalten, können nicht wieder eingelesen werden**; benenne sie also auf dem Mitgliederbildschirm um | Leer bei Einzeldisziplinen |
-| Leistung | Bei Zeiten **trennst du die Felder mit Punkten**: `Sekunden.Hundertstel` bei 100m und Ähnlichem (`12.31`), `Minuten.Sekunden.Hundertstel` bei 800m und Ähnlichem (`2.21.40`; auch `0.59.80` unter einer Minute), `Stunden.Minuten.Sekunden` auf der Straße (`2.06.12`). Welcher Teil Minuten oder Sekunden sind, hängt von der Anzahl der Punkte und der Disziplin ab (Hundertstel darfst du weglassen; **`58.32` bei 800m bedeutet 58 Minuten 32 Sekunden**). **Handzeiten nur auf Zehntel** (`12.3`). Die Form mit Doppelpunkt (`2:21.40`) wird auch gelesen. **Weiten in Metern mit Nachkommastellen** (`5.02`; `5.2` ist 5m20). Punkte als `5120` **Ein Ergebnis ohne Leistung ist `DNS`, `DNF`, `DSQ` oder `NM`** (Wind und Zeitnahme leer). | Nein |
+| Leistung | Bei Zeiten **trennst du die Felder mit Punkten**: `Sekunden.Hundertstel` bei 100m und Ähnlichem (`12.31`), `Minuten.Sekunden.Hundertstel` bei 800m und Ähnlichem (`2.21.40`; auch `0.59.80` unter einer Minute), `Stunden.Minuten.Sekunden` auf der Straße (`2.06.12`). Welcher Teil Minuten oder Sekunden sind, hängt von der Anzahl der Punkte und der Disziplin ab (Hundertstel darfst du weglassen; **`58.32` bei 800m bedeutet 58 Minuten 32 Sekunden**). **Handzeiten nur auf Zehntel** (`12.3`). Die Form mit Doppelpunkt (`2:21.40`) wird auch gelesen. **Weiten in Metern mit Nachkommastellen** (`5.02`; `5.2` ist 5m20). Punkte als `5120` **Ein Ergebnis ohne Leistung ist `DNS`, `DNF`, `DSQ` oder `NM`** (Wind und Zeitnahme leer). **Eine Splitzeit einer Staffel (deine Leistungen) nur in Sekunden** (`62.35`). | Nein |
 | Wind | `+1.2` oder `-0.4` (`1.2` wird auch gelesen). **Nur bei Disziplinen mit Windmessung**. Leer, wenn nicht gemessen | Ja |
 | Zeitnahme | `Elektronisch` oder `Handzeit`. **Pflicht bei Zeitdisziplinen (außer Straße)**, sonst leer | Nicht bei Zeitdisziplinen |
 | Platzierung | Der Platz als Zahl (`2`). **Beim Team nur in Finalzeilen**. Leer in einer Zeile ohne Leistung (`DNS` usw.) | Ja |
 | Abschnittslänge (km) (deine Leistungen) | Die Länge des Ekiden-Abschnitts in km (`8.107`; bis 3 Nachkommastellen) | Ja |
+| Offiziell | `○` bei einer Leistung aus einem offiziellen Wettkampf mit eingeschaltetem [Offiziell], leer wenn aus. Bei anderen Wettkämpfen, Ergebnissen ohne Leistung und Splitzeiten leer (wird nicht gelesen). Alles außer `○`, `〇`, `o` oder `1` passt nicht | Ja (inoffiziell) |
 
-- Eine CSV ohne die Spalten [Platzierung] und [Abschnittslänge (km)] (früher exportiert) kann ebenfalls gelesen werden. Dann bleiben Platz und Strecke bearbeiteter Leistungen erhalten, und neue Leistungen bekommen keine
+- Eine CSV ohne die Spalten [Platzierung], [Abschnittslänge (km)] und [Offiziell] (früher exportiert) kann ebenfalls gelesen werden. Dann bleiben Platz, Strecke und Offiziell bearbeiteter Leistungen erhalten; neue Leistungen bekommen keinen Platz und keine Strecke, und Offiziell wird wie in der App gesetzt (inoffiziell, wenn in einer Disziplin mit Windmessung der Wind leer ist)
 - **Per CSV können keine Disziplinen hinzugefügt werden.** Eine Zeile mit unbekannter Disziplin passt nicht. Füge sie zuerst in der App hinzu ([Kapitel 6](#6-eigene-disziplinen)). Mitglieder können in der Mitglieder-CSV hinzugefügt werden
 - Zeilen desselben Wettkampfs (gleicher Name und Startdatum) müssen dasselbe Enddatum, denselben Ort und dieselbe Art haben (sonst passen sie nicht). Ändere sie alle zusammen, dann wird der Wettkampf aktualisiert
 - Ein Wettkampf ohne verbleibende Leistungen wird nicht gelöscht (lösche ihn in der Wettkampfliste in [Kapitel 5](#5-die-wettkampfliste))
@@ -617,7 +623,7 @@ Mit [Automatisch] werden die Farben in der Reihenfolge vergeben, in der die Team
 <img src="images/24-team-ranking.png" width="260" alt="Bestenliste des Teams"> <img src="images/25-ranking-events.png" width="260" alt="Disziplinen wählen">
 
 „︙“ oben rechts auf dem Teambildschirm → [Bestenliste]. Jeder kann sie öffnen (kein Passwort nötig). Für jede Disziplin und jedes Geschlecht wird **die beste Leistung jedes Mitglieds** aufgeführt, die beste zuerst.
-**Nur Leistungen aus den offiziellen Wettkämpfen des Teams** zählen (Leistungen mit zu viel Rückenwind und ohne Windangabe sind ausgeschlossen; Hand- und elektronische Zeitnahme sind getrennt — wie in [Kapitel 4](#4-persönliche-bestleistungen)).
+**Nur offizielle Leistungen des Teams** zählen (Leistungen mit zu viel Rückenwind und mit ausgeschaltetem [Offiziell] fehlen; Leistungen ohne Windangabe zählen nur, wenn [Offiziell] an ist; Hand- und elektronische Zeitnahme getrennt — wie in [Kapitel 4](#4-persönliche-bestleistungen)).
 
 - [Disziplin]: Tippe darauf, um einen Auswahlbildschirm zu öffnen. **[Alle Disziplinen] ist voreingestellt**; entferne das Häkchen, um **beliebig viele** Disziplinen zu wählen (solange [Alle Disziplinen] angehakt ist, lassen sich keine anderen wählen).
   Entferne oben das Häkchen bei [Lauf], [Technik] oder [Mehrkampf], um Disziplinen dieser Gruppe in der Liste auszublenden (gewählte Disziplinen bleiben gewählt)
@@ -813,8 +819,8 @@ Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (a
 **Enthalten die Team-Daten Leistungen von dir, die nicht in deinen persönlichen Leistungen sind, erscheint nach dem Import „Deine Leistungen importieren?“.** Es zeigt auch, wessen Leistungen es sind (Name, Geschlecht, Geburtsdatum). Entferne das Häkchen bei Leistungen, die du nicht willst, und tippe auf [N Leistungen importieren] (zu Beginn sind alle angehakt). Gibt es keine, erscheint nichts.
 
 - **Ist dieses Mitglied nicht du, tippe auf [Dieses Mitglied bin nicht ich]** (siehe unten „Das Mitglied, das du bist“)
-- Deine Leistungen sind die Leistungen **des Mitglieds, das du bist**, sowie Staffel- und Ekiden-Leistungen, bei denen dieses Mitglied gelaufen ist (als deine Position oder dein Abschnitt zu deinen persönlichen Leistungen hinzugefügt)
-- Ergebnisse ohne Leistung (DNS usw.) werden nicht gezeigt. Der Platz in einem Finale wird mit übernommen
+- Deine Leistungen sind die Leistungen **des Mitglieds, das du bist**, und die Ekiden-Leistungen, bei denen dieses Mitglied gelaufen ist (in deinen persönlichen Leistungen als dein Abschnitt). **Staffel-Leistungen werden nicht gezeigt** (deine persönlichen Staffel-Leistungen sind deine Splitzeiten und unterscheiden sich von den Staffel-Leistungen des Teams)
+- Ergebnisse ohne Leistung (DNS usw.) werden nicht gezeigt. Der Platz in einem Finale wird mit übernommen [Offiziell] wird auch übernommen.
 - Leistungen, die du schon hast, werden nicht gezeigt. Ob es dieselbe Leistung ist, wird über **Wettkampfdatum, Disziplin und Leistung** entschieden (überschneiden sich die Wettkampfzeiträume auch nur um einen Tag und sind Disziplin und Leistung gleich, ist es dieselbe Leistung; die Wettkampfnamen dürfen sich unterscheiden)
 - Wohin sie kommen: Haben deine persönlichen Leistungen einen **offiziellen** Wettkampf mit sich überschneidendem Zeitraum (nicht Training oder inoffizielle, damit die Leistungen nicht aus deinen persönlichen Bestleistungen fallen), kommen sie in **diesen Wettkampf (mit deinem eigenen Namen dafür)**. Sonst wird deinen persönlichen Leistungen ein Wettkampf mit Namen und Daten des Team-Wettkampfs hinzugefügt
 - Werden deine persönlichen Leistungen gerade am PC bearbeitet ([Kapitel 7](#wird-am-pc-bearbeitet)), werden sie nicht importiert (lies die CSV wieder ein und importiere dann die Team-Daten erneut, um es zu sehen)
@@ -853,7 +859,7 @@ Sendet deine Leistungen an den Team-Admin. Der Admin prüft sie und fügt sie de
 - Wähle **[Von] – [Bis]** (Monate), und die Leistungen der Wettkämpfe, die in diesem Zeitraum beginnen, werden **nach Wettkampf** aufgeführt. Zu Beginn ist es **die aktuelle Saison** (April bis zu diesem Monat)
 - **Nur sendbare Leistungen werden aufgeführt, und zu Beginn sind alle angehakt**. Entferne das Häkchen bei Leistungen, die du nicht senden willst. Das Häkchen in einer Wettkampfüberschrift hakt alle Leistungen dieses Wettkampfs ab oder an
   - **Leistungen, die schon im Team sind, werden nicht aufgeführt** (wenn die erhaltenen Team-Daten schon dieselbe Leistung wie deine haben; die Anzahl steht unten unter „Nicht gesendete Leistungen“)
-  - Gesendet werden nur **Leistungen in Einzeldisziplinen bei offiziellen Wettkämpfen** (Team-Leistungen sind nur offiziell)
+  - Gesendet werden nur **Leistungen in Einzeldisziplinen bei offiziellen Wettkämpfen** (Team-Leistungen sind nur offiziell) **Leistungen mit ausgeschaltetem [Offiziell] werden auch nicht gesendet** (eine Leistung ohne Wind mit eingeschaltetem [Offiziell] ist auch im Team offiziell).
   - **Staffel- und Ekiden-Leistungen werden nicht gesendet** (Staffeln und Ekiden des Teams trägt der Admin ein)
   - **Ergebnisse ohne Leistung (DNS usw.) werden nicht gesendet**. Von den Platzierungen wird **nur der Platz im Finale** mitgesendet
   - **Leistungen in Disziplinen, die das Team nicht hat, werden nicht gesendet**. Leistungen in deiner eigenen Disziplin werden als Team-Disziplin gesendet, wenn du sie verknüpft hast ([Kapitel 6](#team-disziplinen-verknüpfen))

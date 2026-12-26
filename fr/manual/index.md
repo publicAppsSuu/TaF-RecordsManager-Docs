@@ -126,13 +126,18 @@ Chaque fois que vous ajoutez, modifiez ou supprimez une performance, une compét
 Choisissez et saisissez de haut en bas.
 
 1. Choisissez la **compétition** (**obligatoire**). Si elle n’existe pas, ajoutez-la sur place avec [＋] à droite (nom, date de début, date de fin, lieu, type). S’il n’y a encore aucune compétition, toucher le champ de la compétition ouvre aussi l’écran d’ajout. Modifiez la compétition choisie avec le bouton crayon
-2. Choisissez l’**épreuve**. Pour un relais ou un ekiden, choisissez aussi votre position ou votre tronçon (vous ne saisissez pas les autres relayeurs). **Pour un ekiden, la distance du tronçon se place à côté du tronçon** (facultatif : [km] et [m] ; pour 8,107 km, saisissez `8` et `107`)
+2. Choisissez l’**épreuve**. Pour un relais ou un ekiden, choisissez aussi votre position ou votre tronçon (vous ne saisissez pas les autres relayeurs). **Pour un ekiden, la distance du tronçon se place à côté du tronçon** (facultatif : [km] et [m] ; pour 8,107 km, saisissez `8` et `107`) **Pour un relais, saisissez votre [Temps intermédiaire]** (ci-dessous)
 3. Le **tour** (Aucun, Série, 2e tour, 3e tour, Demi-finale, Finale)
 4. **Résultat** : laissez généralement [Performance réalisée]. Si vous n’avez pas pris le départ ou qu’aucune performance n’a été obtenue, choisissez DNS (Non partant), DNF (Abandon), DSQ (Disqualifié) ou NM (Aucune marque). Les champs de performance, de vent et de chronométrage disparaissent et vous pouvez enregistrer tel quel (DNF seulement pour les courses, NM seulement pour les sauts et les lancers). **Les résultats sans performance ne comptent pas pour les records personnels**
 5. La **place** (facultatif). C’est [Classement] quand le tour est une finale, et [Place dans la série] sinon. Il n’apparaît pas pour un résultat sans performance
 6. Saisissez la **performance** dans le champ de chaque unité (`11` [s] `88` [1/100 s], `6` [m] `12` [cm]). Utilisez les touches numériques ou les boutons haut et bas (molette) à droite d’un champ. Les nombres hors limites ne peuvent pas être saisis
 7. Pour une épreuve chronométrée, choisissez le chronométrage électrique ou manuel. Pour une épreuve où le vent est mesuré, saisissez [＋] / [－] et la vitesse du vent (m/s, au dixième)
-8. [Enregistrer] en haut à droite (accessible même clavier ouvert)
+8. **[Officielle]** (seulement pour les performances des compétitions officielles) : activé au départ. **Dans une épreuve où le vent est mesuré, il est désactivé tant que le vent est vide**, et s’active quand vous saisissez le vent. Les performances avec l’interrupteur désactivé ne comptent ni pour les records personnels ni pour le classement de l’équipe, et la liste affiche « Non officielle ». **Si la performance est officielle même sans mesure de vent, activez-le.** Une performance avec un vent favorable trop fort (plus de +2,0 m/s) n’est pas officielle même activé
+9. [Enregistrer] en haut à droite (accessible même clavier ouvert)
+
+<img src="images/80-record-official.png" width="260" alt="[Officielle] (désactivé car le vent est vide)"> <img src="images/81-record-relay-lap.png" width="260" alt="Temps intermédiaire d’un relais">
+
+**Temps intermédiaire d’un relais** : quand vous choisissez un relais, [Temps intermédiaire] apparaît au-dessus des champs de performance, et il n’y a que [s] et [1/100 s]. Saisissez le temps de votre tronçon **en secondes, même au-delà de 60 secondes** (pour 1:02.35, `62` et `35`). La liste l’affiche aussi en secondes avec « Temps intermédiaire ». Les temps intermédiaires sont toujours non officiels et [Officielle] n’est pas affiché (ils apparaissent dans les records personnels seulement avec [Inclure les non officielles])
 
 <img src="images/76-record-ekiden-dnf.png" width="260" alt="Distance du tronçon d’un ekiden, avec sans performance (DNF) choisi">
 
@@ -173,8 +178,8 @@ Ouvrez-les depuis « ︙ » en haut à droite de la liste des performances → [
 - [Rangs affichés] : le nombre de rangs à afficher (1 par défaut)
 - [Inclure les non officielles] (un petit bouton qui affiche une coche quand on le touche) : par défaut, seules les performances des compétitions officielles comptent. Les performances d’entraînement ne comptent jamais
 - Les résultats sans performance (DNS, etc.) ne comptent pas
-- Les performances avec un vent favorable trop fort (plus de +2,0 m/s) et les performances sans mesure de vent dans une épreuve où le vent est mesuré ne comptent pas
-  (dans la liste ci-dessus, le 100m à +2,4 aux championnats départementaux n’est pas un record personnel)
+- Les performances avec [Officielle] désactivé et les temps intermédiaires de relais ne comptent qu’avec [Inclure les non officielles]
+- Les performances avec un vent favorable trop fort (plus de +2,0 m/s) ne comptent pas (le 100 m à +2,4 aux championnats départementaux de la liste ci-dessus ne figure pas dans les records personnels ; la liste l’affiche « Non officielle »). Une performance sans mesure de vent dans une épreuve où le vent est mesuré ne compte que si [Officielle] est activé
 
 ## 5. La liste des compétitions
 {: id="5-la-liste-des-compétitions"}
@@ -320,21 +325,21 @@ Un exemple de vos propres performances :
 
 ```csv
 CSV de TaF-RecordsManager,Personnel,(votre ID),Nom,Claire Fictive,Exporté le,2026-11-16 09:30
-ID de performance,Compétition,Date de début,Date de fin,Lieu,Type de compétition,Épreuve,Code de l’épreuve,Tour,Position,Performance,Vent,Chronométrage,Classement,Distance du tronçon (km)
-12,Meeting de printemps,2026-04-26,,Stade de Villefictive,Officielle,100m,100m,Série,,12.31,+1.2,Électrique,2,
-13,Meeting de printemps,2026-04-26,,Stade de Villefictive,Officielle,Saut en longueur,LJ,,,5.02,-0.4,,,
-14,Jeux municipaux,2026-05-16,2026-05-17,,Officielle,Relais 4×100 m,4x100mR,Finale,3,51.20,,Électrique,1,
-15,Ekiden municipal,2026-11-03,,,Officielle,Ekiden (relais sur route),ekiden,,2,0.25.30,,,,8.107
-,Meeting d’été,2026-07-20,,,Non officielle,800m,,,,DNS,,,,
+ID de performance,Compétition,Date de début,Date de fin,Lieu,Type de compétition,Épreuve,Code de l’épreuve,Tour,Position,Performance,Vent,Chronométrage,Classement,Distance du tronçon (km),Officiel
+12,Meeting de printemps,2026-04-26,,Stade de Villefictive,Officielle,100m,100m,Série,,12.31,+1.2,Électrique,2,,○
+13,Meeting de printemps,2026-04-26,,Stade de Villefictive,Officielle,Saut en longueur,LJ,,,5.02,-0.4,,,,○
+14,Jeux municipaux,2026-05-16,2026-05-17,,Officielle,Relais 4×100 m,4x100mR,Finale,3,12.80,,Électrique,1,,
+15,Ekiden municipal,2026-11-03,,,Officielle,Ekiden (relais sur route),ekiden,,2,0.25.30,,,,8.107,○
+,Meeting d’été,2026-07-20,,,Non officielle,800m,,,,DNS,,,,,
 ```
 
 Un exemple de performances d’équipe ([Athlète] et [Relayeurs] au lieu de [Position] ; utilisez les mêmes noms que dans [Nom] du CSV des membres) :
 
 ```csv
 CSV de TaF-RecordsManager,Équipe,(ID de l’équipe),Nom de l’équipe,Club d’athlétisme du collège fictif,Exporté le,2026-11-16 09:30
-ID de performance,Compétition,Date de début,Date de fin,Lieu,Type de compétition,Épreuve,Code de l’épreuve,Tour,Athlète,Relayeurs,Performance,Vent,Chronométrage,Classement
-5,Championnats régionaux,2026-06-07,,,Officielle,100m,100m,Finale,Louis Fictif,,11.85,+0.8,Électrique,3
-6,Championnats régionaux,2026-06-07,,,Officielle,Relais 4×100 m,4x100mR,Finale,,Louis Fictif／Paul Fictif／Hugo Fictif／Jules Fictif,46.10,,Électrique,
+ID de performance,Compétition,Date de début,Date de fin,Lieu,Type de compétition,Épreuve,Code de l’épreuve,Tour,Athlète,Relayeurs,Performance,Vent,Chronométrage,Classement,Officiel
+5,Championnats régionaux,2026-06-07,,,Officielle,100m,100m,Finale,Louis Fictif,,11.85,+0.8,Électrique,3,○
+6,Championnats régionaux,2026-06-07,,,Officielle,Relais 4×100 m,4x100mR,Finale,,Louis Fictif／Paul Fictif／Hugo Fictif／Jules Fictif,46.10,,Électrique,,○
 ```
 
 Un exemple de membres de l’équipe (`<nom de l’équipe>_membres.csv`) :
@@ -373,13 +378,14 @@ Numéro de membre,Nom,Lecture,Sexe,Année de naissance,Mois de naissance,Jour de
 | Position (vos performances) | La position ou le tronçon que vous avez couru dans un relais ou un ekiden (`3`). Vide pour une épreuve individuelle | Vide pour les épreuves individuelles |
 | Athlète (équipe) | Le nom du membre pour une épreuve individuelle (le même que [Nom] du CSV des membres ; si vous ne lisez pas le CSV des membres en même temps, le nom affiché sur l’écran des membres) | Vide pour les relais et l’ekiden |
 | Relayeurs (équipe) | Les noms des membres pour un relais ou un ekiden, à partir du premier relayeur, séparés par `／` (un `/` demi-chasse convient aussi). Un relais exige exactement son nombre de relayeurs. **Les membres dont le nom contient `/` ou `／` ne peuvent pas être relus** : renommez-les sur l’écran des membres | Vide pour les épreuves individuelles |
-| Performance | Pour les temps, **séparez les champs par des points** : `secondes.centièmes` pour le 100m et similaires (`12.31`), `minutes.secondes.centièmes` pour le 800m et similaires (`2.21.40` ; aussi `0.59.80` sous la minute), `heures.minutes.secondes` sur route (`2.06.12`). Quelle partie correspond aux minutes ou aux secondes dépend du nombre de points et de l’épreuve (vous pouvez omettre les centièmes ; **`58.32` au 800m signifie 58 minutes 32 secondes**). **Les temps manuels au dixième seulement** (`12.3`). La forme avec deux-points (`2:21.40`) est aussi lue. **Les longueurs en mètres avec décimales** (`5.02` ; `5.2` vaut 5m20). Les points sous la forme `5120` **Un résultat sans performance s’écrit `DNS`, `DNF`, `DSQ` ou `NM`** (vent et chronométrage vides). | Non |
+| Performance | Pour les temps, **séparez les champs par des points** : `secondes.centièmes` pour le 100m et similaires (`12.31`), `minutes.secondes.centièmes` pour le 800m et similaires (`2.21.40` ; aussi `0.59.80` sous la minute), `heures.minutes.secondes` sur route (`2.06.12`). Quelle partie correspond aux minutes ou aux secondes dépend du nombre de points et de l’épreuve (vous pouvez omettre les centièmes ; **`58.32` au 800m signifie 58 minutes 32 secondes**). **Les temps manuels au dixième seulement** (`12.3`). La forme avec deux-points (`2:21.40`) est aussi lue. **Les longueurs en mètres avec décimales** (`5.02` ; `5.2` vaut 5m20). Les points sous la forme `5120` **Un résultat sans performance s’écrit `DNS`, `DNF`, `DSQ` ou `NM`** (vent et chronométrage vides). **Le temps intermédiaire d’un relais (vos performances) seulement en secondes** (`62.35`). | Non |
 | Vent | `+1.2` ou `-0.4` (`1.2` est aussi lu). **Uniquement pour les épreuves où le vent est mesuré**. Vide s’il n’a pas été mesuré | Oui |
 | Chronométrage | `Électrique` ou `Manuel`. **Obligatoire pour les épreuves chronométrées (sauf sur route)**, vide sinon | Non pour les épreuves chronométrées |
 | Classement | La place en nombre (`2`). **Pour une équipe, seulement sur les lignes de finale**. Vide sur une ligne sans performance (`DNS`, etc.) | Oui |
 | Distance du tronçon (km) (vos performances) | La distance du tronçon d’ekiden en km (`8.107` ; jusqu’à 3 décimales) | Oui |
+| Officiel | `○` pour une performance d’une compétition officielle avec [Officielle] activé, vide s’il est désactivé. Vide (non lu) pour les autres compétitions, les résultats sans performance et les temps intermédiaires. Toute autre valeur que `○`, `〇`, `o` ou `1` rend la ligne non conforme | Oui (non officielle) |
 
-- Un CSV sans les colonnes [Classement] et [Distance du tronçon (km)] (exporté auparavant) peut aussi être lu. La place et la distance des performances modifiées restent alors inchangées, et les performances ajoutées n’en ont pas
+- Un CSV sans les colonnes [Classement], [Distance du tronçon (km)] et [Officiel] (exporté auparavant) peut aussi être lu. La place, la distance et la marque officielle des performances modifiées restent alors inchangées ; les performances ajoutées n’ont ni place ni distance, et la marque officielle est définie comme dans l’app (non officielle si le vent est vide dans une épreuve où il est mesuré)
 - **On ne peut pas ajouter d’épreuves par CSV.** Une ligne avec une épreuve inconnue ne convient pas. Ajoutez-la d’abord dans l’application ([chapitre 6](#6-épreuves-ajoutées)). Les membres peuvent être ajoutés dans le CSV des membres
 - Les lignes d’une même compétition (même nom et même date de début) doivent avoir la même date de fin, le même lieu et le même type (sinon elles ne conviennent pas). Changez-les toutes ensemble et la compétition est mise à jour
 - Une compétition restée sans performance n’est pas supprimée (supprimez-la dans la liste des compétitions du [chapitre 5](#5-la-liste-des-compétitions))
@@ -617,7 +623,7 @@ Avec [Automatique], les couleurs sont attribuées dans l’ordre de création ou
 <img src="images/24-team-ranking.png" width="260" alt="Classement de l’équipe"> <img src="images/25-ranking-events.png" width="260" alt="Choisir des épreuves">
 
 « ︙ » en haut à droite de l’écran de l’équipe → [Classement]. Tout le monde peut l’ouvrir (aucun mot de passe nécessaire). Pour chaque épreuve et chaque sexe, **la meilleure performance de chaque membre** est listée, de la meilleure à la moins bonne.
-**Seules les performances des compétitions officielles de l’équipe** comptent (les performances avec un vent favorable trop fort ou sans mesure de vent sont exclues ; le chronométrage manuel et l’électrique sont séparés — comme au [chapitre 4](#4-records-personnels)).
+**Seules les performances officielles de l’équipe** comptent (les performances avec un vent favorable trop fort et celles avec [Officielle] désactivé sont exclues ; celles sans mesure de vent ne comptent que si [Officielle] est activé ; chronométrage manuel et électrique séparés — comme au [chapitre 4](#4-records-personnels)).
 
 - [Épreuve] : touchez pour ouvrir un écran de sélection. **[Toutes les épreuves] est le réglage par défaut** ; décochez-le pour choisir **autant d’épreuves que voulu** (tant que [Toutes les épreuves] est coché, on ne peut pas en choisir d’autres).
   Décochez [Courses], [Concours] ou [Épreuves combinées] en haut pour masquer les épreuves de ce groupe dans la liste (les épreuves choisies le restent)
@@ -813,8 +819,8 @@ Depuis [＋] en bas à droite de la liste des équipes → [Importer les donnée
 **Si les données de l’équipe contiennent des performances à vous absentes de vos performances personnelles, « Importer vos performances ? » apparaît après l’importation.** On y voit aussi à qui sont les performances (nom, sexe, date de naissance). Décochez les performances que vous ne voulez pas et touchez [Importer N performances] (toutes sont cochées au départ). S’il n’y en a aucune, rien n’apparaît.
 
 - **Si ce membre n’est pas vous, touchez [Ce membre n’est pas moi]** (voir « Le membre qui est vous » ci-dessous)
-- Vos performances sont celles **du membre qui est vous**, plus les performances de relais et d’ekiden auxquelles ce membre a participé (ajoutées à vos performances personnelles comme votre position ou tronçon)
-- Les résultats sans performance (DNS, etc.) ne sont pas affichés. Le classement en finale est repris
+- Vos performances sont celles du **membre qui est vous**, plus les performances d’ekiden auxquelles ce membre a participé (ajoutées à vos performances personnelles comme votre tronçon). **Les performances de relais ne sont pas affichées** (vos performances personnelles de relais sont vos temps intermédiaires, différents des performances de relais de l’équipe)
+- Les résultats sans performance (DNS, etc.) ne sont pas affichés. Le classement en finale est repris [Officielle] est repris aussi.
 - Les performances que vous avez déjà ne sont pas affichées. Il s’agit de la même performance d’après **la date de la compétition, l’épreuve et la performance** (si les périodes des compétitions se chevauchent même d’un jour et que l’épreuve et la performance sont identiques, c’est la même performance ; les noms des compétitions peuvent différer)
 - Où elles vont : si vos performances personnelles comptent une compétition **officielle** dont la période se chevauche (pas d’entraînement ni non officielle, pour que les performances ne sortent pas de vos records personnels), elles vont dans **cette compétition (avec le nom que vous lui avez donné)**. Sinon, une compétition est ajoutée à vos performances personnelles avec le nom et les dates de la compétition de l’équipe
 - Si vos performances personnelles sont en cours de modification sur un PC ([chapitre 7](#en-cours-de-modification-sur-un-pc)), elles ne sont pas importées (relisez le CSV, puis importez à nouveau les données de l’équipe pour le voir)
@@ -853,7 +859,7 @@ Envoie vos performances à l’administrateur de l’équipe. L’administrateur
 - Choisissez **[Du] – [Au]** (mois) et les performances des compétitions commençant dans cet intervalle sont listées **par compétition**. Au départ, c’est **la saison en cours** (d’avril à ce mois-ci)
 - **Seules les performances envoyables sont listées, et toutes sont cochées au départ**. Décochez celles que vous ne voulez pas envoyer. La coche de l’en-tête d’une compétition décoche ou coche toutes les performances de cette compétition
   - **Les performances déjà dans l’équipe ne sont pas listées** (quand les données d’équipe reçues contiennent déjà la même performance que la vôtre ; leur nombre s’affiche dans « Performances non envoyées » ci-dessous)
-  - Seules **les performances d’épreuves individuelles en compétition officielle** sont envoyées (les performances de l’équipe sont uniquement officielles)
+  - Seules **les performances d’épreuves individuelles en compétition officielle** sont envoyées (les performances de l’équipe sont uniquement officielles) **Les performances avec [Officielle] désactivé ne sont pas envoyées non plus** (une performance sans vent avec [Officielle] activé est officielle aussi dans l’équipe).
   - **Les performances de relais et d’ekiden ne sont pas envoyées** (l’administrateur saisit les relais et l’ekiden de l’équipe)
   - **Les résultats sans performance (DNS, etc.) ne sont pas envoyés**. Parmi les places, **seul le classement en finale** est envoyé avec
   - **Les performances d’épreuves que l’équipe n’a pas ne sont pas envoyées**. Les performances de votre propre épreuve sont envoyées comme l’épreuve de l’équipe si vous les avez liées ([chapitre 6](#lier-des-épreuves-de-léquipe))
