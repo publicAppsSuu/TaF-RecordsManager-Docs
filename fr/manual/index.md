@@ -188,8 +188,9 @@ Ouvrez-la depuis « ︙ » en haut à droite de la liste des performances → [C
   - Pour une compétition d’un jour, laissez la date de fin telle quelle. Ne changez [Date de fin] que pour les compétitions de deux jours ou plus
   - Le type est Officielle, Non officielle ou Entraînement (une compétition officielle est Officielle)
   - **Touchez le champ du lieu pour voir en suggestions les lieux que vous avez déjà saisis** (d’abord les lieux des compétitions les plus récentes ; la saisie les réduit aux lieux contenant ce que vous tapez). Touchez-en un pour le remplir. Si le lieu n’est pas dans la liste, tapez-le simplement. Sur l’écran de l’équipe, ce sont les lieux des compétitions de cette équipe qui sont proposés
+  - **Le champ du nom de la compétition suggère aussi les noms déjà saisis** (même utilisation que le lieu). Pratique pour saisir une compétition annuelle sous le même nom
 
-<img src="images/68-competition-place.png" width="260" alt="Suggestions de lieu">
+<img src="images/68-competition-place.png" width="260" alt="Suggestions de lieu"> <img src="images/77-competition-name.png" width="260" alt="Suggestions de nom de compétition">
 
 - **Appuyez longuement sur une ligne et choisissez [Copier et ajouter] pour ajouter une nouvelle compétition copiée** (comme pour l’appui long sur une performance). Utilisez-le pour copier la compétition de la saison précédente et ne changer que les dates.
   Un écran « Copier et ajouter » s’ouvre avec le nom, la date de début, la date de fin, le lieu et le type remplis ; changez les dates (et le nom) et touchez [Ajouter]. La compétition d’origine ne change pas. [Modifier] dans le menu de l’appui long fait la même chose que toucher la ligne
@@ -527,7 +528,7 @@ Ouvrez-la avec [Équipes] dans la barre du bas. Les équipes de l’appareil son
 - Le cercle à gauche d’une ligne est la **couleur du thème** de l’équipe (voir « Couleur du thème » ci-dessous)
 - **Les équipes dont vous êtes administrateur portent la mention « Administrateur »** ([chapitre 11 « Choisir les administrateurs »](#choisir-les-administrateurs)). Si vous avez été choisi comme administrateur mais êtes en Free, il est indiqué en grisé que Standard est nécessaire
 - « Nom enregistré » sous la ligne est **votre nom dans cette équipe** ([chapitre 12 « Nom enregistré »](#nom-enregistré)). Si vous n’en avez pas défini, c’est le nom de votre profil
-- Le menu (︙) à droite d’une ligne ne contient que [Envoyer mes performances] et [Importer les données d’équipe], souvent utilisés par les membres (ils sont aussi dans les réglages de l’équipe). L’importation depuis ici **n’accepte que les données de cette équipe** (un fichier d’une autre équipe affiche « Import impossible »). **Si vous n’êtes pas encore inscrit dans cette équipe, [Demande d’adhésion] remplace [Envoyer mes performances]** ([chapitre 12 « Demande d’adhésion »](#demande-dadhésion)).
+- Le menu (︙) à droite d’une ligne ne contient que [Envoyer mes performances] et [Importer les données d’équipe], souvent utilisés par les membres (ils sont aussi dans [Envoyer et recevoir des performances]). L’importation depuis ici **n’accepte que les données de cette équipe** (un fichier d’une autre équipe affiche « Import impossible »). **Si vous n’êtes pas encore inscrit dans cette équipe, [Demande d’adhésion] remplace [Envoyer mes performances]** ([chapitre 12 « Demande d’adhésion »](#demande-dadhésion)).
 - « ︙ » en haut à droite contient [Envoyer mes performances] et [Réorganiser]. **Si vous n’êtes encore inscrit dans aucune équipe, il affiche [Demande d’adhésion]** (possible même avant de recevoir les données d’équipe)
 
 <img src="images/69-teams-more.png" width="260" alt="Le menu de la liste des équipes"> <img src="images/61-team-add.png" width="260" alt="Le menu de [＋]">
@@ -561,9 +562,24 @@ La barre du bas reste affichée sur l’écran de l’équipe ([Équipes] est mi
 - [Annuler] [Rétablir] : annuler ou rétablir la dernière action. Pour les administrateurs, uniquement en mode édition ([chapitre 13 « Annuler et rétablir dans une équipe »](#annuler-et-rétablir-dans-une-équipe))
 - [Mode édition] ([Revenir en lecture seule] en mode édition) : [chapitre 11 « Mode édition »](#mode-édition)
 - [Classement] : voir « Classement » ci-dessous
+- [Envoyer et recevoir des performances] : voir « Envoyer et recevoir des performances » ci-dessous
 - [Réglages de l’équipe] : voir « Réglages de l’équipe » ci-dessous
 
 **Au départ, l’écran est en lecture seule** : il n’y a pas de [＋] pour ajouter des performances, et toucher une ligne n’ouvre pas la modification. Les membres et les compétitions sont aussi en lecture seule. **Les records personnels ne figurent que sur les écrans personnels** ([chapitre 4](#4-records-personnels) ; ils ne s’affichent pas sur l’écran de l’équipe).
+
+### Envoyer et recevoir des performances
+{: id="envoyer-et-recevoir-des-performances"}
+
+<img src="images/78-record-transfer.png" width="260" alt="Envoyer et recevoir des performances"> <img src="images/79-record-transfer-edit.png" width="260" alt="Envoyer et recevoir des performances (mode édition)">
+
+Ouvrez-le avec « ︙ » en haut à droite de l’écran de l’équipe → [Envoyer et recevoir des performances]. Il regroupe les éléments pour échanger des fichiers avec l’équipe.
+
+| Groupe | Éléments | Affiché | Mot de passe |
+|---|---|---|---|
+| Membres | [Envoyer mes performances](#envoyer-mes-performances) (tant que vous n’êtes pas inscrit, [Demande d’adhésion](#demande-dadhésion)), [Importer les données d’équipe](#importer-les-données-déquipe) | Toujours | Non nécessaire |
+| Administrateur | [Recevoir les performances des membres](#recevoir-les-performances-des-membres), [Distribuer les données d’équipe](#distribuer-les-données-déquipe) | **En mode édition** | Déjà vérifié par le mode édition |
+
+- [Importer les données d’équipe] ferme l’écran de l’équipe après confirmation et s’effectue dans la liste des équipes. Pendant ce temps, « Import en cours… » s’affiche (rien d’autre n’est possible avant la fin)
 
 ### Réglages de l’équipe
 {: id="réglages-de-léquipe"}
@@ -574,15 +590,15 @@ Ouvrez-les avec « ︙ » en haut à droite de l’écran de l’équipe → [R�
 
 | Groupe | Éléments | Affiché | Mot de passe |
 |---|---|---|---|
-| Général | [Membres](#membres), [Compétitions](#5-la-liste-des-compétitions), [Épreuves ajoutées](#épreuves-de-léquipe), [Couleur du thème](#couleur-du-thème) | Toujours (ajouter, modifier et supprimer des membres, compétitions et épreuves nécessite le mode édition) | Non nécessaire |
-| Partage des performances | [Importer les données d’équipe](#importer-les-données-déquipe), [Envoyer mes performances](#envoyer-mes-performances) (tant que vous n’êtes pas inscrit, [Demande d’adhésion](#demande-dadhésion)), [Nom enregistré](#nom-enregistré), [Ce membre n’est pas moi](#le-membre-qui-est-vous) (quand un lien existe ; non affiché pour les administrateurs) | Toujours | Non nécessaire |
-| Mode édition | [Recevoir les performances des membres](#recevoir-les-performances-des-membres), [Distribuer les données d’équipe](#distribuer-les-données-déquipe), [Renommer l’équipe](#renommer-léquipe), [Modifier sur un PC (CSV)](#7-modifier-sur-un-pc-csv) | **En mode édition** | Déjà vérifié par le mode édition |
-| Administrateur | [Changer le mot de passe d’administration](#changer-le-mot-de-passe-dadministration) | **Administrateurs** (même hors mode édition) | Le mot de passe actuel n’est pas nécessaire |
-| Données de l’équipe sur cet appareil | [Supprimer l’équipe](#supprimer-léquipe) | Toujours | **Les administrateurs saisissent le mot de passe d’administration**. Les autres confirment seulement |
+| Général | Nom de l’équipe (en mode édition, touchez-le pour [Renommer l’équipe](#renommer-léquipe)), [Nom enregistré](#nom-enregistré), [Ce membre n’est pas moi](#le-membre-qui-est-vous) (quand un lien existe ; non affiché pour les administrateurs), [Couleur du thème](#couleur-du-thème) | Toujours | Non nécessaire |
+| Données de l’équipe | [Membres](#membres), [Compétitions](#5-la-liste-des-compétitions), [Épreuves ajoutées](#épreuves-de-léquipe) | Toujours (ajouter, modifier et supprimer nécessite le mode édition) | Non nécessaire |
+| Données de l’équipe | [Modifier sur un PC (CSV)](#7-modifier-sur-un-pc-csv) | **En mode édition** | Déjà vérifié par le mode édition |
+| Données de l’équipe | [Changer le mot de passe d’administration](#changer-le-mot-de-passe-dadministration) | **Administrateurs** (même hors mode édition) | Le mot de passe actuel n’est pas nécessaire |
+| Données de l’équipe | [Supprimer l’équipe](#supprimer-léquipe) (si vous n’êtes pas administrateur, [Quitter l’équipe]) | Toujours | **Les administrateurs saisissent le mot de passe d’administration**. Les autres confirment seulement |
 
 - Un nom ou une couleur du thème changés dans les réglages apparaissent aussitôt sur l’écran de l’équipe
-- Si vous avez été choisi comme administrateur mais êtes en Free, la section « Administrateur » indique que vous avez été nommé administrateur mais ne pouvez pas agir comme tel avec Free (sauf pour les équipes que vous avez créées), et qu’il faut Standard pour agir en administrateur
-- [Importer les données d’équipe] et [Supprimer l’équipe] ferment l’écran de l’équipe après confirmation et s’effectuent dans la liste des équipes. Pendant ce temps, « Import en cours… » ou « Suppression… » s’affiche (rien d’autre n’est possible avant la fin)
+- Si vous avez été choisi comme administrateur mais êtes en Free, à la place de [Changer le mot de passe d’administration], un message indique que vous avez été nommé administrateur mais ne pouvez pas agir comme tel avec Free (sauf pour les équipes que vous avez créées), et qu’il faut Standard pour agir en administrateur
+- [Supprimer l’équipe] ([Quitter l’équipe]) ferme l’écran de l’équipe après confirmation et s’effectue dans la liste des équipes. Pendant ce temps, « Suppression… » (« Départ en cours… » pour un départ) s’affiche, puis à la fin un message confirme la suppression (ou le départ) (rien d’autre n’est possible avant la fin)
 
 ### Couleur du thème
 {: id="couleur-du-thème"}
@@ -703,11 +719,11 @@ En mode édition, touchez [＋] en bas à droite (ou le [＋] de l’en-tête d�
 
 <img src="images/40-merge-member.png" width="260" alt="Expéditeur et membre"> <img src="images/41-merge-records.png" width="260" alt="Vérifier les performances">
 
-En mode édition, [Recevoir les performances des membres] dans les réglages de l’équipe. Choisissez le fichier envoyé par un membre (`.tafrec` ; [chapitre 12 « Envoyer mes performances »](#envoyer-mes-performances)) et un écran s’ouvre pour **vérifier les performances une par une** avant de les ajouter aux performances de l’équipe.
+En mode édition, [Recevoir les performances des membres] dans [Envoyer et recevoir des performances]. Choisissez le fichier envoyé par un membre (`.tafrec` ; [chapitre 12 « Envoyer mes performances »](#envoyer-mes-performances)) et un écran s’ouvre pour **vérifier les performances une par une** avant de les ajouter aux performances de l’équipe.
 
 <img src="images/71-merge-join-request.png" width="260" alt="Demande d’adhésion">
 
-Si le fichier est une **demande d’adhésion**, « Demande d’adhésion » s’affiche en haut. Déterminez de quel membre il s’agit (« Expéditeur » ci-dessous) et touchez **[Inscrire comme membre] sans cocher de performance** pour l’inscrire comme membre (si des performances sont jointes, vous pouvez les cocher et les ajouter aussi). Après l’inscription, distribuez les données d’équipe ([Distribuer les données d’équipe](#distribuer-les-données-déquipe)).
+Si le fichier est une **demande d’adhésion**, « Demande d’adhésion » s’affiche en haut. Déterminez de quel membre il s’agit (« Expéditeur » ci-dessous) et touchez **[Inscrire comme membre]** pour l’inscrire comme membre. Si des performances sont jointes, **elles sont cochées dès le départ et ajoutées aussi** (pour seulement inscrire, décochez-les et touchez [Inscrire comme membre]). Après l’inscription, distribuez les données d’équipe ([Distribuer les données d’équipe](#distribuer-les-données-déquipe)).
 
 - **Expéditeur** : nom, sexe et date de naissance. Décidez **à qui sont ces performances**
   - Pour un membre dont vous avez déjà intégré les performances (ou qui a reçu les données d’équipe que vous avez transmises), **c’est décidé automatiquement** (identifié par l’identifiant de membre ; même personne même si le nom a changé)
@@ -719,9 +735,11 @@ Si le fichier est une **demande d’adhésion**, « Demande d’adhésion » s�
   - Si le nom du membre choisi diffère du nom envoyé, choisissez **le nom affiché dans les performances de l’équipe** : le nom enregistré ou le nom envoyé
   - Si personne ne correspond, utilisez [Ajouter comme membre] (ajouté avec le nom, le sexe et la date de naissance envoyés)
 - **Compétitions** : intégrées dans la compétition de l’équipe de même nom et de mêmes dates, ou ajoutées comme compétition officielle s’il n’y en a pas. Si une compétition **se chevauche même d’un seul jour** (même avec un autre nom ou d’autres dates), vous pouvez choisir de les y intégrer
-- **Performances** : cochez les performances à ajouter à l’équipe (aucune n’est cochée au départ ; il existe aussi [Tout cocher])
+- **Performances** : cochez les performances à ajouter à l’équipe (**au départ, toutes celles qui peuvent être ajoutées sont cochées** ; il existe aussi [Tout décocher] et [Tout cocher])
+  - Si des performances ont été envoyées mais qu’aucune n’est cochée, un avertissement s’affiche (aussi lors de la confirmation de [Inscrire comme membre])
   - **Les performances déjà dans l’équipe** (même membre, épreuve, compétition, tour, performance, vent et chronométrage) et **les performances d’épreuves que l’équipe n’a pas** affichent la raison et ne peuvent pas être choisies
   - S’il y a un **justificatif**, [Ouvrir la source (destination)] ouvre le navigateur (**vous voyez où il mène avant de toucher** ; seuls http et https sont ouverts), et toucher une photo l’affiche en grand. **Les justificatifs ne sont pas conservés dans les performances de l’équipe**
+- **[Ajouter à l’équipe] ne peut être touché qu’après avoir fait défiler jusqu’en bas et vérifié les performances** (le bouton indique « Faites défiler jusqu’en bas pour vérifier »). Si tout tient à l’écran, on peut le toucher tout de suite
 - Avec [Ajouter à l’équipe], vous vérifiez les membres à ajouter, les noms à changer, les compétitions à ajouter et le nombre de performances avant l’ajout
 - Un fichier d’une autre équipe, un fichier qui n’est pas un fichier de performances de membres, ou **un fichier altéré** (une source qui n’est ni http ni https, plus de 5 photos ou des photos de plus de 10 Mo) affiche « Import impossible » avec la raison
 - Si l’ajout n’a pas pu se faire (par exemple, un membre a été supprimé pendant que l’écran était ouvert), un message indique que l’ajout à l’équipe a échoué. L’équipe ne change pas
@@ -734,7 +752,7 @@ Si le fichier est une **demande d’adhésion**, « Demande d’adhésion » s�
 
 Transmet aux membres les données de l’équipe réunies (membres, compétitions, performances et épreuves de l’équipe).
 
-- En mode édition, [Distribuer les données d’équipe] dans les réglages de l’équipe (**Standard uniquement** ; [chapitre 8 « Formule »](#formule)). Saisissez deux fois un **mot de passe de distribution** (le mot de passe que les membres utilisent pour ouvrir le fichier ; au moins 4 caractères) et touchez [Distribuer] ; l’écran de partage du téléphone s’ouvre (le fichier est `<nom de l’équipe>.tafteam`)
+- En mode édition, [Distribuer les données d’équipe] dans [Envoyer et recevoir des performances] (**Standard uniquement** ; [chapitre 8 « Formule »](#formule)). Saisissez deux fois un **mot de passe de distribution** (le mot de passe que les membres utilisent pour ouvrir le fichier ; au moins 4 caractères) et touchez [Distribuer] ; l’écran de partage du téléphone s’ouvre (le fichier est `<nom de l’équipe>.tafteam`)
 - Le fichier est chiffré avec le mot de passe de distribution : ceux qui ne le connaissent pas ne peuvent pas le lire
 - Le mot de passe de distribution est **destiné aux membres**. Choisissez-le différent du mot de passe d’administration (s’ils étaient identiques, les membres pourraient passer en mode édition). **Communiquez-le par un autre moyen que le fichier (en personne, par exemple)**
 - **Il contient les noms et dates de naissance des membres : envoyez-le uniquement au sein de l’équipe**
@@ -745,7 +763,7 @@ Transmet aux membres les données de l’équipe réunies (membres, compétition
 
 <img src="images/14-team-rename.png" width="260" alt="Renommer l’équipe">
 
-En mode édition, [Renommer l’équipe] dans les réglages de l’équipe. Saisissez le nouveau nom de l’équipe et touchez [Changer] (le mot de passe a été vérifié à l’entrée en mode édition : il n’est pas redemandé).
+En mode édition, touchez le nom de l’équipe en haut des réglages de l’équipe (en lecture seule, le nom est seulement affiché et ne peut pas être touché). Saisissez le nouveau nom de l’équipe et touchez [Changer] (le mot de passe a été vérifié à l’entrée en mode édition : il n’est pas redemandé).
 
 ### Changer le mot de passe d’administration
 {: id="changer-le-mot-de-passe-dadministration"}
@@ -768,7 +786,7 @@ Dans l’ordre où un membre les utilise : de l’envoi de la demande d’adhés
 
 **Pour rejoindre une équipe, envoyez d’abord une [Demande d’adhésion].** Votre nom, votre sexe et votre date de naissance parviennent à l’administrateur, qui vous inscrit comme membre ([chapitre 11 « Recevoir les performances des membres »](#recevoir-les-performances-des-membres)). **Vous pouvez l’envoyer même sans aucune performance** : les entraîneurs et autres personnes sans performances peuvent ainsi devenir membres.
 
-- Ouvrez-la avec [Demande d’adhésion] dans « ︙ » en haut à droite de la liste des équipes (si vous avez déjà les données d’équipe, aussi depuis le menu d’une ligne ou les réglages de l’équipe). Choisissez [Envoyer à l’équipe] (**si vous n’avez pas encore reçu les données d’équipe**, « Une équipe dont vous n’avez pas encore reçu les données »)
+- Ouvrez-la avec [Demande d’adhésion] dans « ︙ » en haut à droite de la liste des équipes (si vous avez déjà les données d’équipe, aussi depuis le menu d’une ligne ou [Envoyer et recevoir des performances]). Choisissez [Envoyer à l’équipe] (**si vous n’avez pas encore reçu les données d’équipe**, « Une équipe dont vous n’avez pas encore reçu les données »)
 - Si vous avez des performances à envoyer, vous pouvez les choisir et les joindre, comme dans [Envoyer mes performances](#envoyer-mes-performances). Sinon, envoyez-la sans rien cocher
 - [Envoyer la demande] ouvre l’écran de partage du téléphone. Envoyez-la à l’administrateur
 - **Quand vous importez les données d’équipe dans lesquelles l’administrateur vous a inscrit, vous êtes lié à ce membre ([Le membre qui est vous](#le-membre-qui-est-vous)) et [Demande d’adhésion] devient [Envoyer mes performances].** D’ici là, cela reste [Demande d’adhésion] (vous pouvez la renvoyer)
@@ -778,7 +796,7 @@ Dans l’ordre où un membre les utilise : de l’envoi de la demande d’adhés
 
 <img src="images/36-team-open.png" width="260" alt="Mot de passe de distribution"> <img src="images/34-team-import.png" width="260" alt="Écraser cette équipe sur l’appareil ?">
 
-Depuis [＋] en bas à droite de la liste des équipes → [Importer les données d’équipe] (aussi depuis le menu d’une ligne ou les réglages de l’équipe), choisissez le fichier de l’administrateur (`.tafteam`) et saisissez le **mot de passe de distribution** (s’il est erroné, un message l’indique).
+Depuis [＋] en bas à droite de la liste des équipes → [Importer les données d’équipe] (aussi depuis le menu d’une ligne ou [Envoyer et recevoir des performances]), choisissez le fichier de l’administrateur (`.tafteam`) et saisissez le **mot de passe de distribution** (s’il est erroné, un message l’indique).
 
 - Pour une équipe qui n’est pas encore sur l’appareil, « Importer cette équipe ? » apparaît. [Importer] l’ajoute à la liste
 - **Si la même équipe est déjà présente, « Écraser cette équipe sur l’appareil ? » apparaît avec le nombre de membres et de performances actuels et dans les données reçues.** [Écraser] remplace l’équipe de l’appareil par les données reçues (vous pouvez revenir à l’équipe d’avant avec « ︙ » → [Annuler] dans l’écran de l’équipe, [chapitre 13](#annuler-et-rétablir-dans-une-équipe) ; vos propres performances ne changent pas). Vérifiez les nombres pour ne pas écraser avec des données plus anciennes
@@ -810,7 +828,7 @@ Depuis [＋] en bas à droite de la liste des équipes → [Importer les donnée
 - Si vous n’avez encore envoyé ni demande d’adhésion ni performances, vous n’êtes pas lié (vous pouvez quand même importer)
 - **Si l’administrateur vous a lié à quelqu’un d’autre (un membre du même nom, par exemple)** :
   - Si l’administrateur s’en aperçoit, choisit à nouveau avec [Choisir un autre membre] et transmet à nouveau les données, **vous êtes relié automatiquement au bon membre lors de l’importation** (vous n’avez rien à faire)
-  - Si vous vous en apercevez, touchez [Ce membre n’est pas moi]. Il se trouve dans « Partage des performances » des réglages de l’équipe (à côté du nom, du sexe et de la date de naissance du membre lié) et dans « Importer vos performances ? » ci-dessus. Le lien est retiré, et vous ne serez pas lié à ce membre lors de la prochaine importation. **Prévenez l’administrateur de l’équipe** pour qu’il intègre à nouveau vos performances
+  - Si vous vous en apercevez, touchez [Ce membre n’est pas moi]. Il se trouve dans « Général » des réglages de l’équipe (à côté du nom, du sexe et de la date de naissance du membre lié) et dans « Importer vos performances ? » ci-dessus. Le lien est retiré, et vous ne serez pas lié à ce membre lors de la prochaine importation. **Prévenez l’administrateur de l’équipe** pour qu’il intègre à nouveau vos performances
   - Le toucher demande de confirmer le retrait du lien avec ce membre (on ne peut pas revenir en arrière en cas d’erreur). Pour le rétablir après l’avoir retiré, supprimez l’équipe et importez-la à nouveau
   - [Ce membre n’est pas moi] **n’est pas affiché pour les administrateurs** (ce sont eux qui décident des liens)
 
@@ -829,7 +847,7 @@ Laissez-le vide et touchez [Valider] pour revenir au nom de votre profil. **Le n
 
 Envoie vos performances à l’administrateur de l’équipe. L’administrateur les vérifie et les ajoute aux performances de l’équipe ([chapitre 11 « Recevoir les performances des membres »](#recevoir-les-performances-des-membres)). **Tant que vous n’êtes pas inscrit comme membre, ceci est [Demande d’adhésion]** ([Demande d’adhésion](#demande-dadhésion)).
 
-- Ouvrez-le avec [Envoyer mes performances] dans « ︙ » en haut à droite de la liste des équipes, dans le menu d’une ligne ou dans les réglages de l’équipe. Choisissez [Envoyer à l’équipe] (**si vous n’avez pas encore reçu les données de l’équipe**, « Une équipe dont vous n’avez pas encore reçu les données »)
+- Ouvrez-le avec [Envoyer mes performances] dans « ︙ » en haut à droite de la liste des équipes, dans le menu d’une ligne ou dans [Envoyer et recevoir des performances]. Choisissez [Envoyer à l’équipe] (**si vous n’avez pas encore reçu les données de l’équipe**, « Une équipe dont vous n’avez pas encore reçu les données »)
 - **Le nom envoyé** est votre nom enregistré dans cette équipe (ou le nom de votre profil si vous n’en avez pas défini). Votre sexe et votre date de naissance sont envoyés avec
   - **Si vous êtes lié au membre qui est vous, votre nom, votre sexe et votre date de naissance ne sont pas envoyés** (« Envoi avec votre identifiant de membre » s’affiche)
 - Choisissez **[Du] – [Au]** (mois) et les performances des compétitions commençant dans cet intervalle sont listées **par compétition**. Au départ, c’est **la saison en cours** (d’avril à ce mois-ci)
@@ -869,7 +887,7 @@ Quand vous supprimez une équipe, la version d’avant la suppression est conser
 
 <img src="images/15-team-delete.png" width="260" alt="Supprimer l’équipe">
 
-[Supprimer l’équipe] dans les réglages de l’équipe. **Tous les membres et toutes les performances de l’équipe sur cet appareil sont supprimés** (la version d’avant la suppression est conservée et peut être récupérée avec [Restaurer une équipe supprimée](#restaurer-une-équipe-supprimée)).
+[Supprimer l’équipe] dans les réglages de l’équipe ([Quitter l’équipe] si vous n’êtes pas administrateur). **Tous les membres et toutes les performances de l’équipe sur cet appareil sont supprimés** (la version d’avant la suppression est conservée et peut être récupérée avec [Restaurer une équipe supprimée](#restaurer-une-équipe-supprimée)).
 
 - **Les administrateurs saisissent le mot de passe d’administration et touchent [Supprimer]** (pour éviter les erreurs)
-- Les autres (membres et assistants) peuvent la supprimer après un simple message de confirmation. Si l’administrateur transmet à nouveau les données de l’équipe, vous pouvez l’importer de nouveau
+- Pour les autres (membres et assistants), [Quitter l’équipe] s’affiche ; après la confirmation « Quitter cette équipe ? », ils touchent [Quitter]. Si l’administrateur transmet à nouveau les données de l’équipe, vous pouvez l’importer de nouveau

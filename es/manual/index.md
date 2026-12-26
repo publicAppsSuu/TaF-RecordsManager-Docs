@@ -188,8 +188,9 @@ Si falta algo, al tocar [Guardar] se muestra **todo lo que falta junto en una pa
   - En una competición de un día, deja la fecha de fin como está. Cambia [Fecha de fin] solo en competiciones de dos días o más
   - El tipo es Oficial, No oficial o Entrenamiento (una competición oficial es Oficial)
   - **Toca el campo del lugar para ver como sugerencias los lugares que introdujiste antes** (primero los de las competiciones más recientes; al escribir se reducen a los lugares que contienen lo escrito). Toca uno para rellenarlo. Si el lugar no está en la lista, escríbelo. En la pantalla del equipo se muestran los lugares de las competiciones de ese equipo
+  - **El campo del nombre de la competición también sugiere los nombres que introdujiste antes** (se usa igual que el lugar). Útil para introducir una competición anual con el mismo nombre
 
-<img src="images/68-competition-place.png" width="260" alt="Sugerencias de lugar">
+<img src="images/68-competition-place.png" width="260" alt="Sugerencias de lugar"> <img src="images/77-competition-name.png" width="260" alt="Sugerencias de nombre de competición">
 
 - **Mantén pulsada una fila y elige [Copiar y añadir] para añadir una competición nueva copiada de ella** (igual que al mantener pulsada una marca). Úsalo para copiar la competición de la temporada pasada y cambiar solo las fechas.
   Se abre una pantalla «Copiar y añadir» con el nombre, la fecha de inicio, la fecha de fin, el lugar y el tipo rellenados; cambia las fechas (y el nombre) y toca [Añadir]. La competición original no cambia. [Editar] en el menú de pulsación larga hace lo mismo que tocar la fila
@@ -527,7 +528,7 @@ Pantallas que usan tanto los administradores como los miembros.
 - El círculo a la izquierda de una fila es el **color del tema** del equipo (consulta «Color del tema» más abajo)
 - **Los equipos en los que eres administrador muestran la marca «Administrador»** ([capítulo 11 «Elegir administradores»](#elegir-administradores)). Si te eligieron administrador pero tienes Free, se muestra atenuado que necesitas Standard
 - «Nombre registrado» debajo de la fila es **tu nombre en este equipo** ([capítulo 12 «Nombre registrado»](#nombre-registrado)). Si no lo pusiste, es el nombre del perfil
-- El menú (︙) a la derecha de una fila solo tiene [Enviar mis marcas] e [Importar datos del equipo], que los miembros usan a menudo (también están en los ajustes del equipo). Importar desde aquí **solo acepta los datos de ese equipo** (un archivo de otro equipo muestra «No se puede importar»). **Si aún no estás registrado en ese equipo, aparece [Solicitud de ingreso] en lugar de [Enviar mis marcas]** ([capítulo 12 "Solicitud de ingreso"](#solicitud-de-ingreso)).
+- El menú (︙) a la derecha de una fila solo tiene [Enviar mis marcas] e [Importar datos del equipo], que los miembros usan a menudo (también están en [Enviar y recibir marcas]). Importar desde aquí **solo acepta los datos de ese equipo** (un archivo de otro equipo muestra «No se puede importar»). **Si aún no estás registrado en ese equipo, aparece [Solicitud de ingreso] en lugar de [Enviar mis marcas]** ([capítulo 12 "Solicitud de ingreso"](#solicitud-de-ingreso)).
 - "︙" arriba a la derecha tiene [Enviar mis marcas] y [Reordenar]. **Si aún no estás registrado en ningún equipo, aparece [Solicitud de ingreso]** (puedes enviarla aunque todavía no hayas recibido datos del equipo)
 
 <img src="images/69-teams-more.png" width="260" alt="El menú de la lista de equipos"> <img src="images/61-team-add.png" width="260" alt="El menú de [＋]">
@@ -561,9 +562,24 @@ La barra inferior se queda en la pantalla del equipo ([Marcas del equipo] resalt
 - [Deshacer] [Rehacer]: deshace o rehace la última acción. Para los administradores solo aparecen en modo de edición ([capítulo 13 «Deshacer y rehacer en un equipo»](#deshacer-y-rehacer-en-un-equipo))
 - [Modo de edición] ([Volver a solo lectura] mientras estás en modo de edición): [capítulo 11 «Modo de edición»](#modo-de-edición)
 - [Ranking]: consulta «Ranking» más abajo
+- [Enviar y recibir marcas]: consulta «Enviar y recibir marcas» más abajo
 - [Ajustes del equipo]: consulta «Ajustes del equipo» más abajo
 
 **Al principio es solo lectura**: no hay [＋] para añadir marcas y tocar una fila no abre la edición. Los miembros y las competiciones también son solo lectura. **Las mejores marcas personales solo están en las pantallas personales** ([capítulo 4](#4-mejores-marcas-personales); no se muestran en la pantalla del equipo).
+
+### Enviar y recibir marcas
+{: id="enviar-y-recibir-marcas"}
+
+<img src="images/78-record-transfer.png" width="260" alt="Enviar y recibir marcas"> <img src="images/79-record-transfer-edit.png" width="260" alt="Enviar y recibir marcas (modo de edición)">
+
+Ábrelo con «︙» arriba a la derecha de la pantalla del equipo → [Enviar y recibir marcas]. Reúne los elementos para intercambiar archivos con el equipo.
+
+| Grupo | Elementos | Se muestra | Contraseña |
+|---|---|---|---|
+| Miembros | [Enviar mis marcas](#enviar-mis-marcas) (hasta que te registren, [Solicitud de ingreso](#solicitud-de-ingreso)), [Importar datos del equipo](#importar-datos-del-equipo) | Siempre | No hace falta |
+| Administrador | [Recibir marcas de miembros](#recibir-marcas-de-miembros), [Distribuir datos del equipo](#distribuir-datos-del-equipo) | **En modo de edición** | Ya se comprobó en el modo de edición |
+
+- [Importar datos del equipo] cierra la pantalla del equipo tras confirmar y se realiza en la lista de equipos. Mientras tanto se muestra «Importando…» (no se puede hacer nada más hasta que termine)
 
 ### Ajustes del equipo
 {: id="ajustes-del-equipo"}
@@ -574,15 +590,15 @@ La barra inferior se queda en la pantalla del equipo ([Marcas del equipo] resalt
 
 | Grupo | Elementos | Se muestra | Contraseña |
 |---|---|---|---|
-| General | [Miembros](#miembros), [Competiciones](#5-la-lista-de-competiciones), [Pruebas añadidas](#pruebas-del-equipo), [Color del tema](#color-del-tema) | Siempre (añadir, editar y eliminar miembros, competiciones y pruebas necesita el modo de edición) | No hace falta |
-| Compartir marcas | [Importar datos del equipo](#importar-datos-del-equipo), [Enviar mis marcas](#enviar-mis-marcas) (hasta que te registren, [Solicitud de ingreso](#solicitud-de-ingreso)), [Nombre registrado](#nombre-registrado), [Este miembro no soy yo](#el-miembro-que-eres-tú) (cuando hay vínculo; no se muestra a los administradores) | Siempre | No hace falta |
-| Modo de edición | [Recibir marcas de miembros](#recibir-marcas-de-miembros), [Distribuir datos del equipo](#distribuir-datos-del-equipo), [Cambiar el nombre del equipo](#cambiar-el-nombre-del-equipo), [Editar en un PC (CSV)](#7-editar-en-un-pc-csv) | **En modo de edición** | Ya se comprobó en el modo de edición |
-| Administrador | [Cambiar la contraseña de administración del equipo](#cambiar-la-contraseña-de-administración-del-equipo) | **Administradores** (incluso fuera del modo de edición) | No hace falta la contraseña actual |
-| Datos del equipo en este dispositivo | [Eliminar equipo](#eliminar-equipo) | Siempre | **Los administradores introducen la contraseña de administración del equipo**. Los demás solo confirman |
+| General | Nombre del equipo (en modo de edición, tócalo para [Cambiar el nombre del equipo](#cambiar-el-nombre-del-equipo)), [Nombre registrado](#nombre-registrado), [Este miembro no soy yo](#el-miembro-que-eres-tú) (cuando hay vínculo; no se muestra a los administradores), [Color del tema](#color-del-tema) | Siempre | No hace falta |
+| Datos del equipo | [Miembros](#miembros), [Competiciones](#5-la-lista-de-competiciones), [Pruebas añadidas](#pruebas-del-equipo) | Siempre (añadir, editar y eliminar necesita el modo de edición) | No hace falta |
+| Datos del equipo | [Editar en un PC (CSV)](#7-editar-en-un-pc-csv) | **En modo de edición** | Ya se comprobó en el modo de edición |
+| Datos del equipo | [Cambiar la contraseña de administración del equipo](#cambiar-la-contraseña-de-administración-del-equipo) | **Administradores** (incluso fuera del modo de edición) | No hace falta la contraseña actual |
+| Datos del equipo | [Eliminar equipo](#eliminar-equipo) (si no eres administrador, [Salir del equipo]) | Siempre | **Los administradores introducen la contraseña de administración del equipo**. Los demás solo confirman |
 
 - Un nombre o un color del tema cambiado en los ajustes se ve enseguida en la pantalla del equipo
-- Si te eligieron administrador pero tienes Free, la sección «Administrador» indica que te hicieron administrador pero no puedes actuar como tal en Free (salvo en los equipos que creaste), y que necesitas Standard para actuar como administrador
-- [Importar datos del equipo] y [Eliminar equipo] cierran la pantalla del equipo tras confirmar y se realizan en la lista de equipos. Mientras tanto se muestra «Importando…» o «Eliminando…» (no se puede hacer nada más hasta que termine)
+- Si te eligieron administrador pero tienes Free, en lugar de [Cambiar la contraseña de administración del equipo] se indica que te hicieron administrador pero no puedes actuar como tal en Free (salvo en los equipos que creaste), y que necesitas Standard para actuar como administrador
+- [Eliminar equipo] ([Salir del equipo]) cierra la pantalla del equipo tras confirmar y se realiza en la lista de equipos. Mientras tanto se muestra «Eliminando…» («Saliendo…» al salir) y al final «Se eliminó «nombre del equipo»» («Has salido de «nombre del equipo»») (no se puede hacer nada más hasta que termine)
 
 ### Color del tema
 {: id="color-del-tema"}
@@ -703,11 +719,11 @@ En modo de edición, toca [＋] abajo a la derecha (o [＋] en el encabezado de 
 
 <img src="images/40-merge-member.png" width="260" alt="Remitente y miembro"> <img src="images/41-merge-records.png" width="260" alt="Revisar las marcas">
 
-En modo de edición, [Recibir marcas de miembros] en los ajustes del equipo. Elige el archivo que envió un miembro (`.tafrec`; [capítulo 12 «Enviar mis marcas»](#enviar-mis-marcas)) y se abre una pantalla para **revisar las marcas una por una** antes de añadirlas a las marcas del equipo.
+En modo de edición, [Recibir marcas de miembros] en [Enviar y recibir marcas]. Elige el archivo que envió un miembro (`.tafrec`; [capítulo 12 «Enviar mis marcas»](#enviar-mis-marcas)) y se abre una pantalla para **revisar las marcas una por una** antes de añadirlas a las marcas del equipo.
 
 <img src="images/71-merge-join-request.png" width="260" alt="Solicitud de ingreso">
 
-Si el archivo es una **solicitud de ingreso**, arriba aparece "Solicitud de ingreso". Decide de qué miembro se trata ("Remitente" abajo) y pulsa **[Registrar como miembro] sin marcar ninguna marca** para registrarlo como miembro (si llegaron marcas, puedes marcarlas y añadirlas también). Tras registrarlo, reparte los datos del equipo ([Distribuir datos del equipo](#distribuir-datos-del-equipo)).
+Si el archivo es una **solicitud de ingreso**, arriba aparece "Solicitud de ingreso". Decide de qué miembro se trata ("Remitente" abajo) y pulsa **[Registrar como miembro]** para registrarlo como miembro. Si llegaron marcas, **ya vienen marcadas y se añaden también** (para solo registrarlo, desmárcalas y pulsa [Registrar como miembro]). Tras registrarlo, reparte los datos del equipo ([Distribuir datos del equipo](#distribuir-datos-del-equipo)).
 
 - **Remitente**: nombre, sexo y fecha de nacimiento. Decide **de quién son estas marcas**
   - Para un miembro cuyas marcas ya reuniste antes (o que recibió los datos del equipo que pasaste), **se decide automáticamente** (identificado por el ID de miembro; es la misma persona aunque haya cambiado el nombre)
@@ -719,9 +735,11 @@ Si el archivo es una **solicitud de ingreso**, arriba aparece "Solicitud de ingr
   - Si el nombre del miembro elegido es distinto del nombre enviado, elige **el nombre que se muestra en las marcas del equipo**: el nombre registrado o el nombre enviado
   - Si no coincide nadie, usa [Añadir como miembro] (se añade con el nombre, el sexo y la fecha de nacimiento enviados)
 - **Competiciones**: se reúnen en la competición del equipo con el mismo nombre y fechas, o se añaden como competición oficial si no hay ninguna. Si una competición **se solapa aunque sea un día** (aunque tenga otro nombre u otras fechas), puedes elegir reunirlas en ella
-- **Marcas**: marca las marcas que se añaden al equipo (al principio no hay ninguna marcada; también está [Marcar todo])
+- **Marcas**: marca las marcas que se añaden al equipo (**al principio están marcadas todas las que se pueden añadir**; también están [Desmarcar todo] y [Marcar todo])
+  - Si se enviaron marcas pero no hay ninguna marcada, aparece un aviso (también al confirmar [Registrar como miembro])
   - **Las marcas que ya están en el equipo** (mismo miembro, prueba, competición, ronda, marca, viento y cronometraje) y **las marcas de pruebas que el equipo no tiene** muestran el motivo y no se pueden elegir
   - Si hay **justificante**, [Abrir la fuente (destino)] abre el navegador (**puedes ver adónde lleva antes de tocar**; solo se abren http y https), y al tocar una foto se muestra en grande. **El justificante no se guarda en las marcas del equipo**
+- **[Añadir al equipo] no se puede pulsar hasta desplazarte hasta abajo y revisar las marcas** (el botón dice "Desplázate hasta abajo para revisar"). Si todo cabe en la pantalla, se puede pulsar enseguida
 - Con [Añadir al equipo] revisas los miembros que se añaden, los nombres que cambian, las competiciones que se añaden y el número de marcas antes de añadirlas
 - Un archivo de otro equipo, un archivo que no es de marcas de miembros o **un archivo manipulado** (una fuente que no es http ni https, más de 5 fotos o fotos de más de 10 MB) muestra «No se puede importar» con el motivo
 - Si no se pudo añadir (por ejemplo, se eliminó un miembro mientras la pantalla estaba abierta), un mensaje indica que no se pudo añadir al equipo. El equipo no cambia
@@ -734,7 +752,7 @@ Si el archivo es una **solicitud de ingreso**, arriba aparece "Solicitud de ingr
 
 Pasa los datos del equipo reunidos (miembros, competiciones, marcas y pruebas del equipo) a los miembros.
 
-- En modo de edición, [Distribuir datos del equipo] en los ajustes del equipo (**solo Standard**; [capítulo 8 «Plan»](#plan)). Introduce dos veces una **contraseña de distribución** (la contraseña que usan los miembros para abrir el archivo; al menos 4 caracteres) y toca [Distribuir]; se abre la pantalla de compartir del móvil (el archivo es `<nombre del equipo>.tafteam`)
+- En modo de edición, [Distribuir datos del equipo] en [Enviar y recibir marcas] (**solo Standard**; [capítulo 8 «Plan»](#plan)). Introduce dos veces una **contraseña de distribución** (la contraseña que usan los miembros para abrir el archivo; al menos 4 caracteres) y toca [Distribuir]; se abre la pantalla de compartir del móvil (el archivo es `<nombre del equipo>.tafteam`)
 - El archivo está cifrado con la contraseña de distribución, así que quien no la conoce no puede leerlo
 - La contraseña de distribución es **para los miembros**. Haz que sea distinta de la contraseña de administración del equipo (si fueran iguales, los miembros podrían entrar en el modo de edición). **Dila por un medio distinto del archivo (en persona, por ejemplo)**
 - **Contiene los nombres y las fechas de nacimiento de los miembros, así que envíalo solo dentro del equipo**
@@ -745,7 +763,7 @@ Pasa los datos del equipo reunidos (miembros, competiciones, marcas y pruebas de
 
 <img src="images/14-team-rename.png" width="260" alt="Cambiar el nombre del equipo">
 
-En modo de edición, [Cambiar el nombre del equipo] en los ajustes del equipo. Introduce el nuevo nombre del equipo y toca [Cambiar] (la contraseña se comprobó al entrar en el modo de edición, así que no se vuelve a pedir).
+En modo de edición, toca el nombre del equipo arriba en los ajustes del equipo (en solo lectura el nombre solo se muestra y no se puede tocar). Introduce el nuevo nombre del equipo y toca [Cambiar] (la contraseña se comprobó al entrar en el modo de edición, así que no se vuelve a pedir).
 
 ### Cambiar la contraseña de administración del equipo
 {: id="cambiar-la-contraseña-de-administración-del-equipo"}
@@ -768,7 +786,7 @@ En el orden en que lo usa un miembro: desde enviar la solicitud de ingreso hasta
 
 **Para unirte a un equipo, primero envía una [Solicitud de ingreso].** Tu nombre, sexo y fecha de nacimiento llegan al administrador, que te registra como miembro ([capítulo 11 "Recibir marcas de miembros"](#recibir-marcas-de-miembros)). **Puedes enviarla aunque no tengas marcas**, así que entrenadores y otras personas sin marcas también pueden hacerse miembros por aquí.
 
-- Ábrela con [Solicitud de ingreso] en "︙" arriba a la derecha de la lista de equipos (si ya tienes los datos del equipo, también desde el menú de una fila o los ajustes del equipo). Elige [Enviar al equipo] (**si aún no has recibido los datos del equipo**, "Un equipo cuyos datos aún no has recibido")
+- Ábrela con [Solicitud de ingreso] en "︙" arriba a la derecha de la lista de equipos (si ya tienes los datos del equipo, también desde el menú de una fila o [Enviar y recibir marcas]). Elige [Enviar al equipo] (**si aún no has recibido los datos del equipo**, "Un equipo cuyos datos aún no has recibido")
 - Si tienes marcas que enviar, puedes elegirlas y enviarlas también, como en [Enviar mis marcas](#enviar-mis-marcas). Si no, envíala sin marcar nada
 - [Enviar solicitud] abre la pantalla de compartir del teléfono. Envíala al administrador
 - **Cuando importes los datos del equipo en los que el administrador te registró, quedarás vinculado a ese miembro ([El miembro que eres tú](#el-miembro-que-eres-tú)) y [Solicitud de ingreso] pasará a ser [Enviar mis marcas].** Hasta entonces sigue siendo [Solicitud de ingreso] (puedes volver a enviarla)
@@ -778,7 +796,7 @@ En el orden en que lo usa un miembro: desde enviar la solicitud de ingreso hasta
 
 <img src="images/36-team-open.png" width="260" alt="Contraseña de distribución"> <img src="images/34-team-import.png" width="260" alt="¿Sobrescribir este equipo en el dispositivo?">
 
-Desde [＋] abajo a la derecha de la lista de equipos → [Importar datos del equipo] (también desde el menú de una fila o los ajustes del equipo), elige el archivo del administrador (`.tafteam`) e introduce la **contraseña de distribución** (si es incorrecta, un mensaje lo indica).
+Desde [＋] abajo a la derecha de la lista de equipos → [Importar datos del equipo] (también desde el menú de una fila o [Enviar y recibir marcas]), elige el archivo del administrador (`.tafteam`) e introduce la **contraseña de distribución** (si es incorrecta, un mensaje lo indica).
 
 - Para un equipo que aún no está en el dispositivo, aparece «¿Importar este equipo?». [Importar] lo añade a la lista
 - **Si el mismo equipo ya está, aparece «¿Sobrescribir este equipo en el dispositivo?» con el número de miembros y de marcas actuales y de los datos recibidos.** [Sobrescribir] sustituye el equipo del dispositivo por los datos recibidos (puedes volver al equipo como estaba con «︙» → [Deshacer] en la pantalla del equipo, [capítulo 13](#deshacer-y-rehacer-en-un-equipo); tus propias marcas no cambian). Revisa los números para no sobrescribir con datos más antiguos
@@ -810,7 +828,7 @@ Desde [＋] abajo a la derecha de la lista de equipos → [Importar datos del eq
 - Si todavía no has enviado ni una solicitud de ingreso ni marcas, no quedas vinculado (aun así puedes importar)
 - **Si el administrador te vinculó a otra persona (un miembro con el mismo nombre, por ejemplo)**:
   - Si el administrador se da cuenta, vuelve a elegir con [Elegir otro miembro] y pasa de nuevo los datos del equipo, **se te vuelve a vincular al miembro correcto automáticamente al importarlos** (no tienes que hacer nada)
-  - Si te das cuenta tú, toca [Este miembro no soy yo]. Está en «Compartir marcas» de los ajustes del equipo (junto al nombre, el sexo y la fecha de nacimiento del miembro vinculado) y en «¿Importar tus marcas?» de arriba. El vínculo se quita, y no se te vinculará a ese miembro la próxima vez que importes. **Avisa al administrador del equipo** para que vuelva a reunir tus marcas
+  - Si te das cuenta tú, toca [Este miembro no soy yo]. Está en «General» de los ajustes del equipo (junto al nombre, el sexo y la fecha de nacimiento del miembro vinculado) y en «¿Importar tus marcas?» de arriba. El vínculo se quita, y no se te vinculará a ese miembro la próxima vez que importes. **Avisa al administrador del equipo** para que vuelva a reunir tus marcas
   - Al tocarlo se te pide confirmar que quitas el vínculo con este miembro (no se puede deshacer si se toca por error). Para restaurarlo después de quitarlo, elimina el equipo e impórtalo de nuevo
   - [Este miembro no soy yo] **no se muestra a los administradores** (son quienes deciden los vínculos)
 
@@ -829,7 +847,7 @@ Déjalo vacío y toca [Aceptar] para volver al nombre del perfil. **El nombre qu
 
 Envía tus marcas al administrador del equipo. El administrador las revisa y las añade a las marcas del equipo ([capítulo 11 «Recibir marcas de miembros»](#recibir-marcas-de-miembros)). **Hasta que te registren como miembro, aquí aparece [Solicitud de ingreso]** ([Solicitud de ingreso](#solicitud-de-ingreso)).
 
-- Ábrelo con [Enviar mis marcas] en «︙» arriba a la derecha de la lista de equipos, en el menú de una fila o en los ajustes del equipo. Elige [Enviar al equipo] (**si aún no has recibido los datos del equipo**, «Un equipo cuyos datos aún no has recibido»)
+- Ábrelo con [Enviar mis marcas] en «︙» arriba a la derecha de la lista de equipos, en el menú de una fila o en [Enviar y recibir marcas]. Elige [Enviar al equipo] (**si aún no has recibido los datos del equipo**, «Un equipo cuyos datos aún no has recibido»)
 - **El nombre que se envía** es tu nombre registrado en este equipo (o el nombre del perfil si no lo pusiste). Tu sexo y tu fecha de nacimiento se envían con él
   - **Si estás vinculado al miembro que eres tú, no se envían tu nombre, sexo ni fecha de nacimiento** (se muestra «Se envía con tu ID de miembro»)
 - Elige **[Desde] – [Hasta]** (meses) y se listan **por competición** las marcas de las competiciones que empiezan en ese intervalo. Al principio es **la temporada actual** (de abril a este mes)
@@ -869,7 +887,7 @@ Al eliminar un equipo, la versión de antes de eliminar se guarda en este dispos
 
 <img src="images/15-team-delete.png" width="260" alt="Eliminar equipo">
 
-[Eliminar equipo] en los ajustes del equipo. **Se eliminan todos los miembros y las marcas del equipo en este dispositivo** (la versión de antes de eliminar se guarda y se puede recuperar con [Restaurar un equipo eliminado](#restaurar-un-equipo-eliminado)).
+[Eliminar equipo] en los ajustes del equipo ([Salir del equipo] si no eres administrador). **Se eliminan todos los miembros y las marcas del equipo en este dispositivo** (la versión de antes de eliminar se guarda y se puede recuperar con [Restaurar un equipo eliminado](#restaurar-un-equipo-eliminado)).
 
 - **Los administradores introducen la contraseña de administración del equipo y tocan [Eliminar]** (para evitar errores)
-- Los demás (miembros y ayudantes) pueden eliminarlo tras un simple mensaje de confirmación. Si el administrador vuelve a pasar los datos del equipo, puedes volver a importarlo
+- A los demás (miembros y ayudantes) se les muestra [Salir del equipo]; tras la confirmación «¿Salir de este equipo?» tocan [Salir]. Si el administrador vuelve a pasar los datos del equipo, puedes volver a importarlo

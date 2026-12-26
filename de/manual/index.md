@@ -188,8 +188,9 @@ Nutze dies, **um eine weitere Runde derselben Disziplin beim selben Wettkampf ei
   - Bei einem eintägigen Wettkampf lässt du das Enddatum unverändert. Ändere [Enddatum] nur bei Wettkämpfen über zwei oder mehr Tage
   - Die Art ist Offiziell, Inoffiziell oder Training (ein offizieller Wettkampf ist Offiziell)
   - **Tippe auf das Ortsfeld, um früher eingegebene Orte als Vorschläge zu sehen** (Orte neuerer Wettkämpfe zuerst; beim Tippen werden sie auf Orte eingegrenzt, die das Eingegebene enthalten). Tippe auf einen, um ihn einzusetzen. Steht der Ort nicht in der Liste, tippe ihn einfach ein. Auf dem Teambildschirm werden die Orte der Wettkämpfe dieses Teams gezeigt
+  - **Auch das Feld für den Namen des Wettkampfs schlägt früher eingegebene Namen vor** (wie beim Ort). Praktisch, um einen jährlichen Wettkampf mit demselben Namen einzutragen
 
-<img src="images/68-competition-place.png" width="260" alt="Ortsvorschläge">
+<img src="images/68-competition-place.png" width="260" alt="Ortsvorschläge"> <img src="images/77-competition-name.png" width="260" alt="Vorschläge für den Wettkampfnamen">
 
 - **Drücke lange auf eine Zeile und wähle [Kopieren und hinzufügen], um einen neuen Wettkampf als Kopie hinzuzufügen** (wie beim langen Drücken einer Leistung). So kopierst du den Wettkampf der letzten Saison und änderst nur die Daten.
   Es öffnet sich ein Bildschirm „Kopieren und hinzufügen“ mit Name, Startdatum, Enddatum, Ort und Art; ändere die Daten (und den Namen) und tippe auf [Hinzufügen]. Der ursprüngliche Wettkampf bleibt unverändert. [Bearbeiten] im Menü beim langen Drücken bewirkt dasselbe wie das Tippen auf die Zeile
@@ -527,7 +528,7 @@ Bildschirme, die Admins und Mitglieder gleichermaßen nutzen.
 - Der Kreis links in einer Zeile ist die **Designfarbe** des Teams (siehe unten „Designfarbe“)
 - **Teams, in denen du Admin bist, tragen die Markierung „Admin“** ([Kapitel 11 „Admins wählen“](#admins-wählen)). Wurdest du zum Admin gewählt, hast aber Free, wird blass angezeigt, dass Standard nötig ist
 - „Registrierter Name“ unter der Zeile ist **dein Name in diesem Team** ([Kapitel 12 „Registrierter Name“](#registrierter-name)). Hast du keinen festgelegt, ist es dein Profilname
-- Das Menü (︙) rechts in einer Zeile hat nur [Meine Leistungen senden] und [Team-Daten importieren], die Mitglieder oft nutzen (sie sind auch in den Team-Einstellungen). Der Import von hier aus **nimmt nur die Daten dieses Teams an** (eine Datei für ein anderes Team zeigt „Import nicht möglich“). **Bist du in diesem Team noch nicht registriert, steht dort [Beitrittsanfrage] statt [Meine Leistungen senden]** ([Kapitel 12 „Beitrittsanfrage“](#beitrittsanfrage)).
+- Das Menü (︙) rechts in einer Zeile hat nur [Meine Leistungen senden] und [Team-Daten importieren], die Mitglieder oft nutzen (sie sind auch unter [Leistungen senden & empfangen]). Der Import von hier aus **nimmt nur die Daten dieses Teams an** (eine Datei für ein anderes Team zeigt „Import nicht möglich“). **Bist du in diesem Team noch nicht registriert, steht dort [Beitrittsanfrage] statt [Meine Leistungen senden]** ([Kapitel 12 „Beitrittsanfrage“](#beitrittsanfrage)).
 - „︙“ oben rechts enthält [Meine Leistungen senden] und [Neu ordnen]. **Bist du noch in keinem Team registriert, steht dort [Beitrittsanfrage]** (auch ohne erhaltene Team-Daten möglich)
 
 <img src="images/69-teams-more.png" width="260" alt="Das Menü der Teamliste"> <img src="images/61-team-add.png" width="260" alt="Das Menü von [＋]">
@@ -561,9 +562,24 @@ Die Leiste unten bleibt auf dem Teambildschirm ([Team-Leistungen] ist hervorgeho
 - [Rückgängig] [Wiederholen]: die letzte Aktion rückgängig machen oder wiederholen. Für Admins nur im Bearbeitungsmodus ([Kapitel 13 „Rückgängig und Wiederholen im Team“](#rückgängig-und-wiederholen-im-team))
 - [Bearbeitungsmodus] ([Zurück zur Ansicht] im Bearbeitungsmodus): [Kapitel 11 „Bearbeitungsmodus“](#bearbeitungsmodus)
 - [Bestenliste]: siehe unten „Bestenliste“
+- [Leistungen senden & empfangen]: siehe unten „Leistungen senden & empfangen“
 - [Team-Einstellungen]: siehe unten „Team-Einstellungen“
 
 **Zunächst ist er nur zum Ansehen**: Es gibt kein [＋] zum Hinzufügen von Leistungen, und das Tippen auf eine Zeile öffnet keine Bearbeitung. Auch Mitglieder und Wettkämpfe sind nur zum Ansehen. **Persönliche Bestleistungen gibt es nur auf den persönlichen Bildschirmen** ([Kapitel 4](#4-persönliche-bestleistungen); auf dem Teambildschirm werden sie nicht gezeigt).
+
+### Leistungen senden & empfangen
+{: id="leistungen-senden--empfangen"}
+
+<img src="images/78-record-transfer.png" width="260" alt="Leistungen senden & empfangen"> <img src="images/79-record-transfer-edit.png" width="260" alt="Leistungen senden & empfangen (Bearbeitungsmodus)">
+
+Öffne ihn mit „︙“ oben rechts auf dem Teambildschirm → [Leistungen senden & empfangen]. Hier stehen die Einträge für den Austausch von Dateien mit dem Team.
+
+| Gruppe | Einträge | Sichtbar | Passwort |
+|---|---|---|---|
+| Mitglieder | [Meine Leistungen senden](#meine-leistungen-senden) (bis du registriert bist: [Beitrittsanfrage](#beitrittsanfrage)), [Team-Daten importieren](#team-daten-importieren) | Immer | Nicht nötig |
+| Admin | [Leistungen von Mitgliedern empfangen](#leistungen-von-mitgliedern-empfangen), [Team-Daten verteilen](#team-daten-verteilen) | **Im Bearbeitungsmodus** | Bereits im Bearbeitungsmodus geprüft |
+
+- [Team-Daten importieren] schließt nach der Bestätigung den Teambildschirm und wird in der Teamliste ausgeführt. Währenddessen wird „Wird importiert…“ angezeigt (bis zum Ende ist nichts anderes möglich)
 
 ### Team-Einstellungen
 {: id="team-einstellungen"}
@@ -574,15 +590,15 @@ Die Leiste unten bleibt auf dem Teambildschirm ([Team-Leistungen] ist hervorgeho
 
 | Gruppe | Einträge | Sichtbar | Passwort |
 |---|---|---|---|
-| Allgemein | [Mitglieder](#mitglieder), [Wettkämpfe](#5-die-wettkampfliste), [Eigene Disziplinen](#team-disziplinen), [Designfarbe](#designfarbe) | Immer (Hinzufügen, Bearbeiten und Löschen von Mitgliedern, Wettkämpfen und Disziplinen braucht den Bearbeitungsmodus) | Nicht nötig |
-| Leistungen teilen | [Team-Daten importieren](#team-daten-importieren), [Meine Leistungen senden](#meine-leistungen-senden) (bis du registriert bist: [Beitrittsanfrage](#beitrittsanfrage)), [Registrierter Name](#registrierter-name), [Dieses Mitglied bin nicht ich](#das-mitglied-das-du-bist) (wenn verknüpft; für Admins nicht sichtbar) | Immer | Nicht nötig |
-| Bearbeitungsmodus | [Leistungen von Mitgliedern empfangen](#leistungen-von-mitgliedern-empfangen), [Team-Daten verteilen](#team-daten-verteilen), [Team umbenennen](#team-umbenennen), [Am PC bearbeiten (CSV)](#7-am-pc-bearbeiten-csv) | **Im Bearbeitungsmodus** | Bereits im Bearbeitungsmodus geprüft |
-| Admin | [Team-Admin-Passwort ändern](#team-admin-passwort-ändern) | **Admins** (auch außerhalb des Bearbeitungsmodus) | Das aktuelle Passwort ist nicht nötig |
-| Team-Daten auf diesem Gerät | [Team löschen](#team-löschen) | Immer | **Admins geben das Team-Admin-Passwort ein**. Andere bestätigen nur |
+| Allgemein | Teamname (im Bearbeitungsmodus antippen für [Team umbenennen](#team-umbenennen)), [Registrierter Name](#registrierter-name), [Dieses Mitglied bin nicht ich](#das-mitglied-das-du-bist) (wenn verknüpft; für Admins nicht sichtbar), [Designfarbe](#designfarbe) | Immer | Nicht nötig |
+| Team-Daten | [Mitglieder](#mitglieder), [Wettkämpfe](#5-die-wettkampfliste), [Eigene Disziplinen](#team-disziplinen) | Immer (Hinzufügen, Bearbeiten und Löschen braucht den Bearbeitungsmodus) | Nicht nötig |
+| Team-Daten | [Am PC bearbeiten (CSV)](#7-am-pc-bearbeiten-csv) | **Im Bearbeitungsmodus** | Bereits im Bearbeitungsmodus geprüft |
+| Team-Daten | [Team-Admin-Passwort ändern](#team-admin-passwort-ändern) | **Admins** (auch außerhalb des Bearbeitungsmodus) | Das aktuelle Passwort ist nicht nötig |
+| Team-Daten | [Team löschen](#team-löschen) (wenn du kein Admin bist: [Team verlassen]) | Immer | **Admins geben das Team-Admin-Passwort ein**. Andere bestätigen nur |
 
 - Ein in den Einstellungen geänderter Name oder eine geänderte Designfarbe erscheint sofort auf dem Teambildschirm
-- Wurdest du zum Admin gewählt, hast aber Free, steht im Abschnitt „Admin“, dass du zum Admin gemacht wurdest, bei Free aber nicht als Admin handeln kannst (außer bei selbst erstellten Teams), und dass du dafür Standard brauchst
-- [Team-Daten importieren] und [Team löschen] schließen nach der Bestätigung den Teambildschirm und werden in der Teamliste ausgeführt. Währenddessen wird „Wird importiert…“ oder „Wird gelöscht…“ angezeigt (bis zum Ende ist nichts anderes möglich)
+- Wurdest du zum Admin gewählt, hast aber Free, steht an der Stelle von [Team-Admin-Passwort ändern], dass du zum Admin gemacht wurdest, bei Free aber nicht als Admin handeln kannst (außer bei selbst erstellten Teams), und dass du dafür Standard brauchst
+- [Team löschen] ([Team verlassen]) schließt nach der Bestätigung den Teambildschirm und wird in der Teamliste ausgeführt. Währenddessen wird „Wird gelöscht…“ (beim Verlassen „Wird verlassen…“) angezeigt, am Ende „„Teamname“ gelöscht“ („„Teamname“ verlassen“) (bis zum Ende ist nichts anderes möglich)
 
 ### Designfarbe
 {: id="designfarbe"}
@@ -703,11 +719,11 @@ Tippe im Bearbeitungsmodus unten rechts auf [＋] (oder auf [＋] in einer Wettk
 
 <img src="images/40-merge-member.png" width="260" alt="Absender und Mitglied"> <img src="images/41-merge-records.png" width="260" alt="Leistungen prüfen">
 
-Im Bearbeitungsmodus [Leistungen von Mitgliedern empfangen] in den Team-Einstellungen. Wähle die von einem Mitglied gesendete Datei (`.tafrec`; [Kapitel 12 „Meine Leistungen senden“](#meine-leistungen-senden)), und es öffnet sich ein Bildschirm, um **die Leistungen einzeln zu prüfen**, bevor sie den Team-Leistungen hinzugefügt werden.
+Im Bearbeitungsmodus [Leistungen von Mitgliedern empfangen] unter [Leistungen senden & empfangen]. Wähle die von einem Mitglied gesendete Datei (`.tafrec`; [Kapitel 12 „Meine Leistungen senden“](#meine-leistungen-senden)), und es öffnet sich ein Bildschirm, um **die Leistungen einzeln zu prüfen**, bevor sie den Team-Leistungen hinzugefügt werden.
 
 <img src="images/71-merge-join-request.png" width="260" alt="Beitrittsanfrage">
 
-Ist die Datei eine **Beitrittsanfrage**, steht oben „Beitrittsanfrage“. Lege fest, welches Mitglied es ist („Absender“ unten), und tippe **ohne Leistungen zu markieren auf [Als Mitglied registrieren]**, um es als Mitglied zu registrieren (mitgeschickte Leistungen kannst du markieren und gleich hinzufügen). Verteile danach die Team-Daten ([Team-Daten verteilen](#team-daten-verteilen)).
+Ist die Datei eine **Beitrittsanfrage**, steht oben „Beitrittsanfrage“. Lege fest, welches Mitglied es ist („Absender“ unten), und tippe auf **[Als Mitglied registrieren]**, um es als Mitglied zu registrieren. Mitgeschickte Leistungen sind **von Anfang an angehakt und werden mit aufgenommen** (nur registrieren: Haken entfernen und [Als Mitglied registrieren] tippen). Verteile danach die Team-Daten ([Team-Daten verteilen](#team-daten-verteilen)).
 
 - **Absender**: Name, Geschlecht und Geburtsdatum. Entscheide, **wessen Leistungen das sind**
   - Bei einem Mitglied, dessen Leistungen du schon einmal übernommen hast (oder das deine weitergegebenen Team-Daten erhalten hat), **wird es automatisch entschieden** (über die Mitglieds-ID zugeordnet; dieselbe Person, auch wenn sich der Name geändert hat)
@@ -719,9 +735,11 @@ Ist die Datei eine **Beitrittsanfrage**, steht oben „Beitrittsanfrage“. Lege
   - Weicht der Name des gewählten Mitglieds vom gesendeten Namen ab, wähle **den in den Team-Leistungen gezeigten Namen**: den registrierten oder den gesendeten Namen
   - Passt niemand, nutze [Als Mitglied hinzufügen] (wird mit gesendetem Namen, Geschlecht und Geburtsdatum hinzugefügt)
 - **Wettkämpfe**: werden mit dem Team-Wettkampf gleichen Namens und gleicher Daten zusammengeführt oder, falls keiner existiert, als offizieller Wettkampf hinzugefügt. **Überschneidet sich ein Wettkampf auch nur um einen Tag** (auch mit anderem Namen oder anderen Daten), kannst du wählen, sie dort zusammenzuführen
-- **Leistungen**: Hake die Leistungen an, die dem Team hinzugefügt werden (zu Beginn ist keine angehakt; es gibt auch [Alle auswählen])
+- **Leistungen**: Hake die Leistungen an, die dem Team hinzugefügt werden (**zu Beginn sind alle aufnehmbaren Leistungen angehakt**; es gibt auch [Alle abwählen] und [Alle auswählen])
+  - Wurden Leistungen gesendet, aber keine ist angehakt, erscheint ein Hinweis (auch bei der Bestätigung von [Als Mitglied registrieren])
   - **Leistungen, die schon im Team sind** (gleiches Mitglied, Disziplin, Wettkampf, Runde, Leistung, Wind und Zeitnahme), und **Leistungen in Disziplinen, die das Team nicht hat**, zeigen den Grund und lassen sich nicht wählen
   - Gibt es einen **Nachweis**, öffnet [Quelle öffnen (Ziel)] den Browser (**du siehst vor dem Tippen, wohin es geht**; geöffnet werden nur http und https), und das Tippen auf ein Foto zeigt es groß. **Nachweise werden nicht in den Team-Leistungen aufbewahrt**
+- **[Ins Team aufnehmen] lässt sich erst tippen, wenn du bis unten gescrollt und die Leistungen geprüft hast** (auf der Schaltfläche steht „Bis unten prüfen“). Passt alles auf den Bildschirm, geht es sofort
 - Mit [Ins Team aufnehmen] prüfst du die hinzuzufügenden Mitglieder, die zu ändernden Namen, die hinzuzufügenden Wettkämpfe und die Anzahl der Leistungen, bevor sie hinzugefügt werden
 - Eine Datei für ein anderes Team, eine Datei, die keine Mitgliederleistungen enthält, oder **eine manipulierte Datei** (eine Quelle, die nicht http oder https ist, mehr als 5 Fotos oder Fotos über 10 MB) zeigt „Import nicht möglich“ mit dem Grund
 - Konnte nicht hinzugefügt werden (etwa weil ein Mitglied gelöscht wurde, während der Bildschirm offen war), meldet eine Nachricht, dass es nicht dem Team hinzugefügt werden konnte. Das Team ändert sich nicht
@@ -734,7 +752,7 @@ Ist die Datei eine **Beitrittsanfrage**, steht oben „Beitrittsanfrage“. Lege
 
 Gibt die gesammelten Team-Daten (Mitglieder, Wettkämpfe, Leistungen und Team-Disziplinen) an die Mitglieder weiter.
 
-- Im Bearbeitungsmodus [Team-Daten verteilen] in den Team-Einstellungen (**nur Standard**; [Kapitel 8 „Tarif“](#tarif)). Gib zweimal ein **Verteilungspasswort** ein (das Passwort, mit dem Mitglieder die Datei öffnen; mindestens 4 Zeichen) und tippe auf [Verteilen]; der Teilen-Bildschirm des Handys öffnet sich (die Datei heißt `<Teamname>.tafteam`)
+- Im Bearbeitungsmodus [Team-Daten verteilen] unter [Leistungen senden & empfangen] (**nur Standard**; [Kapitel 8 „Tarif“](#tarif)). Gib zweimal ein **Verteilungspasswort** ein (das Passwort, mit dem Mitglieder die Datei öffnen; mindestens 4 Zeichen) und tippe auf [Verteilen]; der Teilen-Bildschirm des Handys öffnet sich (die Datei heißt `<Teamname>.tafteam`)
 - Die Datei ist mit dem Verteilungspasswort verschlüsselt; wer es nicht kennt, kann sie nicht lesen
 - Das Verteilungspasswort ist **für Mitglieder**. Wähle es anders als das Team-Admin-Passwort (wären sie gleich, könnten Mitglieder den Bearbeitungsmodus starten). **Teile es auf anderem Weg als die Datei mit (zum Beispiel persönlich)**
 - **Sie enthält Namen und Geburtsdaten der Mitglieder; sende sie also nur innerhalb des Teams**
@@ -745,7 +763,7 @@ Gibt die gesammelten Team-Daten (Mitglieder, Wettkämpfe, Leistungen und Team-Di
 
 <img src="images/14-team-rename.png" width="260" alt="Team umbenennen">
 
-Im Bearbeitungsmodus [Team umbenennen] in den Team-Einstellungen. Gib den neuen Teamnamen ein und tippe auf [Ändern] (das Passwort wurde beim Starten des Bearbeitungsmodus geprüft und wird nicht erneut abgefragt).
+Tippe im Bearbeitungsmodus oben in den Team-Einstellungen auf den Teamnamen (beim reinen Ansehen wird der Name nur angezeigt und lässt sich nicht antippen). Gib den neuen Teamnamen ein und tippe auf [Ändern] (das Passwort wurde beim Starten des Bearbeitungsmodus geprüft und wird nicht erneut abgefragt).
 
 ### Team-Admin-Passwort ändern
 {: id="team-admin-passwort-ändern"}
@@ -768,7 +786,7 @@ In der Reihenfolge, in der ein Mitglied sie nutzt: von der Beitrittsanfrage übe
 
 **Um einem Team beizutreten, sende zuerst eine [Beitrittsanfrage].** Name, Geschlecht und Geburtsdatum gehen an den Admin, der dich als Mitglied registriert ([Kapitel 11 „Leistungen von Mitgliedern empfangen“](#leistungen-von-mitgliedern-empfangen)). **Das geht auch ganz ohne Leistungen**, sodass auch Trainer und andere ohne Leistungen so Mitglied werden können.
 
-- Öffne sie über [Beitrittsanfrage] in „︙“ oben rechts in der Teamliste (hast du die Team-Daten schon, auch über das Menü einer Zeile oder die Team-Einstellungen). Wähle [An Team senden] (**hast du die Team-Daten noch nicht erhalten**, „Ein Team, dessen Daten du noch nicht erhalten hast“)
+- Öffne sie über [Beitrittsanfrage] in „︙“ oben rechts in der Teamliste (hast du die Team-Daten schon, auch über das Menü einer Zeile oder [Leistungen senden & empfangen]). Wähle [An Team senden] (**hast du die Team-Daten noch nicht erhalten**, „Ein Team, dessen Daten du noch nicht erhalten hast“)
 - Hast du Leistungen zu senden, kannst du sie wie bei [Meine Leistungen senden](#meine-leistungen-senden) auswählen und mitschicken. Sonst sende sie ohne Markierung
 - [Anfrage senden] öffnet den Teilen-Bildschirm des Handys. Sende sie an den Admin
 - **Wenn du die Team-Daten importierst, in denen dich der Admin registriert und die er verteilt hat, wirst du mit diesem Mitglied verknüpft ([Das Mitglied, das du bist](#das-mitglied-das-du-bist)) und aus [Beitrittsanfrage] wird [Meine Leistungen senden].** Bis dahin bleibt es [Beitrittsanfrage] (du darfst sie erneut senden)
@@ -778,7 +796,7 @@ In der Reihenfolge, in der ein Mitglied sie nutzt: von der Beitrittsanfrage übe
 
 <img src="images/36-team-open.png" width="260" alt="Verteilungspasswort"> <img src="images/34-team-import.png" width="260" alt="Dieses Team auf dem Gerät überschreiben?">
 
-Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (auch über das Menü einer Zeile oder die Team-Einstellungen) die Datei vom Admin (`.tafteam`) und gib das **Verteilungspasswort** ein (ist es falsch, meldet eine Nachricht das).
+Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (auch über das Menü einer Zeile oder [Leistungen senden & empfangen]) die Datei vom Admin (`.tafteam`) und gib das **Verteilungspasswort** ein (ist es falsch, meldet eine Nachricht das).
 
 - Bei einem Team, das noch nicht auf dem Gerät ist, erscheint „Dieses Team importieren?“. [Importieren] fügt es der Liste hinzu
 - **Ist dasselbe Team schon vorhanden, erscheint „Dieses Team auf dem Gerät überschreiben?“ mit der Anzahl der Mitglieder und Leistungen jetzt und in den erhaltenen Daten.** [Überschreiben] ersetzt das Team auf dem Gerät durch die erhaltenen Daten (zum vorherigen Stand kommst du im Teambildschirm über „︙“ → [Rückgängig] zurück, [Kapitel 13](#rückgängig-und-wiederholen-im-team); deine eigenen Leistungen ändern sich nicht). Prüfe die Zahlen, damit du nicht mit älteren Daten überschreibst
@@ -810,7 +828,7 @@ Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (a
 - Hast du noch weder eine Beitrittsanfrage noch Leistungen gesendet, wirst du nicht verknüpft (importieren kannst du trotzdem)
 - **Hat der Admin dich mit jemand anderem verknüpft (etwa einem Mitglied gleichen Namens)**:
   - Bemerkt es der Admin, wählt er mit [Anderes Mitglied wählen] neu und gibt die Team-Daten erneut weiter; **beim Import wirst du automatisch mit dem richtigen Mitglied neu verknüpft** (du musst nichts tun)
-  - Bemerkst du es, tippe auf [Dieses Mitglied bin nicht ich]. Es befindet sich unter „Leistungen teilen“ in den Team-Einstellungen (neben Name, Geschlecht und Geburtsdatum des verknüpften Mitglieds) und in „Deine Leistungen importieren?“ oben. Die Verknüpfung wird gelöst, und beim nächsten Import wirst du nicht mit diesem Mitglied verknüpft. **Sag dem Team-Admin Bescheid**, damit er deine Leistungen erneut übernimmt
+  - Bemerkst du es, tippe auf [Dieses Mitglied bin nicht ich]. Es befindet sich unter „Allgemein“ in den Team-Einstellungen (neben Name, Geschlecht und Geburtsdatum des verknüpften Mitglieds) und in „Deine Leistungen importieren?“ oben. Die Verknüpfung wird gelöst, und beim nächsten Import wirst du nicht mit diesem Mitglied verknüpft. **Sag dem Team-Admin Bescheid**, damit er deine Leistungen erneut übernimmt
   - Beim Tippen wirst du gebeten, das Lösen der Verknüpfung mit diesem Mitglied zu bestätigen (versehentlich getippt, lässt es sich nicht rückgängig machen). Um sie nach dem Lösen wiederherzustellen, lösche das Team und importiere es erneut
   - [Dieses Mitglied bin nicht ich] ist **für Admins nicht sichtbar** (sie entscheiden über die Verknüpfungen)
 
@@ -829,7 +847,7 @@ Lass das Feld leer und tippe auf [Übernehmen], um zu deinem Profilnamen zurück
 
 Sendet deine Leistungen an den Team-Admin. Der Admin prüft sie und fügt sie den Team-Leistungen hinzu ([Kapitel 11 „Leistungen von Mitgliedern empfangen“](#leistungen-von-mitgliedern-empfangen)). **Bis du als Mitglied registriert bist, steht hier [Beitrittsanfrage]** ([Beitrittsanfrage](#beitrittsanfrage)).
 
-- Öffne es mit [Meine Leistungen senden] unter „︙“ oben rechts in der Teamliste, im Menü einer Zeile oder in den Team-Einstellungen. Wähle [An Team senden] (**hast du die Team-Daten noch nicht erhalten**, „Ein Team, dessen Daten du noch nicht erhalten hast“)
+- Öffne es mit [Meine Leistungen senden] unter „︙“ oben rechts in der Teamliste, im Menü einer Zeile oder unter [Leistungen senden & empfangen]. Wähle [An Team senden] (**hast du die Team-Daten noch nicht erhalten**, „Ein Team, dessen Daten du noch nicht erhalten hast“)
 - **Der gesendete Name** ist dein registrierter Name in diesem Team (oder dein Profilname, wenn du keinen festgelegt hast). Geschlecht und Geburtsdatum werden mitgesendet
   - **Bist du mit dem Mitglied, das du bist, verknüpft, werden Name, Geschlecht und Geburtsdatum nicht gesendet** („Senden mit deiner Mitglieds-ID“ wird angezeigt)
 - Wähle **[Von] – [Bis]** (Monate), und die Leistungen der Wettkämpfe, die in diesem Zeitraum beginnen, werden **nach Wettkampf** aufgeführt. Zu Beginn ist es **die aktuelle Saison** (April bis zu diesem Monat)
@@ -869,7 +887,7 @@ Wenn du ein Team löschst, wird der Stand vor dem Löschen auf diesem Gerät auf
 
 <img src="images/15-team-delete.png" width="260" alt="Team löschen">
 
-[Team löschen] in den Team-Einstellungen. **Alle Mitglieder und Leistungen des Teams auf diesem Gerät werden gelöscht** (der Stand vor dem Löschen wird aufbewahrt und lässt sich mit [Gelöschtes Team wiederherstellen](#gelöschtes-team-wiederherstellen) zurückholen).
+[Team löschen] in den Team-Einstellungen ([Team verlassen], wenn du kein Admin bist). **Alle Mitglieder und Leistungen des Teams auf diesem Gerät werden gelöscht** (der Stand vor dem Löschen wird aufbewahrt und lässt sich mit [Gelöschtes Team wiederherstellen](#gelöschtes-team-wiederherstellen) zurückholen).
 
 - **Admins geben das Team-Admin-Passwort ein und tippen auf [Löschen]** (um Fehler zu vermeiden)
-- Andere (Mitglieder und Helfer) können es nach einer einfachen Bestätigungsmeldung löschen. Gibt der Admin die Team-Daten erneut weiter, kannst du es wieder importieren
+- Bei anderen (Mitgliedern und Helfern) steht [Team verlassen]; nach der Bestätigung „Dieses Team verlassen?“ tippen sie auf [Verlassen]. Gibt der Admin die Team-Daten erneut weiter, kannst du es wieder importieren

@@ -188,8 +188,9 @@ Open it from "︙" at the top right of the record list → [Competitions] (on th
   - For a one-day competition, leave the end date alone. Change [End date] only for competitions of two days or more
   - The type is Official, Unofficial or Practice (an official meet is Official)
   - **Tap the venue field to see the venues you have entered before as suggestions** (venues of newer competitions first; typing narrows them to venues containing what you type). Tap one to fill it in. If the venue is not in the list, just type it. On the team screen, the venues of that team's competitions are shown
+  - **The competition name field also suggests the names you have entered before** (used the same way as the venue). Handy for entering a yearly competition under the same name
 
-<img src="images/68-competition-place.png" width="260" alt="Venue suggestions">
+<img src="images/68-competition-place.png" width="260" alt="Venue suggestions"> <img src="images/77-competition-name.png" width="260" alt="Competition name suggestions">
 
 - **Long-press a row and choose [Copy and add] to add a new competition copied from it** (just like long-pressing a record). Use it to copy last season's competition and change only the dates.
   A "Copy and add" screen opens with the name, start date, end date, venue and type filled in; change the dates (and name) and tap [Add]. The original competition does not change. [Edit] in the long-press menu does the same as tapping the row
@@ -527,7 +528,7 @@ Open it with [Team records] in the bar at the bottom. The teams on the device ar
 - The circle on the left of a row is the team's **theme color** (see "Theme color" below)
 - **Teams where you are an admin show an "Admin" mark** ([chapter 11 "Choosing admins"](#choosing-admins)). If you were chosen as an admin but are on Free, "Admin (Standard required)" is shown faintly
 - "Registered name" under the row is **your name in this team** ([chapter 12 "Registered name"](#registered-name)). If you have not set one, it is your profile name
-- The menu (︙) on the right of a row only has [Send my records] and [Import team data], which members use often (they are also in the team settings). Importing from here **accepts only that team's data** (a file for a different team shows "Cannot import"). **If you are not registered in that team yet, it shows [Request to join] instead of [Send my records]** ([chapter 12 "Request to join"](#request-to-join)).
+- The menu (︙) on the right of a row only has [Send my records] and [Import team data], which members use often (they are also in [Send & receive records]). Importing from here **accepts only that team's data** (a file for a different team shows "Cannot import"). **If you are not registered in that team yet, it shows [Request to join] instead of [Send my records]** ([chapter 12 "Request to join"](#request-to-join)).
 - "︙" at the top right has [Send my records] and [Reorder]. **If you are not registered in any team yet, it shows [Request to join]** (you can send it even before receiving team data)
 
 <img src="images/69-teams-more.png" width="260" alt="The team list menu"> <img src="images/61-team-add.png" width="260" alt="The [＋] menu">
@@ -561,9 +562,24 @@ The bar at the bottom stays on the team screen ([Team records] is highlighted). 
 - [Undo] [Redo]: cancel or redo the last action. For admins they are shown only in edit mode ([chapter 13 "Undo and redo in a team"](#undo-and-redo-in-a-team))
 - [Edit mode] ([Back to view only] while in edit mode): [chapter 11 "Edit mode"](#edit-mode)
 - [Rankings]: see "Rankings" below
+- [Send & receive records]: see "Send & receive records" below
 - [Team settings]: see "Team settings" below
 
 **At first it is view only**: there is no [＋] for adding records, and tapping a row does not open editing. Members and competitions are view only too. **Personal bests are only on the personal screens** ([chapter 4](#4-personal-bests); they are not shown on the team screen).
+
+### Send & receive records
+{: id="send--receive-records"}
+
+<img src="images/78-record-transfer.png" width="260" alt="Send & receive records"> <img src="images/79-record-transfer-edit.png" width="260" alt="Send & receive records (edit mode)">
+
+Open it with "︙" at the top right of the team screen → [Send & receive records]. It lists the items for exchanging files with the team.
+
+| Group | Items | Shown | Password |
+|---|---|---|---|
+| Members | [Send my records](#send-my-records) (until you are registered, [Request to join](#request-to-join)), [Import team data](#import-team-data) | Always | Not needed |
+| Admin | [Receive members' records](#receive-members-records), [Distribute team data](#distribute-team-data) | **In edit mode** | Already checked by edit mode |
+
+- [Import team data] closes the team screen after you confirm and is carried out in the team list. Meanwhile “Importing…” is shown (nothing else can be done until it finishes)
 
 ### Team settings
 {: id="team-settings"}
@@ -574,15 +590,15 @@ Open it with "︙" at the top right of the team screen → [Team settings]. The 
 
 | Group | Items | Shown | Password |
 |---|---|---|---|
-| General | [Members](#members), [Competitions](#5-the-competition-list), [Custom events](#team-events), [Theme color](#theme-color) | Always (adding, editing and deleting members, competitions and events needs edit mode) | Not needed |
-| Sharing records | [Import team data](#import-team-data), [Send my records](#send-my-records) (until you are registered, [Request to join](#request-to-join)), [Registered name](#registered-name), [This member is not me](#the-member-who-is-you) (when linked; not shown to admins) | Always | Not needed |
-| Edit mode | [Receive members' records](#receive-members-records), [Distribute team data](#distribute-team-data), [Rename team](#rename-team), [Edit on a PC (CSV)](#7-edit-on-a-pc-csv) | **In edit mode** | Already checked by edit mode |
-| Admin | [Change team admin password](#change-team-admin-password) | **Admins** (even outside edit mode) | The current password is not needed |
-| Team data on this device | [Delete team](#delete-team) | Always | **Admins enter the team admin password**. Others only confirm |
+| General | Team name (in edit mode, tap it to [Rename team](#rename-team)), [Registered name](#registered-name), [This member is not me](#the-member-who-is-you) (when linked; not shown to admins), [Theme color](#theme-color) | Always | Not needed |
+| Team data | [Members](#members), [Competitions](#5-the-competition-list), [Custom events](#team-events) | Always (adding, editing and deleting need edit mode) | Not needed |
+| Team data | [Edit on a PC (CSV)](#7-edit-on-a-pc-csv) | **In edit mode** | Already checked by edit mode |
+| Team data | [Change team admin password](#change-team-admin-password) | **Admins** (even outside edit mode) | The current password is not needed |
+| Team data | [Delete team](#delete-team) (if you are not an admin, [Leave team]) | Always | **Admins enter the team admin password**. Others only confirm |
 
 - A name or theme color changed in the settings shows on the team screen right away
-- If you were chosen as an admin but are on Free, the "Admin" section says that you have been made an admin but cannot act as one on Free (except for teams you created), and that you need Standard to act as an admin
-- [Import team data] and [Delete team] close the team screen after you confirm and are carried out in the team list. Meanwhile “Importing…” or “Deleting…” is shown (nothing else can be done until it finishes)
+- If you were chosen as an admin but are on Free, a note in place of [Change team admin password] says that you have been made an admin but cannot act as one on Free (except for teams you created), and that you need Standard to act as an admin
+- [Delete team] ([Leave team]) closes the team screen after you confirm and is carried out in the team list. Meanwhile “Deleting…” (“Leaving…” when leaving) is shown, and at the end “Deleted “team name”” (“Left “team name””) (nothing else can be done until it finishes)
 
 ### Theme color
 {: id="theme-color"}
@@ -704,11 +720,11 @@ In edit mode, tap [＋] at the bottom right (or [＋] on a competition heading).
 
 <img src="images/40-merge-member.png" width="260" alt="Sender and member"> <img src="images/41-merge-records.png" width="260" alt="Checking the records">
 
-In edit mode, [Receive members' records] in the team settings. Choose the file a member sent (`.tafrec`; [chapter 12 "Send my records"](#send-my-records)) and a screen opens for **checking the records one by one** before adding them to the team records.
+In edit mode, [Receive members' records] in [Send & receive records]. Choose the file a member sent (`.tafrec`; [chapter 12 "Send my records"](#send-my-records)) and a screen opens for **checking the records one by one** before adding them to the team records.
 
 <img src="images/71-merge-join-request.png" width="260" alt="Request to join">
 
-If the file is a **request to join**, "Request to join" is shown at the top. Decide which member it is ("Sender" below) and tap **[Register as member] without marking any records** to register them as a member (if records came with it, you can mark them and add them too). After registering, hand out the team data ([Distribute team data](#distribute-team-data)).
+If the file is a **request to join**, "Request to join" is shown at the top. Decide which member it is ("Sender" below) and tap **[Register as member]** to register them as a member. If records came with it, **they are ticked from the start and added too** (to only register, untick them and tap [Register as member]). After registering, hand out the team data ([Distribute team data](#distribute-team-data)).
 
 - **Sender**: name, gender and date of birth. Decide **whose records these are**
   - For a member whose records you merged before (or who received team data you handed out), **it is decided automatically** ("Matched by member ID"; the same person even if the name changed)
@@ -720,9 +736,11 @@ If the file is a **request to join**, "Request to join" is shown at the top. Dec
   - If the chosen member's name differs from the sent name, choose **the name shown in team records**: the registered name or the sent name
   - If nobody matches, use [Add as a member] (added with the sent name, gender and date of birth)
 - **Competitions**: merged into the team competition with the same name and dates, or added as an official competition if there is none. If a competition **overlaps by even one day** (even with a different name or dates), you can choose to merge into it
-- **Records**: tick the records to add to the team (none are ticked at first; there is also [Select all])
+- **Records**: tick the records to add to the team (**all records that can be added are ticked at first**; there are also [Deselect all] and [Select all])
+  - If records were sent but none are ticked, a warning says none are ticked (it also appears when confirming [Register as member])
   - **Records already in the team** (same member, event, competition, round, result, wind and timing) and **records in events the team does not have** show the reason and cannot be chosen
   - If there is **evidence**, [Open source (destination)] opens the browser (**you can see where it goes before tapping**; only http and https are opened), and tapping a photo shows it large. **Evidence is not kept in the team records**
+- **[Add to team] cannot be tapped until you scroll to the bottom and check the records** (the button says "Scroll to the bottom to check"). If everything fits on the screen, you can tap it right away
 - With [Add to team], you check the members to add, names to change, competitions to add and the number of records before they are added
 - A file for another team, a file that is not members' records, or **a file that was tampered with** (a source that is not http or https, more than 5 photos or photos over 10 MB) shows "Cannot import" with the reason
 - If it could not be added (for example, a member was deleted while the screen was open), a message says it could not be added to the team. The team does not change
@@ -735,7 +753,7 @@ If the file is a **request to join**, "Request to join" is shown at the top. Dec
 
 Hands out the collected team data (members, competitions, records and team events) to members.
 
-- In edit mode, [Distribute team data] in the team settings (**Standard only**; [chapter 8 "Plan"](#plan)). Enter a **distribution password** (the password members use to open the file; at least 4 characters) twice and tap [Distribute]; the phone's share screen opens (the file is `<team name>.tafteam`)
+- In edit mode, [Distribute team data] in [Send & receive records] (**Standard only**; [chapter 8 "Plan"](#plan)). Enter a **distribution password** (the password members use to open the file; at least 4 characters) twice and tap [Distribute]; the phone's share screen opens (the file is `<team name>.tafteam`)
 - The file is encrypted with the distribution password, so people who do not know it cannot read it
 - The distribution password is **for members**. Make it different from the team admin password (if they were the same, members could enter edit mode). **Tell it in a different way from the file (in person, for example)**
 - **It contains members' names and dates of birth, so send it only within the team**
@@ -746,7 +764,7 @@ Hands out the collected team data (members, competitions, records and team event
 
 <img src="images/14-team-rename.png" width="260" alt="Rename team">
 
-In edit mode, [Rename team] in the team settings. Enter the new team name and tap [Change] (the password was checked when entering edit mode, so it is not asked again).
+In edit mode, tap the team name at the top of the team settings (when only viewing, the name is just shown and cannot be tapped). Enter the new team name and tap [Change] (the password was checked when entering edit mode, so it is not asked again).
 
 ### Change team admin password
 {: id="change-team-admin-password"}
@@ -769,7 +787,7 @@ In the order a member uses them, from sending a request to join to receiving tea
 
 **To join a team, first send a [Request to join].** Your name, gender and date of birth reach the admin, who registers you as a member ([chapter 11 "Receive members' records"](#receive-members-records)). **You can send it even with no records**, so coaches and others without records can become members this way.
 
-- Open it with [Request to join] in "︙" at the top right of the team list (if you already have the team data, also from a row's menu or the team settings). Choose [Send to team] (**if you have not received the team data yet**, "A team whose data you have not received yet")
+- Open it with [Request to join] in "︙" at the top right of the team list (if you already have the team data, also from a row's menu or [Send & receive records]). Choose [Send to team] (**if you have not received the team data yet**, "A team whose data you have not received yet")
 - If you have records to send, you can choose them and send them too, as in [Send my records](#send-my-records). Otherwise send it with nothing marked
 - [Send request] opens your phone's share screen. Send it to the admin
 - **When you import the team data the admin registered you in and handed out, you are linked to that member ([The member who is you](#the-member-who-is-you)) and [Request to join] becomes [Send my records].** Until then it stays [Request to join] (you may send it again)
@@ -779,7 +797,7 @@ In the order a member uses them, from sending a request to join to receiving tea
 
 <img src="images/36-team-open.png" width="260" alt="Distribution password"> <img src="images/34-team-import.png" width="260" alt="Overwrite the team?">
 
-From [＋] at the bottom right of the team list → [Import team data] (also from a row's menu or the team settings), choose the file from the admin (`.tafteam`) and enter the **distribution password** (if it is wrong, a message says so).
+From [＋] at the bottom right of the team list → [Import team data] (also from a row's menu or [Send & receive records]), choose the file from the admin (`.tafteam`) and enter the **distribution password** (if it is wrong, a message says so).
 
 - For a team not yet on the device, "Import this team?" appears. [Import] adds it to the list
 - **If the same team is already there, "Overwrite this team on the device?" appears with the number of members and records now and in the received data.** [Overwrite] replaces the team on the device with the received data (you can go back to the team as it was before with [Undo] in the team screen’s “︙”, [chapter 13](#undo-and-redo-in-a-team); your own records do not change). Check the numbers so that you do not overwrite with older data
@@ -811,7 +829,7 @@ From [＋] at the bottom right of the team list → [Import team data] (also fro
 - If you have sent neither a request to join nor records yet, you are not linked (you can still import)
 - **If the admin linked you to someone else (a member with the same name, for example)**:
   - If the admin notices, chooses again with [Choose another member] and hands out the team data again, **you are re-linked to the right member automatically when you import it** (you do not need to do anything)
-  - If you notice, tap [This member is not me]. It is in "Sharing records" in the team settings (next to the linked member's name, gender and date of birth) and in "Import your records?" above. The link is removed, and you will not be linked to that member the next time you import. **Tell the team admin** so they can merge your records again
+  - If you notice, tap [This member is not me]. It is in "General" in the team settings (next to the linked member's name, gender and date of birth) and in "Import your records?" above. The link is removed, and you will not be linked to that member the next time you import. **Tell the team admin** so they can merge your records again
   - Tapping it asks you to confirm removing the link to this member (it cannot be undone if tapped by mistake). To restore it after removing it, delete the team and import it again
   - [This member is not me] is **not shown to admins** (they are the ones who decide the links)
 
@@ -830,7 +848,7 @@ Leave it empty and tap [Set] to go back to your profile name. **The name you typ
 
 Sends your records to the team admin. The admin checks them and adds them to the team records ([chapter 11 "Receive members' records"](#receive-members-records)). **Until you are registered as a member, this is [Request to join]** ([Request to join](#request-to-join)).
 
-- Open it with [Send my records] in "︙" at the top right of the team list, in a row's menu, or in the team settings. Choose [Send to team] (**if you have not received the team data yet**, "A team whose data you have not received yet")
+- Open it with [Send my records] in "︙" at the top right of the team list, in a row's menu, or in [Send & receive records]. Choose [Send to team] (**if you have not received the team data yet**, "A team whose data you have not received yet")
 - **The name sent** is your registered name in this team (or your profile name if you have not set one). Your gender and date of birth are sent with it
   - **If you are linked to the member who is you, your name, gender and date of birth are not sent** ("Sending with your member ID" is shown)
 - Choose **[From] – [To]** (months) and the records of competitions starting in that range are listed **by competition**. At first it is **the current season** (April to this month)
@@ -870,7 +888,7 @@ When you delete a team, the version from before deleting is kept on this device 
 
 <img src="images/15-team-delete.png" width="260" alt="Delete team">
 
-[Delete team] in the team settings. **All members and records of the team on this device are deleted** (the version from before deleting is kept and can be brought back with [Restore a deleted team](#restore-a-deleted-team)).
+[Delete team] in the team settings ([Leave team] if you are not an admin). **All members and records of the team on this device are deleted** (the version from before deleting is kept and can be brought back with [Restore a deleted team](#restore-a-deleted-team)).
 
 - **Admins enter the team admin password and tap [Delete]** (to avoid mistakes)
-- Others (members and helpers) can delete it after just a confirmation message. If the admin hands out the team data again, you can import it again
+- For others (members and helpers) it shows [Leave team]; after just the confirmation “Leave this team?” they can tap [Leave]. If the admin hands out the team data again, you can import it again
