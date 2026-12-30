@@ -51,7 +51,7 @@ Beim ersten Öffnen der App erscheint eine Anleitung mit drei Seiten.
 2. **[So funktioniert’s]**: wie du Leistungen einträgst, „︙“ oben rechts und die Nutzung im Team. [Anleitung] öffnet diese Anleitung. [Profil eingeben]
 3. **[Profil]**: Gib deinen **Namen, dein Geburtsdatum und dein Geschlecht** ein und tippe auf [Speichern], um die Liste der Leistungen zu öffnen
 
-Mit ← oben links oder der Zurück-Taste des Telefons gehst du eine Seite zurück.
+Mit ← oben links oder der Zurück-Taste des Telefons gehst du eine Seite zurück. Du kannst auch nach links oder rechts wischen, um zu blättern.
 
 In dieser App trägst du nur deine eigenen Leistungen ein
 (Team-Leistungen werden auf dem Teambildschirm eingetragen; siehe [Teil 2](#teil-2-leistungen-im-team-verwalten)).
@@ -583,7 +583,7 @@ Die Leiste unten bleibt auf dem Teambildschirm ([Team-Leistungen] ist hervorgeho
 | Gruppe | Einträge | Sichtbar | Passwort |
 |---|---|---|---|
 | Mitglieder | [Meine Leistungen senden](#meine-leistungen-senden) (bis du registriert bist: [Beitrittsanfrage](#beitrittsanfrage)), [Team-Daten importieren](#team-daten-importieren) | Immer | Nicht nötig |
-| Admin | [Leistungen von Mitgliedern empfangen](#leistungen-von-mitgliedern-empfangen), [Team-Daten verteilen](#team-daten-verteilen) | **Im Bearbeitungsmodus** | Bereits im Bearbeitungsmodus geprüft |
+| Admin | [Leistungen von Mitgliedern empfangen](#leistungen-von-mitgliedern-empfangen), [Team-Daten zusammenführen](#team-daten-zusammenführen), [Team-Daten verteilen](#team-daten-verteilen) | **Im Bearbeitungsmodus** | Bereits im Bearbeitungsmodus geprüft |
 
 - [Team-Daten importieren] schließt nach der Bestätigung den Teambildschirm und wird in der Teamliste ausgeführt. Währenddessen wird „Wird importiert…“ angezeigt (bis zum Ende ist nichts anderes möglich)
 
@@ -763,6 +763,28 @@ Gibt die gesammelten Team-Daten (Mitglieder, Wettkämpfe, Leistungen und Team-Di
 - Das Verteilungspasswort ist **für Mitglieder**. Wähle es anders als das Team-Admin-Passwort (wären sie gleich, könnten Mitglieder den Bearbeitungsmodus starten). **Teile es auf anderem Weg als die Datei mit (zum Beispiel persönlich)**
 - **Sie enthält Namen und Geburtsdaten der Mitglieder; sende sie also nur innerhalb des Teams**
 - Wie Mitglieder sie importieren: [Kapitel 12 „Team-Daten importieren“](#team-daten-importieren)
+
+
+### Team-Daten zusammenführen
+{: id="team-daten-zusammenführen"}
+
+<img src="images/82-team-merge.png" width="260" alt="Team-Daten zusammenführen">
+
+Wenn mehrere Admins oder Helfer Leistungen eintragen, übernehmen Sie von jemand anderem verteilte Team-Daten, **ohne die auf diesem Gerät eingetragenen Leistungen zu verlieren**. [Team-Daten importieren] ersetzt das Team auf diesem Gerät durch die empfangenen Daten, sodass nur hier eingetragene Leistungen verloren gingen.
+
+- Im Bearbeitungsmodus [Team-Daten zusammenführen] unter [Leistungen senden & empfangen]. Wählen Sie die empfangene Datei (`.tafteam`) und geben Sie das Verteilungspasswort ein (eine Datei eines anderen Teams wird abgelehnt)
+- **Vor dem Zusammenführen werden die Änderungen aufgelistet**, unter 3 Überschriften
+  - **Hinzugefügt**: was nur in den empfangenen Daten ist
+  - **Geändert**: was in beiden ist, aber unterschiedlich. „Dieses Gerät: …“ und „Empfangen: …“ stehen nebeneinander
+  - **Gelöscht**: was die Person, die die Daten verteilt hat, gelöscht hat
+- Eine Leistung steht in einer Zeile: „Wettkampf, Datum, Disziplin, Athlet, Leistung, Wind …“. Unterschiede bei Mitgliedern, Wettkämpfen, Disziplinen, Teamname und Team-Admin-Passwort werden ebenfalls aufgelistet
+- Zuerst ist alles angehakt (wie die empfangenen Daten). **Entfernen Sie das Häkchen bei allem, was Sie nicht möchten.** Ein nicht angehaktes „Geändert“ bleibt wie auf diesem Gerät, ein nicht angehaktes „Gelöscht“ bleibt erhalten
+  - Wettkämpfe und Mitglieder, die eine ausgewählte Leistung braucht, lassen sich nicht abwählen („Wird mit hinzugefügt, weil eine ausgewählte Leistung es braucht“)
+- Tippen Sie auf [Zusammenführen]. Was nur auf diesem Gerät ist und was auf diesem Gerät gelöscht wurde, bleibt unverändert (die Anzahl steht unter der Liste)
+- Mit „︙“ → [Rückgängig] auf dem Team-Bildschirm kommen Sie zum Stand vor dem Zusammenführen zurück ([Kapitel 13](#rückgängig-und-wiederholen-im-team))
+- Wird etwas, das gelöscht werden soll, noch von verbleibenden Leistungen verwendet, bleibt es erhalten und wird in einer Meldung aufgeführt. Bliebe kein Admin übrig, erscheint „Zusammenführen nicht möglich“ und nichts ändert sich
+- Gibt es keine Unterschiede, erscheint „Gleich wie die Daten auf diesem Gerät“
+- Verteilen Sie die Team-Daten danach erneut, damit die anderen auch die Leistungen dieses Geräts erhalten (sie übernehmen sie ebenfalls mit [Team-Daten zusammenführen])
 
 ### Team umbenennen
 {: id="team-umbenennen"}

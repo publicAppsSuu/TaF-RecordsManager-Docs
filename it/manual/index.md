@@ -51,7 +51,7 @@ La prima volta che apri l’app compare una guida di tre pagine.
 2. **[Come si usa]**: come aggiungere i risultati, «︙» in alto a destra e l’uso in squadra. [Guida all’uso] apre questo manuale. [Inserisci il profilo]
 3. **[Profilo]**: inserisci **nome, data di nascita e sesso** e tocca [Salva] per aprire l’elenco dei risultati
 
-Con ← in alto a sinistra o il tasto Indietro del telefono torni alla pagina precedente.
+Con ← in alto a sinistra o il tasto Indietro del telefono torni alla pagina precedente. Puoi anche scorrere a sinistra o a destra per cambiare pagina.
 
 In questa app inserisci solo i tuoi risultati
 (i risultati della squadra si inseriscono nella schermata della squadra; vedi la [parte 2](#parte-2-gestire-i-risultati-in-squadra)).
@@ -583,7 +583,7 @@ Aprilo con «︙» in alto a destra nella schermata della squadra → [Invia e r
 | Gruppo | Voci | Mostrato | Password |
 |---|---|---|---|
 | Membri | [Invia i miei risultati](#inviare-i-miei-risultati) (finché non sei registrato, [Richiesta di adesione](#richiesta-di-adesione)), [Importa dati della squadra](#importare-i-dati-della-squadra) | Sempre | Non serve |
-| Amministratore | [Ricevi risultati dei membri](#ricevere-i-risultati-dei-membri), [Distribuisci dati della squadra](#distribuire-i-dati-della-squadra) | **In modalità modifica** | Già verificata dalla modalità modifica |
+| Amministratore | [Ricevi risultati dei membri](#ricevere-i-risultati-dei-membri), [Unire i dati della squadra](#unire-i-dati-della-squadra), [Distribuisci dati della squadra](#distribuire-i-dati-della-squadra) | **In modalità modifica** | Già verificata dalla modalità modifica |
 
 - [Importa dati della squadra] chiude la schermata della squadra dopo la conferma e viene eseguito nell’elenco delle squadre. Nel frattempo compare «Importazione…» (finché non termina non si può fare altro)
 
@@ -763,6 +763,28 @@ Consegna ai membri i dati della squadra raccolti (membri, gare, risultati e disc
 - La password di distribuzione è **per i membri**. Rendila diversa dalla password di gestione della squadra (se fossero uguali, i membri potrebbero entrare in modalità modifica). **Comunicala in un modo diverso dal file (di persona, per esempio)**
 - **Contiene nomi e date di nascita dei membri, quindi inviala solo all’interno della squadra**
 - Come la importano i membri: [capitolo 12 «Importare i dati della squadra»](#importare-i-dati-della-squadra)
+
+
+### Unire i dati della squadra
+{: id="unire-i-dati-della-squadra"}
+
+<img src="images/82-team-merge.png" width="260" alt="Unire i dati della squadra">
+
+Quando più amministratori o collaboratori inseriscono risultati, acquisisci i dati della squadra distribuiti da un altro **senza perdere i risultati inseriti su questo dispositivo**. [Importa dati della squadra] sostituisce la squadra su questo dispositivo con i dati ricevuti, quindi i risultati inseriti solo qui andrebbero persi.
+
+- In modalità modifica, [Unisci i dati della squadra] in [Invia e ricevi risultati]. Scegli il file ricevuto (`.tafteam`) e inserisci la password di distribuzione (il file di un’altra squadra viene rifiutato)
+- **Prima di unire, le modifiche vengono elencate** sotto 3 titoli
+  - **Aggiunti**: ciò che c’è solo nei dati ricevuti
+  - **Modificati**: ciò che c’è in entrambi ma con contenuto diverso. «Questo dispositivo: …» e «Ricevuto: …» compaiono insieme
+  - **Eliminati**: ciò che ha eliminato chi ha distribuito i dati
+- Un risultato compare su una riga: «gara, data, disciplina, atleta, risultato, vento…». Vengono elencate anche le differenze di membri, gare, discipline, nome della squadra e password di amministrazione
+- All’inizio è tutto spuntato (si seguono i dati ricevuti). **Togli la spunta a ciò che non vuoi.** Un «Modificato» senza spunta resta come su questo dispositivo e un «Eliminato» senza spunta viene mantenuto
+  - Le gare e i membri che servono a un risultato selezionato non si possono togliere (compare «Aggiunto insieme perché serve a un risultato selezionato»)
+- Tocca [Unisci]. Ciò che c’è solo su questo dispositivo e ciò che è stato eliminato su questo dispositivo resta com’è (sotto l’elenco ne compare il numero)
+- Puoi tornare a prima dell’unione con «︙» → [Annulla] nella schermata della squadra ([capitolo 13](#annulla-e-ripeti-in-una-squadra))
+- Se qualcosa da eliminare è ancora usato da risultati rimasti, viene mantenuto e un messaggio lo elenca. Se non restasse alcun amministratore, compare «Impossibile unire» e non cambia nulla
+- Se non ci sono differenze, compare «Uguale ai dati su questo dispositivo»
+- Dopo l’unione, distribuisci di nuovo i dati della squadra perché anche gli altri ricevano i risultati di questo dispositivo (anche loro li acquisiscono con [Unisci i dati della squadra])
 
 ### Rinominare la squadra
 {: id="rinominare-la-squadra"}

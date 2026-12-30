@@ -51,7 +51,7 @@ La primera vez que abres la app aparece una guía de tres páginas.
 2. **[Cómo se usa]**: cómo añadir marcas, «︙» arriba a la derecha y el uso en equipo. [Guía de uso] abre este manual. [Introducir el perfil]
 3. **[Perfil]**: introduce tu **nombre, fecha de nacimiento y sexo** y toca [Guardar] para abrir la lista de marcas
 
-Con ← arriba a la izquierda o el botón Atrás del teléfono vuelves a la página anterior.
+Con ← arriba a la izquierda o el botón Atrás del teléfono vuelves a la página anterior. También puedes deslizar a la izquierda o a la derecha para cambiar de página.
 
 En esta app solo introduces tus propias marcas
 (las marcas del equipo se introducen en la pantalla del equipo; consulta la [parte 2](#parte-2-gestionar-marcas-en-equipo)).
@@ -583,7 +583,7 @@ La barra inferior se queda en la pantalla del equipo ([Marcas del equipo] resalt
 | Grupo | Elementos | Se muestra | Contraseña |
 |---|---|---|---|
 | Miembros | [Enviar mis marcas](#enviar-mis-marcas) (hasta que te registren, [Solicitud de ingreso](#solicitud-de-ingreso)), [Importar datos del equipo](#importar-datos-del-equipo) | Siempre | No hace falta |
-| Administrador | [Recibir marcas de miembros](#recibir-marcas-de-miembros), [Distribuir datos del equipo](#distribuir-datos-del-equipo) | **En modo de edición** | Ya se comprobó en el modo de edición |
+| Administrador | [Recibir marcas de miembros](#recibir-marcas-de-miembros), [Combinar datos del equipo](#combinar-datos-del-equipo), [Distribuir datos del equipo](#distribuir-datos-del-equipo) | **En modo de edición** | Ya se comprobó en el modo de edición |
 
 - [Importar datos del equipo] cierra la pantalla del equipo tras confirmar y se realiza en la lista de equipos. Mientras tanto se muestra «Importando…» (no se puede hacer nada más hasta que termine)
 
@@ -763,6 +763,28 @@ Pasa los datos del equipo reunidos (miembros, competiciones, marcas y pruebas de
 - La contraseña de distribución es **para los miembros**. Haz que sea distinta de la contraseña de administración del equipo (si fueran iguales, los miembros podrían entrar en el modo de edición). **Dila por un medio distinto del archivo (en persona, por ejemplo)**
 - **Contiene los nombres y las fechas de nacimiento de los miembros, así que envíalo solo dentro del equipo**
 - Cómo lo importan los miembros: [capítulo 12 «Importar datos del equipo»](#importar-datos-del-equipo)
+
+
+### Combinar datos del equipo
+{: id="combinar-datos-del-equipo"}
+
+<img src="images/82-team-merge.png" width="260" alt="Combinar datos del equipo">
+
+Cuando varios administradores o colaboradores introducen marcas, incorpore los datos del equipo distribuidos por otra persona **sin perder las marcas introducidas en este dispositivo**. [Importar datos del equipo] sustituye el equipo de este dispositivo por los datos recibidos, así que se perderían las marcas introducidas solo aquí.
+
+- En modo de edición, [Combinar datos del equipo] en [Enviar y recibir marcas]. Elija el archivo recibido (`.tafteam`) e introduzca la contraseña de distribución (se rechaza un archivo de otro equipo)
+- **Antes de combinar, se muestran los cambios** en 3 apartados
+  - **Añadidos**: lo que solo está en los datos recibidos
+  - **Modificados**: lo que está en ambos pero con contenido distinto. Se muestran juntos «Este dispositivo: …» y «Recibido: …»
+  - **Eliminados**: lo que eliminó la persona que distribuyó los datos
+- Una marca se muestra en una línea: «competición, fecha, prueba, atleta, marca, viento…». También se muestran las diferencias de miembros, competiciones, pruebas, nombre del equipo y contraseña de administración
+- Al principio todo está marcado (se sigue lo recibido). **Desmarque lo que no quiera.** Un «Modificado» desmarcado queda como en este dispositivo y un «Eliminado» desmarcado se conserva
+  - No se pueden desmarcar las competiciones y miembros que necesita una marca seleccionada (se muestra «Se añade junto porque lo necesita una marca seleccionada»)
+- Toque [Combinar]. Lo que solo está en este dispositivo y lo eliminado en este dispositivo queda igual (debajo de la lista se muestra cuántos son)
+- Puede volver a antes de combinar con «︙» → [Deshacer] en la pantalla del equipo ([capítulo 13](#deshacer-y-rehacer-en-un-equipo))
+- Si algo que debía eliminarse aún lo usan marcas que quedan, se conserva y un mensaje lo indica. Si no quedara ningún administrador, aparece «No se puede combinar» y no cambia nada
+- Si no hay diferencias, aparece «Igual que los datos de este dispositivo»
+- Después de combinar, vuelva a distribuir los datos del equipo para que los demás reciban también las marcas de este dispositivo (ellos también las incorporan con [Combinar datos del equipo])
 
 ### Cambiar el nombre del equipo
 {: id="cambiar-el-nombre-del-equipo"}

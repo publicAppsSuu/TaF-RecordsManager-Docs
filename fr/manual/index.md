@@ -51,7 +51,7 @@ Saisissez vos propres performances et consultez vos records personnels. Vous pou
 2. **[Utilisation]** : comment ajouter des performances, « ︙ » en haut à droite et l’utilisation en équipe. [Mode d’emploi] ouvre ce manuel. [Saisir le profil]
 3. **[Profil]** : saisissez votre **nom, votre date de naissance et votre sexe** et touchez [Enregistrer] pour ouvrir la liste des performances
 
-← en haut à gauche ou le bouton Retour du téléphone ramène à la page précédente.
+← en haut à gauche ou le bouton Retour du téléphone ramène à la page précédente. Vous pouvez aussi balayer vers la gauche ou la droite pour changer de page.
 
 Dans cette application, vous ne saisissez que vos propres performances
 (les performances de l’équipe se saisissent sur l’écran de l’équipe ; voir la [partie 2](#partie-2-gérer-les-performances-en-équipe)).
@@ -583,7 +583,7 @@ Ouvrez-le avec « ︙ » en haut à droite de l’écran de l’équipe → [Env
 | Groupe | Éléments | Affiché | Mot de passe |
 |---|---|---|---|
 | Membres | [Envoyer mes performances](#envoyer-mes-performances) (tant que vous n’êtes pas inscrit, [Demande d’adhésion](#demande-dadhésion)), [Importer les données d’équipe](#importer-les-données-déquipe) | Toujours | Non nécessaire |
-| Administrateur | [Recevoir les performances des membres](#recevoir-les-performances-des-membres), [Distribuer les données d’équipe](#distribuer-les-données-déquipe) | **En mode édition** | Déjà vérifié par le mode édition |
+| Administrateur | [Recevoir les performances des membres](#recevoir-les-performances-des-membres), [Fusionner les données d’équipe](#fusionner-les-données-déquipe), [Distribuer les données d’équipe](#distribuer-les-données-déquipe) | **En mode édition** | Déjà vérifié par le mode édition |
 
 - [Importer les données d’équipe] ferme l’écran de l’équipe après confirmation et s’effectue dans la liste des équipes. Pendant ce temps, « Import en cours… » s’affiche (rien d’autre n’est possible avant la fin)
 
@@ -763,6 +763,28 @@ Transmet aux membres les données de l’équipe réunies (membres, compétition
 - Le mot de passe de distribution est **destiné aux membres**. Choisissez-le différent du mot de passe d’administration (s’ils étaient identiques, les membres pourraient passer en mode édition). **Communiquez-le par un autre moyen que le fichier (en personne, par exemple)**
 - **Il contient les noms et dates de naissance des membres : envoyez-le uniquement au sein de l’équipe**
 - Comment les membres l’importent : [chapitre 12 « Importer les données d’équipe »](#importer-les-données-déquipe)
+
+
+### Fusionner les données d’équipe
+{: id="fusionner-les-données-déquipe"}
+
+<img src="images/82-team-merge.png" width="260" alt="Fusionner les données d’équipe">
+
+Quand plusieurs administrateurs ou assistants saisissent des performances, intégrez les données d’équipe distribuées par quelqu’un d’autre **sans perdre les performances saisies sur cet appareil**. [Importer les données d’équipe] remplace l’équipe de cet appareil par les données reçues : les performances saisies uniquement ici seraient perdues.
+
+- En mode édition, [Fusionner les données d’équipe] dans [Envoyer et recevoir des performances]. Choisissez le fichier reçu (`.tafteam`) et saisissez le mot de passe de distribution (le fichier d’une autre équipe est refusé)
+- **Avant la fusion, les modifications sont listées** sous 3 titres
+  - **Ajoutés** : ce qui n’existe que dans les données reçues
+  - **Modifiés** : ce qui existe des deux côtés avec un contenu différent. « Cet appareil : … » et « Reçu : … » sont affichés ensemble
+  - **Supprimés** : ce que la personne qui a distribué les données a supprimé
+- Une performance s’affiche sur une ligne : « compétition, date, épreuve, athlète, performance, vent… ». Les différences de membres, compétitions, épreuves, nom de l’équipe et mot de passe d’administration sont aussi listées
+- Au départ, tout est coché (on suit les données reçues). **Décochez ce que vous ne voulez pas.** Un « Modifié » décoché reste comme sur cet appareil, un « Supprimé » décoché est conservé
+  - Les compétitions et membres dont une performance sélectionnée a besoin ne peuvent pas être décochés (« Ajouté aussi, car une performance sélectionnée en a besoin » s’affiche)
+- Touchez [Fusionner]. Ce qui n’existe que sur cet appareil et ce qui a été supprimé sur cet appareil restent tels quels (leur nombre s’affiche sous la liste)
+- Vous pouvez revenir à l’état d’avant la fusion avec « ︙ » → [Annuler] sur l’écran de l’équipe ([chapitre 13](#annuler-et-rétablir-dans-une-équipe))
+- Si un élément à supprimer est encore utilisé par des performances restantes, il est conservé et un message l’indique. S’il ne restait aucun administrateur, « Fusion impossible » s’affiche et rien ne change
+- S’il n’y a aucune différence, « Identique aux données de cet appareil » s’affiche
+- Après la fusion, redistribuez les données d’équipe pour que les autres reçoivent aussi les performances de cet appareil (ils les intègrent eux aussi avec [Fusionner les données d’équipe])
 
 ### Renommer l’équipe
 {: id="renommer-léquipe"}

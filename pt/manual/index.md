@@ -51,7 +51,7 @@ Na primeira vez que abrir o app, aparece um guia de três páginas.
 2. **[Como usar]**: como adicionar marcas, “︙” no canto superior direito e o uso em equipe. [Manual de uso] abre este manual. [Informar o perfil]
 3. **[Perfil]**: informe seu **nome, data de nascimento e sexo** e toque em [Salvar] para abrir a lista de marcas
 
-Com ← no canto superior esquerdo ou o botão Voltar do celular você volta para a página anterior.
+Com ← no canto superior esquerdo ou o botão Voltar do celular você volta para a página anterior. Você também pode deslizar para a esquerda ou a direita para mudar de página.
 
 Neste app você registra apenas as suas próprias marcas
 (as marcas da equipe são registradas na tela da equipe; veja a [parte 2](#parte-2-gerenciar-marcas-em-equipe)).
@@ -583,7 +583,7 @@ Abra com “︙” no canto superior direito da tela da equipe → [Enviar e rec
 | Grupo | Itens | Aparece | Senha |
 |---|---|---|---|
 | Membros | [Enviar minhas marcas](#enviar-minhas-marcas) (até você ser registrado, [Pedido de adesão](#pedido-de-adesão)), [Importar dados da equipe](#importar-dados-da-equipe) | Sempre | Não é preciso |
-| Administrador | [Receber marcas dos membros](#receber-marcas-dos-membros), [Distribuir dados da equipe](#distribuir-dados-da-equipe) | **No modo de edição** | Já conferida no modo de edição |
+| Administrador | [Receber marcas dos membros](#receber-marcas-dos-membros), [Mesclar dados da equipe](#mesclar-dados-da-equipe), [Distribuir dados da equipe](#distribuir-dados-da-equipe) | **No modo de edição** | Já conferida no modo de edição |
 
 - [Importar dados da equipe] fecha a tela da equipe após a confirmação e é feito na lista de equipes. Enquanto isso aparece “Importando…” (nada mais pode ser feito até terminar)
 
@@ -763,6 +763,28 @@ Entrega aos membros os dados da equipe reunidos (membros, competições, marcas 
 - A senha de distribuição é **para os membros**. Faça-a diferente da senha de administração da equipe (se fossem iguais, os membros poderiam entrar no modo de edição). **Conte-a por um meio diferente do arquivo (pessoalmente, por exemplo)**
 - **Ele contém nomes e datas de nascimento dos membros, então envie só dentro da equipe**
 - Como os membros o importam: [capítulo 12 “Importar dados da equipe”](#importar-dados-da-equipe)
+
+
+### Mesclar dados da equipe
+{: id="mesclar-dados-da-equipe"}
+
+<img src="images/82-team-merge.png" width="260" alt="Mesclar dados da equipe">
+
+Quando vários administradores ou colaboradores registram marcas, incorpore os dados da equipe distribuídos por outra pessoa **sem perder as marcas registradas neste dispositivo**. [Importar dados da equipe] substitui a equipe deste dispositivo pelos dados recebidos, então as marcas registradas só aqui se perderiam.
+
+- No modo de edição, [Mesclar dados da equipe] em [Enviar e receber marcas]. Escolha o arquivo recebido (`.tafteam`) e digite a senha de distribuição (o arquivo de outra equipe é recusado)
+- **Antes de mesclar, as alterações são listadas** em 3 títulos
+  - **Adicionados**: o que só existe nos dados recebidos
+  - **Alterados**: o que existe nos dois, mas com conteúdo diferente. “Este dispositivo: …” e “Recebido: …” aparecem juntos
+  - **Excluídos**: o que a pessoa que distribuiu os dados excluiu
+- Uma marca aparece em uma linha: “competição, data, prova, atleta, marca, vento…”. As diferenças de membros, competições, provas, nome da equipe e senha de administração também são listadas
+- No início tudo está marcado (segue os dados recebidos). **Desmarque o que não quiser.** Um “Alterado” desmarcado fica como neste dispositivo, e um “Excluído” desmarcado é mantido
+  - Competições e membros de que uma marca selecionada precisa não podem ser desmarcados (aparece “Adicionado junto porque uma marca selecionada precisa dele”)
+- Toque em [Mesclar]. O que só existe neste dispositivo e o que foi excluído neste dispositivo ficam como estão (a quantidade aparece abaixo da lista)
+- Você pode voltar ao estado anterior à mesclagem com “︙” → [Desfazer] na tela da equipe ([capítulo 13](#desfazer-e-refazer-em-uma-equipe))
+- Se algo a ser excluído ainda é usado por marcas restantes, é mantido e uma mensagem o mostra. Se não restasse nenhum administrador, aparece “Não é possível mesclar” e nada muda
+- Se não houver diferenças, aparece “Igual aos dados deste dispositivo”
+- Depois de mesclar, distribua de novo os dados da equipe para que os outros também recebam as marcas deste dispositivo (eles também incorporam com [Mesclar dados da equipe])
 
 ### Renomear equipe
 {: id="renomear-equipe"}
