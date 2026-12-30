@@ -51,7 +51,7 @@ The first time you open the app, a three-page guide appears.
 2. **[How to use]**: how to add records, "︙" at the top right, and using the app with a team. [User guide] opens this manual. [Enter your profile]
 3. **[Profile]**: enter your **name, date of birth and gender** and tap [Save] to open the record list
 
-Use ← at the top left or your phone’s Back to go to the previous page.
+Use ← at the top left or your phone’s Back to go to the previous page. You can also swipe left or right to move between pages.
 
 In this app you only enter your own records
 (team records are entered on the team screen; see [Part 2](#part-2-managing-records-as-a-team)).
@@ -583,7 +583,7 @@ Open it with "︙" at the top right of the team screen → [Send & receive recor
 | Group | Items | Shown | Password |
 |---|---|---|---|
 | Members | [Send my records](#send-my-records) (until you are registered, [Request to join](#request-to-join)), [Import team data](#import-team-data) | Always | Not needed |
-| Admin | [Receive members' records](#receive-members-records), [Distribute team data](#distribute-team-data) | **In edit mode** | Already checked by edit mode |
+| Admin | [Receive members' records](#receive-members-records), [Merge team data](#merge-team-data), [Distribute team data](#distribute-team-data) | **In edit mode** | Already checked by edit mode |
 
 - [Import team data] closes the team screen after you confirm and is carried out in the team list. Meanwhile “Importing…” is shown (nothing else can be done until it finishes)
 
@@ -764,6 +764,28 @@ Hands out the collected team data (members, competitions, records and team event
 - The distribution password is **for members**. Make it different from the team admin password (if they were the same, members could enter edit mode). **Tell it in a different way from the file (in person, for example)**
 - **It contains members' names and dates of birth, so send it only within the team**
 - How members import it: [chapter 12 "Import team data"](#import-team-data)
+
+
+### Merge team data
+{: id="merge-team-data"}
+
+<img src="images/82-team-merge.png" width="260" alt="Merge team data">
+
+When several admins or helpers are entering records, take in team data handed out by someone else **without losing the records entered on this device**. [Import team data] replaces the team on this device with the received data, so records entered only on this device would be lost.
+
+- In edit mode, [Merge team data] in [Send & receive records]. Choose the received file (`.tafteam`) and enter the distribution password (a file for another team is refused)
+- **Before merging, the changes are listed** under 3 headings
+  - **Added**: things only in the received data
+  - **Changed**: things in both but with different contents. “This device: …” and “Received: …” are shown together
+  - **Deleted**: things the person who handed out the data deleted
+- A record is shown on one line: “competition, date, event, athlete, mark, wind…”. Differences in members, competitions, events, the team name and the team admin password are listed too
+- At first everything is checked (follow the received data). **Uncheck anything you don't want.** An unchecked “Changed” item stays as on this device, and an unchecked “Deleted” item is kept
+  - Competitions and members that a selected record needs cannot be unchecked (“Added together because a selected record needs it” is shown)
+- Tap [Merge]. Things only on this device and things deleted on this device stay as they are (their counts are shown below the list)
+- You can go back to before the merge with “︙” → [Undo] on the team screen ([Chapter 13](#undo-and-redo-in-a-team))
+- If something to be deleted is still used by remaining records, it is kept and a message lists it. If no admin would remain, “Cannot merge” is shown and nothing changes
+- When nothing differs, “Same as the data on this device” is shown
+- After merging, hand out the team data again so the others get the records from this device too (they also take it in with [Merge team data])
 
 ### Rename team
 {: id="rename-team"}
