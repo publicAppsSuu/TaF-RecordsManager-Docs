@@ -769,7 +769,7 @@ Hands out the collected team data (members, competitions, records and team event
 ### Merge team data
 {: id="merge-team-data"}
 
-<img src="images/82-team-merge.png" width="260" alt="Merge team data">
+<img src="images/82-team-merge.png" width="260" alt="Merge team data"> <img src="images/84-older-app-merge.png" width="260" alt="Merging data made by an older version">
 
 When several admins or helpers are entering records, take in team data handed out by someone else **without losing the records entered on this device**. [Import team data] replaces the team on this device with the received data, so records entered only on this device would be lost.
 
@@ -785,6 +785,8 @@ When several admins or helpers are entering records, take in team data handed ou
 - You can go back to before the merge with “︙” → [Undo] on the team screen ([Chapter 13](#undo-and-redo-in-a-team))
 - If something to be deleted is still used by remaining records, it is kept and a message lists it. If no admin would remain, “Cannot merge” is shown and nothing changes
 - When nothing differs, “Same as the data on this device” is shown
+- If the data was made by an older version of the app, a note says so first. Tap [Next] to go on to the usual confirmation. You can still take it in, but **ask the sender to update the app** (until they update, they cannot open team data you distribute)
+  - Items the sender deleted may not be listed under “Deleted” and may stay on this device. **Items deleted before the sender updated are not passed on even if they update and send the data again**, so delete anything you don't need on this device too
 - After merging, hand out the team data again so the others get the records from this device too (they also take it in with [Merge team data])
 
 ### Rename team
@@ -823,7 +825,7 @@ In the order a member uses them, from sending a request to join to receiving tea
 ### Import team data
 {: id="import-team-data"}
 
-<img src="images/36-team-open.png" width="260" alt="Distribution password"> <img src="images/34-team-import.png" width="260" alt="Overwrite the team?">
+<img src="images/36-team-open.png" width="260" alt="Distribution password"> <img src="images/34-team-import.png" width="260" alt="Overwrite the team?"> <img src="images/83-older-app-import.png" width="260" alt="Importing data made by an older version">
 
 From [＋] at the bottom right of the team list → [Import team data] (also from a row's menu or [Send & receive records]), choose the file from the admin (`.tafteam`) and enter the **distribution password** (if it is wrong, a message says so).
 
@@ -831,6 +833,7 @@ From [＋] at the bottom right of the team list → [Import team data] (also fro
 - **If the same team is already there, "Overwrite this team on the device?" appears with the number of members and records now and in the received data.** [Overwrite] replaces the team on the device with the received data (you can go back to the team as it was before with [Undo] in the team screen’s “︙”, [chapter 13](#undo-and-redo-in-a-team); your own records do not change). Check the numbers so that you do not overwrite with older data
 - Whether it is the same team is not decided by the team name (a different team with the same name is not overwritten)
 - A file that is not team data, a file of your own records, or a file made by a newer version of the app shows "Cannot import" with the reason
+- If the data was made by an older version of the app, a note says so first. Tap [Next] to go on to the usual confirmation. You can still take it in, but **ask the sender to update the app** (until they update, they cannot open team data you distribute)
 - After importing, **the team events also appear on your custom events screen as "team events"**, and you can use them for your own records too (if one of your own custom events has the same name and form, they are linked automatically; if only the name is the same, you are told. [Chapter 6](#6-custom-events))
 - Editing an imported team also needs the team admin password (different from the distribution password)
 

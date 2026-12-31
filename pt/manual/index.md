@@ -467,7 +467,7 @@ Reúna as marcas dos membros em uma equipe, como o time de atletismo da escola, 
 ## 9. Como as marcas circulam na equipe
 {: id="9-como-as-marcas-circulam-na-equipe"}
 
-**As marcas da equipe no dispositivo do administrador são a referência.** Os membros primeiro enviam um **pedido de adesão** para que o administrador os registre como membros e, depois, enviam as próprias marcas ao administrador. O administrador as confere, adiciona à equipe e distribui os dados da equipe aos membros. Os dados são trocados como arquivos (envie com o que você costuma usar: e-mail, mensageiro, armazenamento em nuvem etc.).
+**As marcas da equipe no aparelho do administrador são a referência.** Os membros primeiro enviam um **pedido de adesão** para que o administrador os registre como membros e, depois, enviam as próprias marcas ao administrador. O administrador as confere, adiciona à equipe e distribui os dados da equipe aos membros. Os dados são trocados como arquivos (envie com o que você costuma usar: e-mail, mensageiro, armazenamento em nuvem etc.).
 
 <pre class="mermaid">
 sequenceDiagram
@@ -691,7 +691,7 @@ Toque em “︙” no canto superior direito da tela da equipe → [Modo de edi�
 **Administradores podem escolher administradores entre os membros** (quantos quiser; por exemplo, para passar a função aos mais novos antes de se formar). No modo de edição, toque em uma linha em [Membros], escolha [Administrador] ou [Membro] em **[Função]** na caixa de edição e toque em [Editar].
 
 - [Função] só aparece **para quem pode agir como administrador**
-- Só **membros registrados** (que já enviaram marcas ou um pedido de adesão) podem ser administradores (para saber de qual dispositivo se trata). Para os demais não dá para escolher [Administrador], e uma mensagem diz que será possível quando o membro enviar marcas ou um pedido de adesão. **Técnicos e outras pessoas sem marcas podem virar administradores depois de enviar um pedido de adesão**
+- Só **membros registrados** (que já enviaram marcas ou um pedido de adesão) podem ser administradores (para saber de qual aparelho se trata). Para os demais não dá para escolher [Administrador], e uma mensagem diz que será possível quando o membro enviar marcas ou um pedido de adesão. **Técnicos e outras pessoas sem marcas podem virar administradores depois de enviar um pedido de adesão**
 - **O último administrador não pode ser removido nem excluído** (não é possível escolher [Membro]; sem administrador, ninguém poderia gerenciar a equipe). Para remover a si mesmo, primeiro torne outro membro administrador
 - Se em [Receber marcas dos membros] você usar [Escolher outro membro] para juntar a outro membro as marcas enviadas por um administrador, **o papel de administrador também passa para esse membro**
 - Depois de escolher, **distribua os dados da equipe**. Quando eles os importarem, passam a ser administradores no aparelho deles (ou deixam de ser, se você os removeu)
@@ -768,23 +768,25 @@ Entrega aos membros os dados da equipe reunidos (membros, competições, marcas 
 ### Mesclar dados da equipe
 {: id="mesclar-dados-da-equipe"}
 
-<img src="images/82-team-merge.png" width="260" alt="Mesclar dados da equipe">
+<img src="images/82-team-merge.png" width="260" alt="Mesclar dados da equipe"> <img src="images/84-older-app-merge.png" width="260" alt="Mesclar dados de uma versão anterior">
 
-Quando vários administradores ou colaboradores registram marcas, incorpore os dados da equipe distribuídos por outra pessoa **sem perder as marcas registradas neste dispositivo**. [Importar dados da equipe] substitui a equipe deste dispositivo pelos dados recebidos, então as marcas registradas só aqui se perderiam.
+Quando vários administradores ou colaboradores registram marcas, incorpore os dados da equipe distribuídos por outra pessoa **sem perder as marcas registradas neste aparelho**. [Importar dados da equipe] substitui a equipe deste aparelho pelos dados recebidos, então as marcas registradas só aqui se perderiam.
 
 - No modo de edição, [Mesclar dados da equipe] em [Enviar e receber marcas]. Escolha o arquivo recebido (`.tafteam`) e digite a senha de distribuição (o arquivo de outra equipe é recusado)
 - **Antes de mesclar, as alterações são listadas** em 3 títulos
   - **Adicionados**: o que só existe nos dados recebidos
-  - **Alterados**: o que existe nos dois, mas com conteúdo diferente. “Este dispositivo: …” e “Recebido: …” aparecem juntos
+  - **Alterados**: o que existe nos dois, mas com conteúdo diferente. “Este aparelho: …” e “Recebido: …” aparecem juntos
   - **Excluídos**: o que a pessoa que distribuiu os dados excluiu
 - Uma marca aparece em uma linha: “competição, data, prova, atleta, marca, vento…”. As diferenças de membros, competições, provas, nome da equipe e senha de administração também são listadas
-- No início tudo está marcado (segue os dados recebidos). **Desmarque o que não quiser.** Um “Alterado” desmarcado fica como neste dispositivo, e um “Excluído” desmarcado é mantido
+- No início tudo está marcado (segue os dados recebidos). **Desmarque o que não quiser.** Um “Alterado” desmarcado fica como neste aparelho, e um “Excluído” desmarcado é mantido
   - Competições e membros de que uma marca selecionada precisa não podem ser desmarcados (aparece “Adicionado junto porque uma marca selecionada precisa dele”)
-- Toque em [Mesclar]. O que só existe neste dispositivo e o que foi excluído neste dispositivo ficam como estão (a quantidade aparece abaixo da lista)
+- Toque em [Mesclar]. O que só existe neste aparelho e o que foi excluído neste aparelho ficam como estão (a quantidade aparece abaixo da lista)
 - Você pode voltar ao estado anterior à mesclagem com “︙” → [Desfazer] na tela da equipe ([capítulo 13](#desfazer-e-refazer-em-uma-equipe))
 - Se algo a ser excluído ainda é usado por marcas restantes, é mantido e uma mensagem o mostra. Se não restasse nenhum administrador, aparece “Não é possível mesclar” e nada muda
-- Se não houver diferenças, aparece “Igual aos dados deste dispositivo”
-- Depois de mesclar, distribua de novo os dados da equipe para que os outros também recebam as marcas deste dispositivo (eles também incorporam com [Mesclar dados da equipe])
+- Se não houver diferenças, aparece “Igual aos dados deste aparelho”
+- Se os dados foram criados por uma versão anterior do app, aparece primeiro um aviso. Toque em [Próximo] para passar à confirmação habitual. Você pode incluí-los, mas **peça a quem enviou que atualize o app** (até lá, essa pessoa não conseguirá abrir os dados da equipe que você distribuir)
+  - O que foi excluído por quem enviou pode não aparecer em “Excluídos” e ficar neste aparelho. **O que foi excluído antes da atualização não é transmitido mesmo que a pessoa atualize o app e envie os dados de novo**; exclua também neste aparelho o que não for necessário
+- Depois de mesclar, distribua de novo os dados da equipe para que os outros também recebam as marcas deste aparelho (eles também incorporam com [Mesclar dados da equipe])
 
 ### Renomear equipe
 {: id="renomear-equipe"}
@@ -822,7 +824,7 @@ Na ordem em que um membro os usa: do envio do pedido de adesão ao recebimento d
 ### Importar dados da equipe
 {: id="importar-dados-da-equipe"}
 
-<img src="images/36-team-open.png" width="260" alt="Senha de distribuição"> <img src="images/34-team-import.png" width="260" alt="Sobrescrever esta equipe no aparelho?">
+<img src="images/36-team-open.png" width="260" alt="Senha de distribuição"> <img src="images/34-team-import.png" width="260" alt="Sobrescrever esta equipe no aparelho?"> <img src="images/83-older-app-import.png" width="260" alt="Importar dados de uma versão anterior">
 
 Em [＋] no canto inferior direito da lista de equipes → [Importar dados da equipe] (também pelo menu de uma linha ou por [Enviar e receber marcas]), escolha o arquivo do administrador (`.tafteam`) e digite a **senha de distribuição** (se estiver errada, uma mensagem avisa).
 
@@ -830,6 +832,7 @@ Em [＋] no canto inferior direito da lista de equipes → [Importar dados da eq
 - **Se a mesma equipe já estiver lá, aparece “Sobrescrever esta equipe no aparelho?” com o número de membros e de marcas atuais e dos dados recebidos.** [Sobrescrever] substitui a equipe no aparelho pelos dados recebidos (você pode voltar à equipe de antes com “︙” → [Desfazer] na tela da equipe, [capítulo 13](#desfazer-e-refazer-em-uma-equipe); as suas próprias marcas não mudam). Confira os números para não sobrescrever com dados mais antigos
 - Se é a mesma equipe não é decidido pelo nome (uma equipe diferente com o mesmo nome não é sobrescrita)
 - Um arquivo que não é de dados de equipe, um arquivo das suas próprias marcas ou um arquivo feito por uma versão mais nova do app mostra “Não é possível importar” com o motivo
+- Se os dados foram criados por uma versão anterior do app, aparece primeiro um aviso. Toque em [Próximo] para passar à confirmação habitual. Você pode incluí-los, mas **peça a quem enviou que atualize o app** (até lá, essa pessoa não conseguirá abrir os dados da equipe que você distribuir)
 - Depois de importar, **as provas da equipe também aparecem na sua tela de provas adicionadas como “provas da equipe”**, e você pode usá-las também nas suas próprias marcas (se uma das suas próprias provas tiver o mesmo nome e a mesma forma, elas são vinculadas automaticamente; se só o nome for igual, você é avisado. [Capítulo 6](#6-provas-adicionadas))
 - Editar uma equipe importada também exige a senha de administração da equipe (diferente da senha de distribuição)
 

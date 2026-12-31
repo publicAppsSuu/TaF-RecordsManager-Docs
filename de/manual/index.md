@@ -238,7 +238,7 @@ Nutze [Disziplinen exportieren] und [Disziplinen importieren] unter „︙“ ob
   - **Mit deinen Disziplinen gleichen Namens und gleicher Form verknüpfte Disziplinen**: Kommt eine Team-Disziplin **zum ersten Mal** an und hat eine deiner eigenen Disziplinen **denselben Namen und dieselbe Form (was gemessen wird, wo, Form, Anzahl der Läufer, Wind)**, werden sie automatisch verknüpft (siehe unten „Team-Disziplinen verknüpfen“; dieselbe Disziplin wird nicht doppelt aufgeführt). Bereits vorhandene Disziplinen werden nie automatisch verknüpft; eine mit [Verknüpfung lösen] gelöste Verknüpfung bleibt also gelöst, auch wenn du erneut importierst
   - **„Gleicher Name wie eine andere Disziplin“**: Disziplinen mit gleichem Namen, aber **anderer Form**, die nicht verknüpft werden konnten (zum Beispiel misst dein „150m“ keinen Wind, das „150m“ des Teams schon). Beide sind vorhanden; **benenne also deine eigene Disziplin um**, um sie zu unterscheiden (Team-Disziplinen lassen sich nicht umbenennen)
   - Disziplinen mit Leistungen und anderer Form werden nicht geändert (sie stehen unter „Nicht aktualisiert, weil sie Leistungen und eine andere Form haben“). Ist die Datei keine Disziplinendatei, erscheint, dass die Disziplinen nicht importiert werden können
-  - Wenn du auf einem Team-Bildschirm importierst, werden deine eigenen Disziplinen aus der Datei nicht dem Team hinzugefügt (sie stehen unter „Eigene Disziplinen, die keinem Team hinzugefügt werden (übersprungen)“)
+  - Wenn du auf einem Teambildschirm importierst, werden deine eigenen Disziplinen aus der Datei nicht dem Team hinzugefügt (sie stehen unter „Eigene Disziplinen, die keinem Team hinzugefügt werden (übersprungen)“)
 - Dasselbe funktioniert unter „Eigene Disziplinen“ auf dem Teambildschirm (nur im Bearbeitungsmodus). Der Admin exportiert die Team-Disziplinen und gibt sie an die Mitglieder weiter
 
 ### Team-Disziplinen verknüpfen
@@ -467,7 +467,7 @@ Sammle die Leistungen der Mitglieder in einem Team wie einer Schul-AG und sieh d
 ## 9. Wie Leistungen im Team fließen
 {: id="9-wie-leistungen-im-team-fließen"}
 
-**Die Teamleistungen auf dem Gerät des Admins sind maßgeblich.** Mitglieder senden zuerst eine **Beitrittsanfrage**, damit der Admin sie als Mitglied registriert, und senden danach ihre eigenen Leistungen an den Admin. Der Admin prüft sie, fügt sie dem Team hinzu und verteilt die Team-Daten an die Mitglieder. Daten werden als Dateien übergeben (verschicke sie mit dem, was du sonst nutzt: E-Mail, Messenger, Cloud-Speicher usw.).
+**Die Team-Leistungen auf dem Gerät des Admins sind maßgeblich.** Mitglieder senden zuerst eine **Beitrittsanfrage**, damit der Admin sie als Mitglied registriert, und senden danach ihre eigenen Leistungen an den Admin. Der Admin prüft sie, fügt sie dem Team hinzu und verteilt die Team-Daten an die Mitglieder. Daten werden als Dateien übergeben (verschicke sie mit dem, was du sonst nutzt: E-Mail, Messenger, Cloud-Speicher usw.).
 
 <pre class="mermaid">
 sequenceDiagram
@@ -487,9 +487,9 @@ sequenceDiagram
 |---|---|---|---|
 | ① | Mitglied | Sendet eine [Beitrittsanfrage], um dem Admin mitzuteilen, dass es beitreten möchte. **Geht auch ganz ohne Leistungen** (auch für Trainer) | [Kapitel 12](#beitrittsanfrage) |
 | ② | Admin | Empfängt die Anfrage und registriert das Mitglied (mitgeschickte Leistungen können gleich hinzugefügt werden). Auf dem Mitglieder-Bildschirm sieht man, ob jemand registriert ist | [Kapitel 11](#leistungen-von-mitgliedern-empfangen) |
-| ③④ | Admin → Mitglied | Verteilt die Team-Daten; Mitglieder importieren sie mit dem Verteilungspasswort und sehen die Teamleistungen und Ranglisten. **Sobald du Team-Daten importierst, in denen du registriert bist, wird aus [Beitrittsanfrage] [Meine Leistungen senden]** | [Kapitel 11](#team-daten-verteilen) und [Kapitel 12](#team-daten-importieren) |
+| ③④ | Admin → Mitglied | Verteilt die Team-Daten; Mitglieder importieren sie mit dem Verteilungspasswort und sehen die Team-Leistungen und Ranglisten. **Sobald du Team-Daten importierst, in denen du registriert bist, wird aus [Beitrittsanfrage] [Meine Leistungen senden]** | [Kapitel 11](#team-daten-verteilen) und [Kapitel 12](#team-daten-importieren) |
 | ⑤ | Mitglied | Sendet nach einem Wettkampf seine Leistungen an den Admin | [Kapitel 12](#meine-leistungen-senden) |
-| ⑥ | Admin | Prüft die empfangenen Leistungen und fügt sie den Teamleistungen hinzu | [Kapitel 11](#leistungen-von-mitgliedern-empfangen) |
+| ⑥ | Admin | Prüft die empfangenen Leistungen und fügt sie den Team-Leistungen hinzu | [Kapitel 11](#leistungen-von-mitgliedern-empfangen) |
 | ⑦ | Admin → Mitglied | Verteilt die aktualisierten Team-Daten erneut, Mitglieder importieren sie. Danach wiederholt sich ⑤–⑦ | [Kapitel 11](#team-daten-verteilen) und [Kapitel 12](#team-daten-importieren) |
 
 - Staffel- und Ekiden-Leistungen werden nicht von Mitgliedern gesendet; der Admin trägt sie als Team-Leistungen ein ([Kapitel 11](#team-leistungen-hinzufügen))
@@ -502,7 +502,7 @@ sequenceDiagram
 |---|---|---|
 | **Admin** | Wer das Team erstellt hat, und vom Admin gewählte Mitglieder (beliebig viele) | Alles. Kann das Team-Admin-Passwort ändern, auch wenn es vergessen wurde, und Admins unter den Mitgliedern wählen |
 | **Helfer** | Jemand, dem der Admin das Team-Admin-Passwort genannt hat, etwa ein Statistiker | Den Bearbeitungsmodus starten, Mitglieder, Wettkämpfe und Leistungen bearbeiten und Team-Daten weitergeben |
-| **Mitglied** | Wer nach einer Beitrittsanfrage registriert wurde | Teamleistungen und Ranglisten ansehen, eigene Leistungen senden |
+| **Mitglied** | Wer nach einer Beitrittsanfrage registriert wurde | Team-Leistungen und Ranglisten ansehen, eigene Leistungen senden |
 
 - Um Admins zu ändern oder hinzuzufügen, wählt der Admin sie auf dem Bildschirm [Mitglieder] ([Kapitel 11 „Admins wählen“](#admins-wählen))
 - **Als Admin handeln können nur Personen mit Standard oder die Person, die das Team erstellt hat**. Personen mit Free können nicht als Admin handeln, auch wenn sie gewählt wurden ([Kapitel 8 „Tarif“](#tarif))
@@ -705,7 +705,7 @@ Tippe oben rechts auf dem Teambildschirm auf „︙“ → [Bearbeitungsmodus], 
 Tippe im Bearbeitungsmodus unten rechts auf [＋] (oder auf [＋] in einer Wettkampfüberschrift). Es ist derselbe Bildschirm wie die persönliche Leistungseingabe ([Kapitel 3](#3-leistung-hinzufügen-und-bearbeiten)), ergänzt um Athletenfelder. Kopieren und hinzufügen sowie das Hinzufügen von Wettkämpfen funktionieren ebenfalls wie in Kapitel 3.
 
 - Wähle bei einer Einzeldisziplin das Mitglied unter [Athlet]
-- **Nur wenn die Runde ein Finale ist, kannst du einen [Platz] eingeben** (Teamleistungen haben keinen Laufplatz und keine Abschnittslänge). Ergebnisse ohne Leistung (DNS usw.) funktionieren wie bei persönlichen Leistungen
+- **Nur wenn die Runde ein Finale ist, kannst du einen [Platz] eingeben** (Team-Leistungen haben keinen Laufplatz und keine Abschnittslänge). Ergebnisse ohne Leistung (DNS usw.) funktionieren wie bei persönlichen Leistungen
 - Wähle bei einer Staffel für jede Position ein Mitglied. Ekiden beginnt mit Abschnitt 1; füge Abschnitte mit [Abschnitt hinzufügen] hinzu (entferne sie mit [Letzten Abschnitt entfernen])
 - Wird derselbe Athlet zweimal gewählt, meldet eine Nachricht, dass derselbe Athlet zweimal läuft, und die Leistung wird nicht gespeichert
 - **Team-Wettkämpfe sind nur offiziell**: Beim Hinzufügen oder Bearbeiten eines Wettkampfs lässt sich die Art nicht wählen und ist Offiziell (Team-Leistungen sind nur offizielle Leistungen)
@@ -768,23 +768,25 @@ Gibt die gesammelten Team-Daten (Mitglieder, Wettkämpfe, Leistungen und Team-Di
 ### Team-Daten zusammenführen
 {: id="team-daten-zusammenführen"}
 
-<img src="images/82-team-merge.png" width="260" alt="Team-Daten zusammenführen">
+<img src="images/82-team-merge.png" width="260" alt="Team-Daten zusammenführen"> <img src="images/84-older-app-merge.png" width="260" alt="Zusammenführen von Daten einer älteren App-Version">
 
-Wenn mehrere Admins oder Helfer Leistungen eintragen, übernehmen Sie von jemand anderem verteilte Team-Daten, **ohne die auf diesem Gerät eingetragenen Leistungen zu verlieren**. [Team-Daten importieren] ersetzt das Team auf diesem Gerät durch die empfangenen Daten, sodass nur hier eingetragene Leistungen verloren gingen.
+Wenn mehrere Admins oder Helfer Leistungen eintragen, übernimm von jemand anderem verteilte Team-Daten, **ohne die auf diesem Gerät eingetragenen Leistungen zu verlieren**. [Team-Daten importieren] ersetzt das Team auf diesem Gerät durch die empfangenen Daten, sodass nur hier eingetragene Leistungen verloren gingen.
 
-- Im Bearbeitungsmodus [Team-Daten zusammenführen] unter [Leistungen senden & empfangen]. Wählen Sie die empfangene Datei (`.tafteam`) und geben Sie das Verteilungspasswort ein (eine Datei eines anderen Teams wird abgelehnt)
+- Im Bearbeitungsmodus [Team-Daten zusammenführen] unter [Leistungen senden & empfangen]. Wähle die empfangene Datei (`.tafteam`) und gib das Verteilungspasswort ein (eine Datei eines anderen Teams wird abgelehnt)
 - **Vor dem Zusammenführen werden die Änderungen aufgelistet**, unter 3 Überschriften
   - **Hinzugefügt**: was nur in den empfangenen Daten ist
   - **Geändert**: was in beiden ist, aber unterschiedlich. „Dieses Gerät: …“ und „Empfangen: …“ stehen nebeneinander
   - **Gelöscht**: was die Person, die die Daten verteilt hat, gelöscht hat
 - Eine Leistung steht in einer Zeile: „Wettkampf, Datum, Disziplin, Athlet, Leistung, Wind …“. Unterschiede bei Mitgliedern, Wettkämpfen, Disziplinen, Teamname und Team-Admin-Passwort werden ebenfalls aufgelistet
-- Zuerst ist alles angehakt (wie die empfangenen Daten). **Entfernen Sie das Häkchen bei allem, was Sie nicht möchten.** Ein nicht angehaktes „Geändert“ bleibt wie auf diesem Gerät, ein nicht angehaktes „Gelöscht“ bleibt erhalten
+- Zuerst ist alles angehakt (wie die empfangenen Daten). **Entferne das Häkchen bei allem, was du nicht möchtest.** Ein nicht angehaktes „Geändert“ bleibt wie auf diesem Gerät, ein nicht angehaktes „Gelöscht“ bleibt erhalten
   - Wettkämpfe und Mitglieder, die eine ausgewählte Leistung braucht, lassen sich nicht abwählen („Wird mit hinzugefügt, weil eine ausgewählte Leistung es braucht“)
-- Tippen Sie auf [Zusammenführen]. Was nur auf diesem Gerät ist und was auf diesem Gerät gelöscht wurde, bleibt unverändert (die Anzahl steht unter der Liste)
-- Mit „︙“ → [Rückgängig] auf dem Team-Bildschirm kommen Sie zum Stand vor dem Zusammenführen zurück ([Kapitel 13](#rückgängig-und-wiederholen-im-team))
+- Tippe auf [Zusammenführen]. Was nur auf diesem Gerät ist und was auf diesem Gerät gelöscht wurde, bleibt unverändert (die Anzahl steht unter der Liste)
+- Mit „︙“ → [Rückgängig] auf dem Teambildschirm kommst du zum Stand vor dem Zusammenführen zurück ([Kapitel 13](#rückgängig-und-wiederholen-im-team))
 - Wird etwas, das gelöscht werden soll, noch von verbleibenden Leistungen verwendet, bleibt es erhalten und wird in einer Meldung aufgeführt. Bliebe kein Admin übrig, erscheint „Zusammenführen nicht möglich“ und nichts ändert sich
 - Gibt es keine Unterschiede, erscheint „Gleich wie die Daten auf diesem Gerät“
-- Verteilen Sie die Team-Daten danach erneut, damit die anderen auch die Leistungen dieses Geräts erhalten (sie übernehmen sie ebenfalls mit [Team-Daten zusammenführen])
+- Wurden die Daten mit einer älteren App-Version erstellt, weist zuerst ein Hinweis darauf hin. Mit [Weiter] kommst du zur üblichen Bestätigung. Du kannst sie trotzdem übernehmen, aber **bitte den Absender, die App zu aktualisieren** (bis dahin kann er von dir verteilte Team-Daten nicht öffnen)
+  - Was der Absender gelöscht hat, erscheint dann eventuell nicht unter „Gelöscht“ und bleibt auf diesem Gerät. **Was vor der Aktualisierung gelöscht wurde, wird auch dann nicht übertragen, wenn der Absender die App aktualisiert und die Daten erneut verteilt.** Lösche daher Unnötiges auch auf diesem Gerät
+- Verteile die Team-Daten danach erneut, damit die anderen auch die Leistungen dieses Geräts erhalten (sie übernehmen sie ebenfalls mit [Team-Daten zusammenführen])
 
 ### Team umbenennen
 {: id="team-umbenennen"}
@@ -822,7 +824,7 @@ In der Reihenfolge, in der ein Mitglied sie nutzt: von der Beitrittsanfrage übe
 ### Team-Daten importieren
 {: id="team-daten-importieren"}
 
-<img src="images/36-team-open.png" width="260" alt="Verteilungspasswort"> <img src="images/34-team-import.png" width="260" alt="Dieses Team auf dem Gerät überschreiben?">
+<img src="images/36-team-open.png" width="260" alt="Verteilungspasswort"> <img src="images/34-team-import.png" width="260" alt="Dieses Team auf dem Gerät überschreiben?"> <img src="images/83-older-app-import.png" width="260" alt="Import von Daten einer älteren App-Version">
 
 Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (auch über das Menü einer Zeile oder [Leistungen senden & empfangen]) die Datei vom Admin (`.tafteam`) und gib das **Verteilungspasswort** ein (ist es falsch, meldet eine Nachricht das).
 
@@ -830,6 +832,7 @@ Wähle über [＋] unten rechts in der Teamliste → [Team-Daten importieren] (a
 - **Ist dasselbe Team schon vorhanden, erscheint „Dieses Team auf dem Gerät überschreiben?“ mit der Anzahl der Mitglieder und Leistungen jetzt und in den erhaltenen Daten.** [Überschreiben] ersetzt das Team auf dem Gerät durch die erhaltenen Daten (zum vorherigen Stand kommst du im Teambildschirm über „︙“ → [Rückgängig] zurück, [Kapitel 13](#rückgängig-und-wiederholen-im-team); deine eigenen Leistungen ändern sich nicht). Prüfe die Zahlen, damit du nicht mit älteren Daten überschreibst
 - Ob es dasselbe Team ist, wird nicht über den Teamnamen entschieden (ein anderes Team gleichen Namens wird nicht überschrieben)
 - Eine Datei, die keine Team-Daten enthält, eine Datei mit deinen eigenen Leistungen oder eine von einer neueren App-Version erstellte Datei zeigt „Import nicht möglich“ mit dem Grund
+- Wurden die Daten mit einer älteren App-Version erstellt, weist zuerst ein Hinweis darauf hin. Mit [Weiter] kommst du zur üblichen Bestätigung. Du kannst sie trotzdem übernehmen, aber **bitte den Absender, die App zu aktualisieren** (bis dahin kann er von dir verteilte Team-Daten nicht öffnen)
 - Nach dem Import **erscheinen die Team-Disziplinen auch auf deinem Bildschirm der eigenen Disziplinen als „Team-Disziplinen“**, und du kannst sie auch für deine eigenen Leistungen nutzen (hat eine deiner eigenen Disziplinen denselben Namen und dieselbe Form, werden sie automatisch verknüpft; stimmt nur der Name überein, wirst du informiert. [Kapitel 6](#6-eigene-disziplinen))
 - Auch das Bearbeiten eines importierten Teams braucht das Team-Admin-Passwort (es unterscheidet sich vom Verteilungspasswort)
 
@@ -899,11 +902,11 @@ Sendet deine Leistungen an den Team-Admin. Der Admin prüft sie und fügt sie de
 
 [Rückgängig] und [Wiederholen] in „︙“ oben rechts auf dem Teambildschirm. Sie funktionieren wie bei deinen eigenen Leistungen ([Rückgängig und Wiederholen in Kapitel 2](#rückgängig-und-wiederholen)), bis zu den [Rückgängig-Schritten] je Team.
 
-- **Admins nutzen sie nach dem Wechsel in den Bearbeitungsmodus** (wer als Admin handeln kann: Admins mit Standard und die Person, die das Team erstellt hat). Die Daten des Admins sind der maßgebliche Stand des Teams, deshalb ist [Rückgängig] wie jede andere Bearbeitung durch das Team-Admin-Passwort geschützt (wie beim Löschen eines Teams). Im Bearbeitungsmodus lassen sich Bearbeitungen an Leistungen, Wettkämpfen und Mitgliedern sowie Importe von Teamdaten rückgängig machen
+- **Admins nutzen sie nach dem Wechsel in den Bearbeitungsmodus** (wer als Admin handeln kann: Admins mit Standard und die Person, die das Team erstellt hat). Die Daten des Admins sind der maßgebliche Stand des Teams, deshalb ist [Rückgängig] wie jede andere Bearbeitung durch das Team-Admin-Passwort geschützt (wie beim Löschen eines Teams). Im Bearbeitungsmodus lassen sich Bearbeitungen an Leistungen, Wettkämpfen und Mitgliedern sowie Importe von Team-Daten rückgängig machen
 - **Mitglieder und Helfer können sie ohne Bearbeitungsmodus nutzen** (auch mit Free zu Admins gewählte Personen). Rückgängig gemacht werden nur **Änderungen an den Daten dieses Teams auf diesem Gerät**:
-  - **Das Überschreiben durch importierte Teamdaten.** [Rückgängig (Import der Team-Daten)] bringt dich zum Stand vor dem Import zurück. Mehr macht ein Mitglied normalerweise nicht rückgängig
+  - **Das Überschreiben durch importierte Team-Daten.** [Rückgängig (Import der Team-Daten)] bringt dich zum Stand vor dem Import zurück. Mehr macht ein Mitglied normalerweise nicht rückgängig
   - Bearbeitungen, die du als Helfer im Bearbeitungsmodus gemacht hast (Leistungen, Wettkämpfe, Mitglieder)
-- Wenn ein Mitglied etwas rückgängig macht, ändern sich die Daten des Teams (auf dem Gerät des Admins) nicht. Mit dem Import der nächsten erhaltenen Teamdaten bist du wieder auf dem neuesten Stand
+- Wenn ein Mitglied etwas rückgängig macht, ändern sich die Daten des Teams (auf dem Gerät des Admins) nicht. Mit dem Import der nächsten erhaltenen Team-Daten bist du wieder auf dem neuesten Stand
 
 ### Gelöschtes Team wiederherstellen
 {: id="gelöschtes-team-wiederherstellen"}
