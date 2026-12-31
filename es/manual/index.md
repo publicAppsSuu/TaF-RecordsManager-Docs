@@ -768,23 +768,25 @@ Pasa los datos del equipo reunidos (miembros, competiciones, marcas y pruebas de
 ### Combinar datos del equipo
 {: id="combinar-datos-del-equipo"}
 
-<img src="images/82-team-merge.png" width="260" alt="Combinar datos del equipo">
+<img src="images/82-team-merge.png" width="260" alt="Combinar datos del equipo"> <img src="images/84-older-app-merge.png" width="260" alt="Combinar datos de una versión anterior">
 
-Cuando varios administradores o colaboradores introducen marcas, incorpore los datos del equipo distribuidos por otra persona **sin perder las marcas introducidas en este dispositivo**. [Importar datos del equipo] sustituye el equipo de este dispositivo por los datos recibidos, así que se perderían las marcas introducidas solo aquí.
+Cuando varios administradores o colaboradores introducen marcas, incorpora los datos del equipo distribuidos por otra persona **sin perder las marcas introducidas en este dispositivo**. [Importar datos del equipo] sustituye el equipo de este dispositivo por los datos recibidos, así que se perderían las marcas introducidas solo aquí.
 
-- En modo de edición, [Combinar datos del equipo] en [Enviar y recibir marcas]. Elija el archivo recibido (`.tafteam`) e introduzca la contraseña de distribución (se rechaza un archivo de otro equipo)
+- En modo de edición, [Combinar datos del equipo] en [Enviar y recibir marcas]. Elige el archivo recibido (`.tafteam`) e introduce la contraseña de distribución (se rechaza un archivo de otro equipo)
 - **Antes de combinar, se muestran los cambios** en 3 apartados
   - **Añadidos**: lo que solo está en los datos recibidos
   - **Modificados**: lo que está en ambos pero con contenido distinto. Se muestran juntos «Este dispositivo: …» y «Recibido: …»
   - **Eliminados**: lo que eliminó la persona que distribuyó los datos
 - Una marca se muestra en una línea: «competición, fecha, prueba, atleta, marca, viento…». También se muestran las diferencias de miembros, competiciones, pruebas, nombre del equipo y contraseña de administración
-- Al principio todo está marcado (se sigue lo recibido). **Desmarque lo que no quiera.** Un «Modificado» desmarcado queda como en este dispositivo y un «Eliminado» desmarcado se conserva
+- Al principio todo está marcado (se sigue lo recibido). **Desmarca lo que no quieras.** Un «Modificado» desmarcado queda como en este dispositivo y un «Eliminado» desmarcado se conserva
   - No se pueden desmarcar las competiciones y miembros que necesita una marca seleccionada (se muestra «Se añade junto porque lo necesita una marca seleccionada»)
-- Toque [Combinar]. Lo que solo está en este dispositivo y lo eliminado en este dispositivo queda igual (debajo de la lista se muestra cuántos son)
-- Puede volver a antes de combinar con «︙» → [Deshacer] en la pantalla del equipo ([capítulo 13](#deshacer-y-rehacer-en-un-equipo))
+- Toca [Combinar]. Lo que solo está en este dispositivo y lo eliminado en este dispositivo queda igual (debajo de la lista se muestra cuántos son)
+- Puedes volver a antes de combinar con «︙» → [Deshacer] en la pantalla del equipo ([capítulo 13](#deshacer-y-rehacer-en-un-equipo))
 - Si algo que debía eliminarse aún lo usan marcas que quedan, se conserva y un mensaje lo indica. Si no quedara ningún administrador, aparece «No se puede combinar» y no cambia nada
 - Si no hay diferencias, aparece «Igual que los datos de este dispositivo»
-- Después de combinar, vuelva a distribuir los datos del equipo para que los demás reciban también las marcas de este dispositivo (ellos también las incorporan con [Combinar datos del equipo])
+- Si los datos se crearon con una versión anterior de la app, aparece primero un aviso. Toca [Siguiente] para pasar a la confirmación habitual. Puedes incorporarlos, pero **pide a quien los envió que actualice la app** (hasta entonces no podrá abrir los datos del equipo que distribuyas)
+  - Lo que eliminó quien los envió puede no aparecer en «Eliminados» y quedarse en este dispositivo. **Lo eliminado antes de actualizar no se transmite aunque esa persona actualice la app y vuelva a enviar los datos**, así que elimina también en este dispositivo lo que no necesites
+- Después de combinar, vuelve a distribuir los datos del equipo para que los demás reciban también las marcas de este dispositivo (ellos también las incorporan con [Combinar datos del equipo])
 
 ### Cambiar el nombre del equipo
 {: id="cambiar-el-nombre-del-equipo"}
@@ -822,7 +824,7 @@ En el orden en que lo usa un miembro: desde enviar la solicitud de ingreso hasta
 ### Importar datos del equipo
 {: id="importar-datos-del-equipo"}
 
-<img src="images/36-team-open.png" width="260" alt="Contraseña de distribución"> <img src="images/34-team-import.png" width="260" alt="¿Sobrescribir este equipo en el dispositivo?">
+<img src="images/36-team-open.png" width="260" alt="Contraseña de distribución"> <img src="images/34-team-import.png" width="260" alt="¿Sobrescribir este equipo en el dispositivo?"> <img src="images/83-older-app-import.png" width="260" alt="Importar datos de una versión anterior">
 
 Desde [＋] abajo a la derecha de la lista de equipos → [Importar datos del equipo] (también desde el menú de una fila o [Enviar y recibir marcas]), elige el archivo del administrador (`.tafteam`) e introduce la **contraseña de distribución** (si es incorrecta, un mensaje lo indica).
 
@@ -830,6 +832,7 @@ Desde [＋] abajo a la derecha de la lista de equipos → [Importar datos del eq
 - **Si el mismo equipo ya está, aparece «¿Sobrescribir este equipo en el dispositivo?» con el número de miembros y de marcas actuales y de los datos recibidos.** [Sobrescribir] sustituye el equipo del dispositivo por los datos recibidos (puedes volver al equipo como estaba con «︙» → [Deshacer] en la pantalla del equipo, [capítulo 13](#deshacer-y-rehacer-en-un-equipo); tus propias marcas no cambian). Revisa los números para no sobrescribir con datos más antiguos
 - Si es el mismo equipo no se decide por el nombre del equipo (un equipo distinto con el mismo nombre no se sobrescribe)
 - Un archivo que no es de datos del equipo, un archivo de tus propias marcas o un archivo hecho por una versión más nueva de la app muestra «No se puede importar» con el motivo
+- Si los datos se crearon con una versión anterior de la app, aparece primero un aviso. Toca [Siguiente] para pasar a la confirmación habitual. Puedes incorporarlos, pero **pide a quien los envió que actualice la app** (hasta entonces no podrá abrir los datos del equipo que distribuyas)
 - Después de importar, **las pruebas del equipo también aparecen en tu pantalla de pruebas añadidas como «pruebas del equipo»**, y puedes usarlas también para tus propias marcas (si una de tus propias pruebas tiene el mismo nombre y forma, se vinculan automáticamente; si solo coincide el nombre, se te avisa. [Capítulo 6](#6-pruebas-añadidas))
 - Editar un equipo importado también requiere la contraseña de administración del equipo (distinta de la contraseña de distribución)
 

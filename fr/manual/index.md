@@ -768,7 +768,7 @@ Transmet aux membres les données de l’équipe réunies (membres, compétition
 ### Fusionner les données d’équipe
 {: id="fusionner-les-données-déquipe"}
 
-<img src="images/82-team-merge.png" width="260" alt="Fusionner les données d’équipe">
+<img src="images/82-team-merge.png" width="260" alt="Fusionner les données d’équipe"> <img src="images/84-older-app-merge.png" width="260" alt="Fusionner des données d’une version plus ancienne">
 
 Quand plusieurs administrateurs ou assistants saisissent des performances, intégrez les données d’équipe distribuées par quelqu’un d’autre **sans perdre les performances saisies sur cet appareil**. [Importer les données d’équipe] remplace l’équipe de cet appareil par les données reçues : les performances saisies uniquement ici seraient perdues.
 
@@ -784,6 +784,8 @@ Quand plusieurs administrateurs ou assistants saisissent des performances, inté
 - Vous pouvez revenir à l’état d’avant la fusion avec « ︙ » → [Annuler] sur l’écran de l’équipe ([chapitre 13](#annuler-et-rétablir-dans-une-équipe))
 - Si un élément à supprimer est encore utilisé par des performances restantes, il est conservé et un message l’indique. S’il ne restait aucun administrateur, « Fusion impossible » s’affiche et rien ne change
 - S’il n’y a aucune différence, « Identique aux données de cet appareil » s’affiche
+- Si les données ont été créées par une version plus ancienne de l’application, un message l’indique d’abord. Touchez [Suivant] pour passer à la confirmation habituelle. Vous pouvez les intégrer, mais **demandez à l’expéditeur de mettre l’application à jour** (d’ici là, il ne pourra pas ouvrir les données d’équipe que vous distribuez)
+  - Ce que l’expéditeur a supprimé peut ne pas apparaître sous « Supprimés » et rester sur cet appareil. **Ce qui a été supprimé avant la mise à jour n’est pas transmis, même si l’expéditeur met l’application à jour et renvoie les données** ; supprimez donc aussi sur cet appareil ce dont vous n’avez pas besoin
 - Après la fusion, redistribuez les données d’équipe pour que les autres reçoivent aussi les performances de cet appareil (ils les intègrent eux aussi avec [Fusionner les données d’équipe])
 
 ### Renommer l’équipe
@@ -822,7 +824,7 @@ Dans l’ordre où un membre les utilise : de l’envoi de la demande d’adhés
 ### Importer les données d’équipe
 {: id="importer-les-données-déquipe"}
 
-<img src="images/36-team-open.png" width="260" alt="Mot de passe de distribution"> <img src="images/34-team-import.png" width="260" alt="Écraser cette équipe sur l’appareil ?">
+<img src="images/36-team-open.png" width="260" alt="Mot de passe de distribution"> <img src="images/34-team-import.png" width="260" alt="Écraser cette équipe sur l’appareil ?"> <img src="images/83-older-app-import.png" width="260" alt="Importer des données d’une version plus ancienne">
 
 Depuis [＋] en bas à droite de la liste des équipes → [Importer les données d’équipe] (aussi depuis le menu d’une ligne ou [Envoyer et recevoir des performances]), choisissez le fichier de l’administrateur (`.tafteam`) et saisissez le **mot de passe de distribution** (s’il est erroné, un message l’indique).
 
@@ -830,6 +832,7 @@ Depuis [＋] en bas à droite de la liste des équipes → [Importer les donnée
 - **Si la même équipe est déjà présente, « Écraser cette équipe sur l’appareil ? » apparaît avec le nombre de membres et de performances actuels et dans les données reçues.** [Écraser] remplace l’équipe de l’appareil par les données reçues (vous pouvez revenir à l’équipe d’avant avec « ︙ » → [Annuler] dans l’écran de l’équipe, [chapitre 13](#annuler-et-rétablir-dans-une-équipe) ; vos propres performances ne changent pas). Vérifiez les nombres pour ne pas écraser avec des données plus anciennes
 - Le fait qu’il s’agisse de la même équipe n’est pas déterminé par le nom (une autre équipe de même nom n’est pas écrasée)
 - Un fichier qui n’est pas un fichier de données d’équipe, un fichier de vos propres performances, ou un fichier créé par une version plus récente de l’application affiche « Import impossible » avec la raison
+- Si les données ont été créées par une version plus ancienne de l’application, un message l’indique d’abord. Touchez [Suivant] pour passer à la confirmation habituelle. Vous pouvez les intégrer, mais **demandez à l’expéditeur de mettre l’application à jour** (d’ici là, il ne pourra pas ouvrir les données d’équipe que vous distribuez)
 - Après l’importation, **les épreuves de l’équipe apparaissent aussi sur votre écran des épreuves ajoutées comme « épreuves de l’équipe »**, et vous pouvez les utiliser pour vos propres performances (si une de vos propres épreuves a le même nom et la même forme, elles sont liées automatiquement ; si seul le nom est identique, vous en êtes averti. [Chapitre 6](#6-épreuves-ajoutées))
 - La modification d’une équipe importée nécessite aussi le mot de passe d’administration (différent du mot de passe de distribution)
 

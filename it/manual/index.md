@@ -768,7 +768,7 @@ Consegna ai membri i dati della squadra raccolti (membri, gare, risultati e disc
 ### Unire i dati della squadra
 {: id="unire-i-dati-della-squadra"}
 
-<img src="images/82-team-merge.png" width="260" alt="Unire i dati della squadra">
+<img src="images/82-team-merge.png" width="260" alt="Unire i dati della squadra"> <img src="images/84-older-app-merge.png" width="260" alt="Unire dati di una versione precedente">
 
 Quando più amministratori o collaboratori inseriscono risultati, acquisisci i dati della squadra distribuiti da un altro **senza perdere i risultati inseriti su questo dispositivo**. [Importa dati della squadra] sostituisce la squadra su questo dispositivo con i dati ricevuti, quindi i risultati inseriti solo qui andrebbero persi.
 
@@ -784,6 +784,8 @@ Quando più amministratori o collaboratori inseriscono risultati, acquisisci i d
 - Puoi tornare a prima dell’unione con «︙» → [Annulla] nella schermata della squadra ([capitolo 13](#annulla-e-ripeti-in-una-squadra))
 - Se qualcosa da eliminare è ancora usato da risultati rimasti, viene mantenuto e un messaggio lo elenca. Se non restasse alcun amministratore, compare «Impossibile unire» e non cambia nulla
 - Se non ci sono differenze, compare «Uguale ai dati su questo dispositivo»
+- Se i dati sono stati creati da una versione precedente dell’app, compare prima un avviso. Tocca [Avanti] per passare alla solita conferma. Puoi comunque acquisirli, ma **chiedi a chi li ha inviati di aggiornare l’app** (fino ad allora non potrà aprire i dati della squadra che distribuisci)
+  - Ciò che ha eliminato chi li ha inviati può non comparire in «Eliminati» e restare su questo dispositivo. **Ciò che è stato eliminato prima dell’aggiornamento non viene trasmesso nemmeno se chi li ha inviati aggiorna l’app e li invia di nuovo**, quindi elimina anche su questo dispositivo ciò che non serve
 - Dopo l’unione, distribuisci di nuovo i dati della squadra perché anche gli altri ricevano i risultati di questo dispositivo (anche loro li acquisiscono con [Unisci i dati della squadra])
 
 ### Rinominare la squadra
@@ -822,7 +824,7 @@ Nell’ordine in cui li usa un membro: dall’invio della richiesta di adesione 
 ### Importare i dati della squadra
 {: id="importare-i-dati-della-squadra"}
 
-<img src="images/36-team-open.png" width="260" alt="Password di distribuzione"> <img src="images/34-team-import.png" width="260" alt="Sovrascrivere questa squadra sul dispositivo?">
+<img src="images/36-team-open.png" width="260" alt="Password di distribuzione"> <img src="images/34-team-import.png" width="260" alt="Sovrascrivere questa squadra sul dispositivo?"> <img src="images/83-older-app-import.png" width="260" alt="Importare dati di una versione precedente">
 
 Da [＋] in basso a destra nell’elenco delle squadre → [Importa dati della squadra] (anche dal menu di una riga o da [Invia e ricevi risultati]), scegli il file dell’amministratore (`.tafteam`) e inserisci la **password di distribuzione** (se è sbagliata, un messaggio lo indica).
 
@@ -830,6 +832,7 @@ Da [＋] in basso a destra nell’elenco delle squadre → [Importa dati della s
 - **Se la stessa squadra è già presente, compare «Sovrascrivere questa squadra sul dispositivo?» con il numero di membri e di risultati attuali e dei dati ricevuti.** [Sovrascrivi] sostituisce la squadra sul dispositivo con i dati ricevuti (puoi tornare alla squadra di prima con «︙» → [Annulla] nella schermata della squadra, [capitolo 13](#annulla-e-ripeti-in-una-squadra); i tuoi risultati non cambiano). Controlla i numeri per non sovrascrivere con dati più vecchi
 - Se si tratti della stessa squadra non viene deciso dal nome (una squadra diversa con lo stesso nome non viene sovrascritta)
 - Un file che non è un file di dati della squadra, un file dei tuoi risultati o un file creato da una versione più recente dell’app mostra «Impossibile importare» con il motivo
+- Se i dati sono stati creati da una versione precedente dell’app, compare prima un avviso. Tocca [Avanti] per passare alla solita conferma. Puoi comunque acquisirli, ma **chiedi a chi li ha inviati di aggiornare l’app** (fino ad allora non potrà aprire i dati della squadra che distribuisci)
 - Dopo l’importazione, **le discipline della squadra compaiono anche nella tua schermata delle discipline aggiunte come «discipline della squadra»**, e puoi usarle anche per i tuoi risultati (se una delle tue discipline ha lo stesso nome e la stessa forma, vengono collegate automaticamente; se coincide solo il nome, ti viene segnalato. [Capitolo 6](#6-discipline-aggiunte))
 - Anche la modifica di una squadra importata richiede la password di gestione della squadra (diversa dalla password di distribuzione)
 
